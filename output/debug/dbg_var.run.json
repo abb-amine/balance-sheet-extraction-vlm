@@ -1,0 +1,784 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5vl:7b",
+  "host": "http://127.0.0.1:11500",
+  "mode": "cell_by_cell+multi_variantes",
+  "variantes": [
+    "gray",
+    "otsu",
+    "adaptive"
+  ],
+  "elapsed_s": 30.23,
+  "metadata": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "latency_s": 2.41,
+        "prompt_tokens": 1350,
+        "completion_tokens": 80,
+        "content": "{\n  \"raison_sociale\": \"GHALINA RENT CAR\",\n  \"identifiant_fiscal\": \"52042720\",\n  \"exercice_debut\": \"2024-01-01\",\n  \"exercice_fin\": \"2024-12-31\",\n  \"modele\": \"Normal\"\n}",
+        "valid": true
+      }
+    ],
+    "latency_s": 2.41,
+    "payload": {
+      "raison_sociale": "GHALINA RENT CAR",
+      "identifiant_fiscal": "52042720",
+      "exercice_debut": "2024-01-01",
+      "exercice_fin": "2024-12-31",
+      "modele": "Normal"
+    }
+  },
+  "cellules_non_vides": 10,
+  "cellules_lues": 10,
+  "cellules_valeur_non_nulle": 10,
+  "cellules_null_ou_erreur": 0,
+  "cellules_unanimes": 8,
+  "cellules_instables": 2,
+  "cellules_glyphes_incoherents": 2,
+  "latence_moyenne_s": 2.54,
+  "latence_totale_vlm_s": 25.43,
+  "appels_vlm": 30,
+  "cells": [
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__brut.png",
+      "box": [
+        1203,
+        2440,
+        1358,
+        2463
+      ],
+      "glyphes": 9,
+      "texte": "351 452.59",
+      "valeur": 351452.59,
+      "selection": "gray",
+      "accord": 1,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 1.5,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "351 452.59",
+          "valeur": 351452.59,
+          "latency_s": 0.52,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.52,
+              "prompt_tokens": 1480,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"351 452.59\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "351 432.59",
+          "valeur": 351432.59,
+          "latency_s": 0.52,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.52,
+              "prompt_tokens": 1480,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"351 432.59\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "351 432.59",
+          "valeur": 351432.59,
+          "latency_s": 0.46,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.46,
+              "prompt_tokens": 1480,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"351 432.59\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__montant_net_n.png",
+      "box": [
+        1773,
+        2440,
+        1929,
+        2465
+      ],
+      "glyphes": 8,
+      "texte": "551 452.39",
+      "valeur": 551452.39,
+      "selection": "gray",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 1.48,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "551 452.39",
+          "valeur": 551452.39,
+          "latency_s": 0.52,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.52,
+              "prompt_tokens": 1464,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"551 452.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "551 452.39",
+          "valeur": 551452.39,
+          "latency_s": 0.51,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.51,
+              "prompt_tokens": 1464,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"551 452.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "551 452.39",
+          "valeur": 551452.39,
+          "latency_s": 0.45,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.45,
+              "prompt_tokens": 1464,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"551 452.39\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__montant_net_n1.png",
+      "box": [
+        2119,
+        2440,
+        2273,
+        2465
+      ],
+      "glyphes": 8,
+      "texte": "114018.40",
+      "valeur": 114018.4,
+      "selection": "gray",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 1.44,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "114018.40",
+          "valeur": 114018.4,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1450,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.40\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "114018.40",
+          "valeur": 114018.4,
+          "latency_s": 0.51,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.51,
+              "prompt_tokens": 1450,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.40\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "114018.40",
+          "valeur": 114018.4,
+          "latency_s": 0.43,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.43,
+              "prompt_tokens": 1450,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.40\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__brut.png",
+      "box": [
+        1219,
+        2966,
+        1357,
+        2996
+      ],
+      "glyphes": 7,
+      "texte": "53 863.55",
+      "valeur": 53863.55,
+      "selection": "gray",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 1.39,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1470,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "53863.55",
+          "valeur": 53863.55,
+          "latency_s": 0.48,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.48,
+              "prompt_tokens": 1470,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"53863.55\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "53863.55",
+          "valeur": 53863.55,
+          "latency_s": 0.41,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.41,
+              "prompt_tokens": 1470,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"53863.55\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__montant_net_n.png",
+      "box": [
+        1789,
+        2966,
+        1927,
+        2996
+      ],
+      "glyphes": 7,
+      "texte": "53 863.55",
+      "valeur": 53863.55,
+      "selection": "gray",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 1.47,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 0.51,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.51,
+              "prompt_tokens": 1472,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 0.52,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.52,
+              "prompt_tokens": 1472,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 0.44,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.44,
+              "prompt_tokens": 1472,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__montant_net_n1.png",
+      "box": [
+        2117,
+        2968,
+        2273,
+        2996
+      ],
+      "glyphes": 10,
+      "texte": "10 962.60",
+      "valeur": 10962.6,
+      "selection": "gray",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": false,
+      "latency_s": 1.43,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "10 962.60",
+          "valeur": 10962.6,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1499,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"10 962.60\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "10 962.60",
+          "valeur": 10962.6,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1499,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"10 962.60\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "10 962.60",
+          "valeur": 10962.6,
+          "latency_s": 0.44,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.44,
+              "prompt_tokens": 1499,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"10 962.60\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_I",
+      "cote": "PASSIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_I__montant_net_n.png",
+      "box": [
+        1665,
+        1666,
+        1849,
+        1692
+      ],
+      "glyphes": 9,
+      "texte": "2 476 438.91",
+      "valeur": 2476438.91,
+      "selection": "gray",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 4.16,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "2 476 438.91",
+          "valeur": 2476438.91,
+          "latency_s": 1.81,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.81,
+              "prompt_tokens": 1464,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 476 438.91\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "2 476 438.91",
+          "valeur": 2476438.91,
+          "latency_s": 1.83,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.83,
+              "prompt_tokens": 1464,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 476 438.91\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "2 476 438.91",
+          "valeur": 2476438.91,
+          "latency_s": 0.52,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.52,
+              "prompt_tokens": 1464,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 476 438.91\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_I",
+      "cote": "PASSIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_I__montant_net_n1.png",
+      "box": [
+        2071,
+        1666,
+        2255,
+        1690
+      ],
+      "glyphes": 10,
+      "texte": "11 521.17",
+      "valeur": 11521.17,
+      "selection": "gray",
+      "accord": 1,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": false,
+      "latency_s": 4.09,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "11 521.17",
+          "valeur": 11521.17,
+          "latency_s": 1.77,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.77,
+              "prompt_tokens": 1485,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"11 521.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "1182 147.17",
+          "valeur": 1182147.17,
+          "latency_s": 1.84,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.84,
+              "prompt_tokens": 1485,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"1182 147.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "1182 147.17",
+          "valeur": 1182147.17,
+          "latency_s": 0.48,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.48,
+              "prompt_tokens": 1485,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"1182 147.17\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.associes",
+      "cote": "PASSIF",
+      "poste": "Comptes d'associes",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F.associes__montant_net_n.png",
+      "box": [
+        1689,
+        2071,
+        1847,
+        2099
+      ],
+      "glyphes": 8,
+      "texte": "854 563.13",
+      "valeur": 854563.13,
+      "selection": "gray",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.01,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "854 563.13",
+          "valeur": 854563.13,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1451,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"854 563.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "854 563,13",
+          "valeur": 854563.13,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1451,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"854 563,13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "854 563,13",
+          "valeur": 854563.13,
+          "latency_s": 0.53,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.53,
+              "prompt_tokens": 1451,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"854 563,13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.associes",
+      "cote": "PASSIF",
+      "poste": "Comptes d'associes",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.F.associes__montant_net_n1.png",
+      "box": [
+        2095,
+        2071,
+        2255,
+        2099
+      ],
+      "glyphes": 8,
+      "texte": "269813.13",
+      "valeur": 269813.13,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 2,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.46,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "269 813.]}",
+          "valeur": null,
+          "latency_s": 1.94,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.94,
+              "prompt_tokens": 1455,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"269 813.]}\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "269813.13",
+          "valeur": 269813.13,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1455,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"269813.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "269813.13",
+          "valeur": 269813.13,
+          "latency_s": 0.78,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.78,
+              "prompt_tokens": 1455,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"269813.13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

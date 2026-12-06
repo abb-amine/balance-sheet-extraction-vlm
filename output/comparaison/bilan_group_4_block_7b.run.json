@@ -1,0 +1,551 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5vl:7b",
+  "host": "http://127.0.0.1:11500",
+  "pdf": "data/raw/bilan_group_4.pdf",
+  "elapsed_s": 141.8,
+  "metadata": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "latency_s": 15.2,
+        "prompt_tokens": 1350,
+        "completion_tokens": 80,
+        "content": "{\n  \"raison_sociale\": \"GHALINA RENT CAR\",\n  \"identifiant_fiscal\": \"52042720\",\n  \"exercice_debut\": \"2024-01-01\",\n  \"exercice_fin\": \"2024-12-31\",\n  \"modele\": \"Normal\"\n}",
+        "valid": true
+      },
+      {
+        "attempt": 1,
+        "latency_s": 1.81,
+        "prompt_tokens": 1321,
+        "completion_tokens": 17,
+        "content": "{\"identifiant_fiscal\": \"52522728\"}",
+        "valid": true
+      }
+    ],
+    "latency_s": 1.81,
+    "payload": {
+      "raison_sociale": "GHALINA RENT CAR",
+      "identifiant_fiscal": "52522728",
+      "exercice_debut": "2024-01-01",
+      "exercice_fin": "2024-12-31",
+      "modele": "Normal"
+    },
+    "identifiant_fiscal_source": "crop dedie (8 chiffres)"
+  },
+  "blocks": [
+    {
+      "name": "actif_A",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_A.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 3.52,
+      "prompt_tokens": 2119,
+      "completion_tokens": 71,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.52,
+          "prompt_tokens": 2119,
+          "completion_tokens": 71,
+          "content": "{\"lignes\":[{\"poste\":\"IMMOBILISATIONS EN NON VALEURS (A)\",\"brut\":43215.0,\"amortissements\":1541.59,\"montant_net_n\":31673.41,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_B",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_B.png",
+      "nb_lignes_attendues": 5,
+      "nb_lignes_recues": 5,
+      "latency_s": 7.7,
+      "prompt_tokens": 2071,
+      "completion_tokens": 239,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 7.7,
+          "prompt_tokens": 2071,
+          "completion_tokens": 239,
+          "content": "{\"lignes\":[\n  {\"poste\":\"IMMOBILISATIONS INCORPORELLES (B)\", \"brut\":null, \"amortissements\":null, \"montant_net_n\":null, \"montant_net_n1\":null},\n  {\"poste\":\"Immobilisations en recherche et developpement\", \"brut\":null, \"amortissements\":null, \"montant_net_n\":null, \"montant_net_n1\":null},\n  {\"poste\":\"Brevets, marques, droits et valeur similaires\", \"brut\":null, \"amortissements\":null, \"montant_net_n\":null, \"montant_net_n1\":null},\n  {\"poste\":\"Fonds commercial\", \"brut\":null, \"amortissements\":null, \"montant_net_n\":null, \"montant_net_n1\":null},\n  {\"poste\":\"Autres immobilisations incorporelles\", \"brut\":null, \"amortissements\":null, \"montant_net_n\":null, \"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_C",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_C.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 3.84,
+      "prompt_tokens": 2037,
+      "completion_tokens": 85,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.84,
+          "prompt_tokens": 2037,
+          "completion_tokens": 85,
+          "content": "{\"lignes\":[{\"poste\":\"IMMOBILISATIONS CORPORELLES (C)\",\"brut\":2875189.17,\"amortissements\":715927.61,\"montant_net_n\":2159261.56,\"montant_net_n1\":1221273.34}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_D",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_D.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 3.31,
+      "prompt_tokens": 2014,
+      "completion_tokens": 61,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.31,
+          "prompt_tokens": 2014,
+          "completion_tokens": 61,
+          "content": "{\"lignes\":[{\"poste\":\"IMMOBILISATIONS FINANCIERES (D)\",\"brut\":6000.0,\"amortissements\":null,\"montant_net_n\":6000.0,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_E",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_E.png",
+      "nb_lignes_attendues": 3,
+      "nb_lignes_recues": 3,
+      "latency_s": 5.32,
+      "prompt_tokens": 2119,
+      "completion_tokens": 132,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 5.32,
+          "prompt_tokens": 2119,
+          "completion_tokens": 132,
+          "content": "{\"lignes\":[\n  {\"poste\":\"ECARTS DE CONVERSION (E)\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Diminution des creances immobilisees\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Augmentation des dettes de financement\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_TI",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_TI.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 5.16,
+      "prompt_tokens": 2034,
+      "completion_tokens": 73,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 5.16,
+          "prompt_tokens": 2034,
+          "completion_tokens": 73,
+          "content": "{\"lignes\":[{\"poste\":\"TOTAL I (A+B+C+D+E)\",\"brut\":2924404.17,\"amortissements\":727469.20,\"montant_net_n\":2196934.97,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_F",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_F.png",
+      "nb_lignes_attendues": 6,
+      "nb_lignes_recues": 6,
+      "latency_s": 10.24,
+      "prompt_tokens": 2071,
+      "completion_tokens": 227,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 10.24,
+          "prompt_tokens": 2071,
+          "completion_tokens": 227,
+          "content": "{\"lignes\":[{\"poste\":\"Marchandises\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"Matieres et fournitures consommables\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"Produits en cours\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"Produits intermediaires et produits residuels\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"Produits finis\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"STOCKS (F)\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_G",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_G.png",
+      "nb_lignes_attendues": 8,
+      "nb_lignes_recues": 8,
+      "latency_s": 11.83,
+      "prompt_tokens": 2127,
+      "completion_tokens": 396,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 11.83,
+          "prompt_tokens": 2127,
+          "completion_tokens": 396,
+          "content": "{\"lignes\":[\n  {\"poste\":\"CREANCES DE L'ACTIF CIRCULANT (G)\",\"brut\":655652.39,\"amortissements\":null,\"montant_net_n\":655652.39,\"montant_net_n1\":114018.46},\n  {\"poste\":\"Fournisseurs, debiteurs avances et acomptes\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Clients et comptes rattaches\",\"brut\":304200.00,\"amortissements\":null,\"montant_net_n\":304200.00,\"montant_net_n1\":null},\n  {\"poste\":\"Personnel\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Etat\",\"brut\":351452.39,\"amortissements\":null,\"montant_net_n\":351452.39,\"montant_net_n1\":114018.46},\n  {\"poste\":\"Comptes d'associes\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Autres debiteurs\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Comptes de regularisation - actif\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_HI",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_HI.png",
+      "nb_lignes_attendues": 2,
+      "nb_lignes_recues": 2,
+      "latency_s": 4.21,
+      "prompt_tokens": 2071,
+      "completion_tokens": 98,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 4.21,
+          "prompt_tokens": 2071,
+          "completion_tokens": 98,
+          "content": "{\"lignes\":[\n  {\"poste\":\"TITRES ET VALEURS DE PLACEMENT (H)\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"ECARTS DE CONVERSION - ACTIF (I)\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_TII",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_TII.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 3.43,
+      "prompt_tokens": 2068,
+      "completion_tokens": 69,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.43,
+          "prompt_tokens": 2068,
+          "completion_tokens": 69,
+          "content": "{\"lignes\":[{\"poste\":\"TOTAL II (F+G+H+I)\",\"brut\":65565239,\"amortissements\":null,\"montant_net_n\":65565239,\"montant_net_n1\":11401846}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_TRESO",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_TRESO.png",
+      "nb_lignes_attendues": 4,
+      "nb_lignes_recues": 4,
+      "latency_s": 7.39,
+      "prompt_tokens": 2132,
+      "completion_tokens": 221,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 7.39,
+          "prompt_tokens": 2132,
+          "completion_tokens": 221,
+          "content": "{\"lignes\":[\n  {\"poste\":\"TRESORERIE - ACTIF\",\"brut\":53863.55,\"amortissements\":null,\"montant_net_n\":53863.55,\"montant_net_n1\":101962.60},\n  {\"poste\":\"Cheques et valeurs a encaisser\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Banque, T.G et C.C.P.\",\"brut\":588251.13,\"amortissements\":null,\"montant_net_n\":588251.13,\"montant_net_n1\":null},\n  {\"poste\":\"Caisses, regies d'avances et accreditifs\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":5406.18,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_TIII",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_TIII.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 3.16,
+      "prompt_tokens": 2060,
+      "completion_tokens": 56,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.16,
+          "prompt_tokens": 2060,
+          "completion_tokens": 56,
+          "content": "{\"lignes\":[{\"poste\":\"TOTAL III\",\"brut\":642114.68,\"amortissements\":null,\"montant_net_n\":642114.68,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "actif_TG",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_TG.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 3.66,
+      "prompt_tokens": 2049,
+      "completion_tokens": 80,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.66,
+          "prompt_tokens": 2049,
+          "completion_tokens": 80,
+          "content": "{\"lignes\":[{\"poste\":\"TOTAL GENERAL I + II + III\",\"brut\":4222171.24,\"amortissements\":727469.20,\"montant_net_n\":3494702.04,\"montant_net_n1\":1467808.70}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_A1",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_A1.png",
+      "nb_lignes_attendues": 7,
+      "nb_lignes_recues": 7,
+      "latency_s": 8.08,
+      "prompt_tokens": 1997,
+      "completion_tokens": 249,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 8.08,
+          "prompt_tokens": 1997,
+          "completion_tokens": 249,
+          "content": "{\"lignes\":[\n  {\"poste\":\"CAPITAUX PROPRES\",\"montant_net_n\":500000.0,\"montant_net_n1\":500000.0},\n  {\"poste\":\"Capital social ou personnel (1)\",\"montant_net_n\":500000.0,\"montant_net_n1\":500000.0},\n  {\"poste\":\"Moins: actionnaires, capital souscrit non appele\",\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Capital appele\",\"montant_net_n\":500000.0,\"montant_net_n1\":500000.0},\n  {\"poste\":\"dont verse\",\"montant_net_n\":500000.0,\"montant_net_n1\":null},\n  {\"poste\":\"Prime d'emission, de fusion, d'apport\",\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Ecarts de reevaluation\",\"montant_net_n\":null,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_A2",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_A2.png",
+      "nb_lignes_attendues": 6,
+      "nb_lignes_recues": 6,
+      "latency_s": 7.24,
+      "prompt_tokens": 2032,
+      "completion_tokens": 215,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 7.24,
+          "prompt_tokens": 2032,
+          "completion_tokens": 215,
+          "content": "{\"lignes\":[\n  {\"poste\":\"Reserves legales\",\"montant_net_n\":-14383.33,\"montant_net_n1\":-55231.73},\n  {\"poste\":\"Autres reserves\",\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Reports a nouveau (2)\",\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Resultats nets en instance d'affectation (2)\",\"montant_net_n\":504133.77,\"montant_net_n1\":null},\n  {\"poste\":\"Resultat net de l'exercice (2)\",\"montant_net_n\":989750.44,\"montant_net_n1\":444768.27},\n  {\"poste\":\"TOTAL DES CAPITAUX PROPRES (A)\",\"montant_net_n\":null,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_B",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_B.png",
+      "nb_lignes_attendues": 3,
+      "nb_lignes_recues": 3,
+      "latency_s": 3.85,
+      "prompt_tokens": 1964,
+      "completion_tokens": 86,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.85,
+          "prompt_tokens": 1964,
+          "completion_tokens": 86,
+          "content": "{\"lignes\":[{\"poste\":\"CAPITAUX PROPRES ASSIMILES (B)\",\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"Subventions d'investissement\",\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"Provisions reglementees\",\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_C",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_C.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 2.89,
+      "prompt_tokens": 1959,
+      "completion_tokens": 51,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.89,
+          "prompt_tokens": 1959,
+          "completion_tokens": 51,
+          "content": "{\"lignes\":[{\"poste\":\"DETTES DE FINANCEMENT (C)\",\"montant_net_n\":1486688.47,\"montant_net_n1\":637378.90}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_D",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_D.png",
+      "nb_lignes_attendues": 3,
+      "nb_lignes_recues": 3,
+      "latency_s": 4.17,
+      "prompt_tokens": 2019,
+      "completion_tokens": 99,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 4.17,
+          "prompt_tokens": 2019,
+          "completion_tokens": 99,
+          "content": "{\"lignes\":[\n  {\"poste\":\"PROVISIONS DURABLES POUR RISQUES ET CHARGES (D)\",\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Provisions pour risques\",\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Provisions pour charges\",\"montant_net_n\":null,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_E",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_E.png",
+      "nb_lignes_attendues": 3,
+      "nb_lignes_recues": 3,
+      "latency_s": 4.17,
+      "prompt_tokens": 1971,
+      "completion_tokens": 93,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 4.17,
+          "prompt_tokens": 1971,
+          "completion_tokens": 93,
+          "content": "{\"lignes\":[{\"poste\":\"ECARTS DE CONVERSION - PASSIF (E)\",\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"Augmentation des creances immobilisees\",\"montant_net_n\":null,\"montant_net_n1\":null},{\"poste\":\"Diminution des dettes de financement\",\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_TI",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_TI.png",
+      "nb_lignes_attendues": 1,
+      "nb_lignes_recues": 1,
+      "latency_s": 2.95,
+      "prompt_tokens": 1960,
+      "completion_tokens": 53,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.95,
+          "prompt_tokens": 1960,
+          "completion_tokens": 53,
+          "content": "{\"lignes\":[{\"poste\":\"TOTAL I (A+B+C+D+E)\",\"montant_net_n\":2476438.91,\"montant_net_n1\":1082147.17}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_F1",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_F1.png",
+      "nb_lignes_attendues": 5,
+      "nb_lignes_recues": 5,
+      "latency_s": 6.52,
+      "prompt_tokens": 1971,
+      "completion_tokens": 188,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 6.52,
+          "prompt_tokens": 1971,
+          "completion_tokens": 188,
+          "content": "{\"lignes\":[\n  {\"poste\":\"DETTES DU PASSIF CIRCULANT (F)\",\"montant_net_n\":1018263.13,\"montant_net_n1\":344813.13},\n  {\"poste\":\"Fournisseurs et comptes rattaches\",\"montant_net_n\":3000.0,\"montant_net_n1\":75000.0},\n  {\"poste\":\"Clients crediteurs, avances et acomptes\",\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Personnel\",\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Organismes sociaux\",\"montant_net_n\":160700.0,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_F2",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_F2.png",
+      "nb_lignes_attendues": 4,
+      "nb_lignes_recues": 4,
+      "latency_s": 5.17,
+      "prompt_tokens": 1931,
+      "completion_tokens": 138,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 5.17,
+          "prompt_tokens": 1931,
+          "completion_tokens": 138,
+          "content": "{\"lignes\":[\n  {\"poste\":\"Etat\",\"montant_net_n\":160700.0,\"montant_net_n1\":null},\n  {\"poste\":\"Comptes d'associes\",\"montant_net_n\":854563.13,\"montant_net_n1\":null},\n  {\"poste\":\"Autres creanciers\",\"montant_net_n\":269813.13,\"montant_net_n1\":null},\n  {\"poste\":\"Comptes de regularisation - Passif\",\"montant_net_n\":null,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_GH",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_GH.png",
+      "nb_lignes_attendues": 2,
+      "nb_lignes_recues": 2,
+      "latency_s": 3.8,
+      "prompt_tokens": 1986,
+      "completion_tokens": 82,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.8,
+          "prompt_tokens": 1986,
+          "completion_tokens": 82,
+          "content": "{\"lignes\":[\n  {\"poste\":\"AUTRES PROVISIONS POUR RISQUES ET CHARGES (G)\", \"montant_net_n\":null, \"montant_net_n1\":null},\n  {\"poste\":\"ECARTS DE CONVERSION - PASSIF (H)\", \"montant_net_n\":null, \"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "passif_TII",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_TII.png",
+      "nb_lignes_attendues": 1,
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "name": "passif_TRESO",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_TRESO.png",
+      "nb_lignes_attendues": 4,
+      "error": "400 Client Error: Bad Request for url: http://127.0.0.1:11500/api/chat"
+    },
+    {
+      "name": "passif_TIII",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_TIII.png",
+      "nb_lignes_attendues": 1,
+      "error": "400 Client Error: Bad Request for url: http://127.0.0.1:11500/api/chat"
+    },
+    {
+      "name": "passif_TG",
+      "cote": "PASSIF",
+      "image": "data/crops/passif_TG.png",
+      "nb_lignes_attendues": 1,
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    }
+  ],
+  "lignes_remplies": 28,
+  "lignes_total": 93
+}

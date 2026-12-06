@@ -1,0 +1,472 @@
+{
+  "fichier": "bilan_group_4.pdf",
+  "genere_le": "2026-11-14T12:59:57",
+  "statut_global": "AVERTISSEMENT",
+  "tolerance_mad": 0.02,
+  "synthese": {
+    "OK": 45,
+    "ECHEC": 1,
+    "NON_APPLICABLE": 3
+  },
+  "controles": [
+    {
+      "id": "ligne.actif.A.brut_amort_net",
+      "libelle": "IMMOBILISATIONS EN NON VALEURS (A) : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 31673.41,
+      "extrait": 31673.41,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.C.brut_amort_net",
+      "libelle": "IMMOBILISATIONS CORPORELLES (C) : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 2159261.56,
+      "extrait": 2159261.56,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.D.brut_amort_net",
+      "libelle": "IMMOBILISATIONS FINANCIERES (D) : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 6000.0,
+      "extrait": 6000.0,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.TOTAL_I.brut_amort_net",
+      "libelle": "TOTAL I (A+B+C+D+E) : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 2196934.97,
+      "extrait": 2196934.97,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.G.brut_amort_net",
+      "libelle": "CREANCES DE L'ACTIF CIRCULANT (G) : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 655652.39,
+      "extrait": 655652.39,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.G.clients.brut_amort_net",
+      "libelle": "Clients et comptes rattaches : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 304200.0,
+      "extrait": 304200.0,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.G.etat.brut_amort_net",
+      "libelle": "Etat : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 351452.39,
+      "extrait": 351452.39,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.TOTAL_II.brut_amort_net",
+      "libelle": "TOTAL II (F+G+H+I) : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 655652.39,
+      "extrait": 655652.39,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.TRESO.cheques.brut_amort_net",
+      "libelle": "Cheques et valeurs a encaisser : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 53863.55,
+      "extrait": 53863.55,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.TRESO.banque.brut_amort_net",
+      "libelle": "Banque, T.G et C.C.P. : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 588251.13,
+      "extrait": 588251.13,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.TOTAL_III.brut_amort_net",
+      "libelle": "TOTAL III : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 642114.68,
+      "extrait": 642114.68,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "ligne.actif.TOTAL_GENERAL.brut_amort_net",
+      "libelle": "TOTAL GENERAL I + II + III : Brut - Amortissements = Net",
+      "statut": "OK",
+      "attendu": 3494702.04,
+      "extrait": 3494702.04,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "rubrique.ACTIF.A.fusion",
+      "libelle": "ACTIF rubrique A : cellule fusionnee portee par l'en-tete",
+      "statut": "OK",
+      "attendu": null,
+      "extrait": {
+        "brut": 43215.0,
+        "amortissements": 11541.59,
+        "montant_net_n": 31673.41,
+        "montant_net_n1": 10748.17
+      },
+      "ecart": null,
+      "details": "detail non imprime (cellule fusionnee) : controle de somme ignore"
+    },
+    {
+      "id": "rubrique.ACTIF.C.fusion",
+      "libelle": "ACTIF rubrique C : cellule fusionnee portee par l'en-tete",
+      "statut": "OK",
+      "attendu": null,
+      "extrait": {
+        "brut": 2875189.17,
+        "amortissements": 715927.61,
+        "montant_net_n": 2159261.56,
+        "montant_net_n1": 1221273.34
+      },
+      "ecart": null,
+      "details": "detail non imprime (cellule fusionnee) : controle de somme ignore"
+    },
+    {
+      "id": "rubrique.ACTIF.D.fusion",
+      "libelle": "ACTIF rubrique D : cellule fusionnee portee par l'en-tete",
+      "statut": "OK",
+      "attendu": null,
+      "extrait": {
+        "brut": 6000.0,
+        "amortissements": null,
+        "montant_net_n": 6000.0,
+        "montant_net_n1": 14399.95
+      },
+      "ecart": null,
+      "details": "detail non imprime (cellule fusionnee) : controle de somme ignore"
+    },
+    {
+      "id": "rubrique.ACTIF.G.brut",
+      "libelle": "ACTIF rubrique G - brut : total = somme des lignes",
+      "statut": "OK",
+      "attendu": 655652.39,
+      "extrait": 655652.39,
+      "ecart": 0.0,
+      "details": "7 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.ACTIF.G.montant_net_n",
+      "libelle": "ACTIF rubrique G - montant_net_n : total = somme des lignes",
+      "statut": "OK",
+      "attendu": 655652.39,
+      "extrait": 655652.39,
+      "ecart": 0.0,
+      "details": "7 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.ACTIF.G.montant_net_n1",
+      "libelle": "ACTIF rubrique G - montant_net_n1 : total = somme des lignes",
+      "statut": "OK",
+      "attendu": 114018.46,
+      "extrait": 114018.46,
+      "ecart": 0.0,
+      "details": "7 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.ACTIF.TRESO_ACTIF.brut",
+      "libelle": "ACTIF rubrique TRESO_ACTIF - brut : total = somme des lignes",
+      "statut": "NON_APPLICABLE",
+      "attendu": 642114.68,
+      "extrait": null,
+      "ecart": null,
+      "details": "3 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.ACTIF.TRESO_ACTIF.montant_net_n",
+      "libelle": "ACTIF rubrique TRESO_ACTIF - montant_net_n : total = somme des lignes",
+      "statut": "NON_APPLICABLE",
+      "attendu": 642114.68,
+      "extrait": null,
+      "ecart": null,
+      "details": "3 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.ACTIF.TRESO_ACTIF.montant_net_n1",
+      "libelle": "ACTIF rubrique TRESO_ACTIF - montant_net_n1 : total = somme des lignes",
+      "statut": "NON_APPLICABLE",
+      "attendu": 107368.78,
+      "extrait": null,
+      "ecart": null,
+      "details": "3 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.PASSIF.A.montant_net_n",
+      "libelle": "PASSIF rubrique A - montant_net_n : total = somme des lignes",
+      "statut": "OK",
+      "attendu": 989750.44,
+      "extrait": 989750.44,
+      "ecart": 0.0,
+      "details": "9 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.PASSIF.A.montant_net_n1",
+      "libelle": "PASSIF rubrique A - montant_net_n1 : total = somme des lignes",
+      "statut": "OK",
+      "attendu": 444768.27,
+      "extrait": 444768.27,
+      "ecart": 0.0,
+      "details": "9 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.PASSIF.C.fusion",
+      "libelle": "PASSIF rubrique C : cellule fusionnee portee par l'en-tete",
+      "statut": "OK",
+      "attendu": null,
+      "extrait": {
+        "montant_net_n": 1486688.47,
+        "montant_net_n1": 637378.9
+      },
+      "ecart": null,
+      "details": "detail non imprime (cellule fusionnee) : controle de somme ignore"
+    },
+    {
+      "id": "rubrique.PASSIF.F.montant_net_n",
+      "libelle": "PASSIF rubrique F - montant_net_n : total = somme des lignes",
+      "statut": "OK",
+      "attendu": 1018263.13,
+      "extrait": 1018263.13,
+      "ecart": 0.0,
+      "details": "8 ligne(s) feuille(s)"
+    },
+    {
+      "id": "rubrique.PASSIF.F.montant_net_n1",
+      "libelle": "PASSIF rubrique F - montant_net_n1 : total = somme des lignes",
+      "statut": "OK",
+      "attendu": 344813.13,
+      "extrait": 344813.13,
+      "ecart": 0.0,
+      "details": "8 ligne(s) feuille(s)"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_I.brut",
+      "libelle": "ACTIF TOTAL_I - brut : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 2924404.17,
+      "extrait": 2924404.17,
+      "ecart": 0.0,
+      "details": "A + B + C + D + E"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_I.amortissements",
+      "libelle": "ACTIF TOTAL_I - amortissements : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 727469.2,
+      "extrait": 727469.2,
+      "ecart": 0.0,
+      "details": "A + B + C + D + E"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_I.montant_net_n",
+      "libelle": "ACTIF TOTAL_I - montant_net_n : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 2196934.97,
+      "extrait": 2196934.97,
+      "ecart": 0.0,
+      "details": "A + B + C + D + E"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_I.montant_net_n1",
+      "libelle": "ACTIF TOTAL_I - montant_net_n1 : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 1246421.46,
+      "extrait": 1246421.46,
+      "ecart": 0.0,
+      "details": "A + B + C + D + E"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_II.brut",
+      "libelle": "ACTIF TOTAL_II - brut : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 655652.39,
+      "extrait": 655652.39,
+      "ecart": 0.0,
+      "details": "F + G + H + I"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_II.montant_net_n",
+      "libelle": "ACTIF TOTAL_II - montant_net_n : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 655652.39,
+      "extrait": 655652.39,
+      "ecart": 0.0,
+      "details": "F + G + H + I"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_II.montant_net_n1",
+      "libelle": "ACTIF TOTAL_II - montant_net_n1 : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 114018.46,
+      "extrait": 114018.46,
+      "ecart": 0.0,
+      "details": "F + G + H + I"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_III.brut",
+      "libelle": "ACTIF TOTAL_III - brut : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 642114.68,
+      "extrait": 642114.68,
+      "ecart": 0.0,
+      "details": "cheques + banque + caisses"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_III.montant_net_n",
+      "libelle": "ACTIF TOTAL_III - montant_net_n : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 642114.68,
+      "extrait": 642114.68,
+      "ecart": 0.0,
+      "details": "cheques + banque + caisses"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_III.montant_net_n1",
+      "libelle": "ACTIF TOTAL_III - montant_net_n1 : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 107368.78,
+      "extrait": 107368.78,
+      "ecart": 0.0,
+      "details": "cheques + banque + caisses"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_GENERAL.brut",
+      "libelle": "ACTIF TOTAL_GENERAL - brut : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 4222171.24,
+      "extrait": 4222171.24,
+      "ecart": 0.0,
+      "details": "TOTAL_I + TOTAL_II + TOTAL_III"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_GENERAL.amortissements",
+      "libelle": "ACTIF TOTAL_GENERAL - amortissements : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 727469.2,
+      "extrait": 727469.2,
+      "ecart": 0.0,
+      "details": "TOTAL_I + TOTAL_II + TOTAL_III"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_GENERAL.montant_net_n",
+      "libelle": "ACTIF TOTAL_GENERAL - montant_net_n : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 3494702.04,
+      "extrait": 3494702.04,
+      "ecart": 0.0,
+      "details": "TOTAL_I + TOTAL_II + TOTAL_III"
+    },
+    {
+      "id": "total.ACTIF.TOTAL_GENERAL.montant_net_n1",
+      "libelle": "ACTIF TOTAL_GENERAL - montant_net_n1 : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 1467808.7,
+      "extrait": 1467808.7,
+      "ecart": 0.0,
+      "details": "TOTAL_I + TOTAL_II + TOTAL_III"
+    },
+    {
+      "id": "total.PASSIF.TOTAL_I.montant_net_n",
+      "libelle": "PASSIF TOTAL_I - montant_net_n : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 2476438.91,
+      "extrait": 2476438.91,
+      "ecart": 0.0,
+      "details": "total + B + C + D + E"
+    },
+    {
+      "id": "total.PASSIF.TOTAL_I.montant_net_n1",
+      "libelle": "PASSIF TOTAL_I - montant_net_n1 : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 1082147.17,
+      "extrait": 1082147.17,
+      "ecart": 0.0,
+      "details": "total + B + C + D + E"
+    },
+    {
+      "id": "total.PASSIF.TOTAL_II.montant_net_n",
+      "libelle": "PASSIF TOTAL_II - montant_net_n : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 1018263.13,
+      "extrait": 1018263.13,
+      "ecart": 0.0,
+      "details": "F + G + H"
+    },
+    {
+      "id": "total.PASSIF.TOTAL_II.montant_net_n1",
+      "libelle": "PASSIF TOTAL_II - montant_net_n1 : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 344813.13,
+      "extrait": 344813.13,
+      "ecart": 0.0,
+      "details": "F + G + H"
+    },
+    {
+      "id": "total.PASSIF.TOTAL_GENERAL.montant_net_n",
+      "libelle": "PASSIF TOTAL_GENERAL - montant_net_n : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 3494702.04,
+      "extrait": 3494702.04,
+      "ecart": 0.0,
+      "details": "TOTAL_I + TOTAL_II + TOTAL_III"
+    },
+    {
+      "id": "total.PASSIF.TOTAL_GENERAL.montant_net_n1",
+      "libelle": "PASSIF TOTAL_GENERAL - montant_net_n1 : total = somme des composantes",
+      "statut": "OK",
+      "attendu": 1426960.3,
+      "extrait": 1426960.3,
+      "ecart": 0.0,
+      "details": "TOTAL_I + TOTAL_II + TOTAL_III"
+    },
+    {
+      "id": "equation.actif_passif.exercice N",
+      "libelle": "ACTIF = PASSIF (total general, exercice N)",
+      "statut": "OK",
+      "attendu": 3494702.04,
+      "extrait": 3494702.04,
+      "ecart": 0.0,
+      "details": ""
+    },
+    {
+      "id": "equation.actif_passif.exercice N-1",
+      "libelle": "ACTIF = PASSIF (total general, exercice N-1)",
+      "statut": "ECHEC",
+      "attendu": 1467808.7,
+      "extrait": 1426960.3,
+      "ecart": -40848.4,
+      "details": ""
+    },
+    {
+      "id": "coherence.actif.tg",
+      "libelle": "ACTIF : TOTAL GENERAL = TOTAL I + TOTAL II + TOTAL III",
+      "statut": "OK",
+      "attendu": 3494702.04,
+      "extrait": 3494702.04,
+      "ecart": 0.0,
+      "details": ""
+    }
+  ]
+}

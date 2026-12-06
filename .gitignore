@@ -1,0 +1,16 @@
+# Bytecode Python
+__pycache__/
+*.py[cod]
+
+# Environnements locaux
+.venv/
+venv/
+.env
+
+# Editeurs / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Document de cadrage local (non versionne)
+data/raw/TP5_Extraction_Bilans_VLM.pdf

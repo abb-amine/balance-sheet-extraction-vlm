@@ -1,0 +1,309 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5vl:7b",
+  "host": "http://127.0.0.1:11500",
+  "mode": "row_by_row",
+  "elapsed_s": 49.47,
+  "metadata": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "latency_s": 13.8,
+        "prompt_tokens": 1350,
+        "completion_tokens": 80,
+        "content": "{\n  \"raison_sociale\": \"GHALINA RENT CAR\",\n  \"identifiant_fiscal\": \"52042720\",\n  \"exercice_debut\": \"2024-01-01\",\n  \"exercice_fin\": \"2024-12-31\",\n  \"modele\": \"Normal\"\n}",
+        "valid": true
+      }
+    ],
+    "latency_s": 13.8,
+    "payload": {
+      "raison_sociale": "GHALINA RENT CAR",
+      "identifiant_fiscal": "52042720",
+      "exercice_debut": "2024-01-01",
+      "exercice_fin": "2024-12-31",
+      "modele": "Normal"
+    }
+  },
+  "lignes_interrogees": 11,
+  "lignes_fusionnees_ignorees": 0,
+  "lignes_remplies": 11,
+  "latence_moyenne_s": 3.22,
+  "latence_totale_vlm_s": 35.41,
+  "rows": [
+    {
+      "id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "image": "data/rows/actif.A.png",
+      "latency_s": 3.84,
+      "prompt_tokens": 1681,
+      "completion_tokens": 95,
+      "values": {
+        "brut": 43215.0,
+        "amortissements": -1541.59,
+        "montant_net_n": 31673.41,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.84,
+          "prompt_tokens": 1681,
+          "completion_tokens": 95,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"IMMOBILISATIONS EN NON VALEURS (A)\",\n      \"brut\": 43215.00,\n      \"amortissements\": -1541.59,\n      \"montant_net_n\": 31673.41,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G",
+      "cote": "ACTIF",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "image": "data/rows/actif.G.png",
+      "latency_s": 3.7,
+      "prompt_tokens": 1679,
+      "completion_tokens": 89,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 655652.39,
+        "montant_net_n1": 114018.46
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.7,
+          "prompt_tokens": 1679,
+          "completion_tokens": 89,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"CREANCES DE L'ACTIF CIRCULANT (G)\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": 655652.39,\n      \"montant_net_n1\": 114018.46\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.clients",
+      "cote": "ACTIF",
+      "poste": "Clients et comptes rattaches",
+      "image": "data/rows/actif.G.clients.png",
+      "latency_s": 3.22,
+      "prompt_tokens": 1665,
+      "completion_tokens": 60,
+      "values": {
+        "brut": 304200.0,
+        "amortissements": null,
+        "montant_net_n": 304200.0,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.22,
+          "prompt_tokens": 1665,
+          "completion_tokens": 60,
+          "content": "{\"lignes\":[{\"poste\":\"Clients et comptes rattaches\",\"brut\":304200.00,\"amortissements\":null,\"montant_net_n\":304200.00,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "image": "data/rows/actif.G.etat.png",
+      "latency_s": 3.55,
+      "prompt_tokens": 1657,
+      "completion_tokens": 78,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 351452.39,
+        "montant_net_n1": 114018.46
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.55,
+          "prompt_tokens": 1657,
+          "completion_tokens": 78,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Etat\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": 351452.39,\n      \"montant_net_n1\": 114018.46\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "image": "data/rows/actif.TRESO.cheques.png",
+      "latency_s": 3.61,
+      "prompt_tokens": 1689,
+      "completion_tokens": 83,
+      "values": {
+        "brut": 53863.55,
+        "amortissements": null,
+        "montant_net_n": 101962.6,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.61,
+          "prompt_tokens": 1689,
+          "completion_tokens": 83,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Cheques et valeurs a encaisser\",\n      \"brut\": 53863.55,\n      \"amortissements\": null,\n      \"montant_net_n\": 101962.60,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.TRESO.banque",
+      "cote": "ACTIF",
+      "poste": "Banque, T.G et C.C.P.",
+      "image": "data/rows/actif.TRESO.banque.png",
+      "latency_s": 3.58,
+      "prompt_tokens": 1643,
+      "completion_tokens": 85,
+      "values": {
+        "brut": 588251.13,
+        "amortissements": null,
+        "montant_net_n": 588251.13,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.58,
+          "prompt_tokens": 1643,
+          "completion_tokens": 85,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Banque, T.G et C.C.P.\",\n      \"brut\": 588251.13,\n      \"amortissements\": null,\n      \"montant_net_n\": 588251.13,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "image": "data/rows/actif.TOTAL_GENERAL.png",
+      "latency_s": 3.81,
+      "prompt_tokens": 1668,
+      "completion_tokens": 94,
+      "values": {
+        "brut": 4222171.24,
+        "amortissements": 727469.2,
+        "montant_net_n": 3494702.04,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.81,
+          "prompt_tokens": 1668,
+          "completion_tokens": 94,
+          "content": "{\n    \"lignes\": [\n        {\n            \"poste\": \"TOTAL GENERAL I + II + III\",\n            \"brut\": 4222171.24,\n            \"amortissements\": 727469.20,\n            \"montant_net_n\": 3494702.04,\n            \"montant_net_n1\": null\n        }\n    ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.A.dont_verse",
+      "cote": "PASSIF",
+      "poste": "dont verse",
+      "image": "data/rows/passif.A.dont_verse.png",
+      "latency_s": 2.37,
+      "prompt_tokens": 1614,
+      "completion_tokens": 36,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 500000.0,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.37,
+          "prompt_tokens": 1614,
+          "completion_tokens": 36,
+          "content": "{\"lignes\":[{\"poste\":\"dont verse\",\"montant_net_n\":500000.00,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.A.reports",
+      "cote": "PASSIF",
+      "poste": "Reports a nouveau (2)",
+      "image": "data/rows/passif.A.reports.png",
+      "latency_s": 2.61,
+      "prompt_tokens": 1620,
+      "completion_tokens": 45,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": -14383.33,
+        "montant_net_n1": -55231.73
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.61,
+          "prompt_tokens": 1620,
+          "completion_tokens": 45,
+          "content": "{\"lignes\":[{\"poste\":\"Reports a nouveau (2)\",\"montant_net_n\":-14383.33,\"montant_net_n1\":-55231.73}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.F.etat",
+      "cote": "PASSIF",
+      "poste": "Etat",
+      "image": "data/rows/passif.F.etat.png",
+      "latency_s": 2.37,
+      "prompt_tokens": 1614,
+      "completion_tokens": 36,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 160700.0,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.37,
+          "prompt_tokens": 1614,
+          "completion_tokens": 36,
+          "content": "{\"lignes\":[{\"poste\":\"Etat\",\"montant_net_n\":160700.00,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.TOTAL_GENERAL",
+      "cote": "PASSIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "image": "data/rows/passif.TOTAL_GENERAL.png",
+      "latency_s": 2.75,
+      "prompt_tokens": 1625,
+      "completion_tokens": 51,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 3494702.04,
+        "montant_net_n1": 1426960.3
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.75,
+          "prompt_tokens": 1625,
+          "completion_tokens": 51,
+          "content": "{\"lignes\":[{\"poste\":\"TOTAL GENERAL I + II + III\",\"montant_net_n\":3494702.04,\"montant_net_n1\":1426960.30}]}",
+          "valid": true
+        }
+      ]
+    }
+  ]
+}

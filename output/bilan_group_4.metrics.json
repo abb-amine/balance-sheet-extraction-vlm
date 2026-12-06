@@ -1,0 +1,230 @@
+{
+  "fichiers": {
+    "gt": "bilan_group_4.pdf",
+    "prediction": "bilan_group_4.pdf"
+  },
+  "cellules": {
+    "champs_gt_non_nuls": 64,
+    "corrects": 61,
+    "erreurs": 3,
+    "manquants": 0,
+    "inventes": 0,
+    "nulls_corrects": 220,
+    "toutes_cellules": 284,
+    "exactitude_champs": 0.9531,
+    "precision": 0.9531,
+    "rappel": 0.9531,
+    "f1": 0.976,
+    "exactitude_toutes_cellules": 0.9894,
+    "mae_mad": 155599.97
+  },
+  "lignes": {
+    "lignes_gt_non_vides": 26,
+    "lignes_strictement_exactes": 23,
+    "lignes_avec_erreur": 3,
+    "lignes_vides_correctes": 67,
+    "lignes_couvertes": 26,
+    "exactitude_lignes_stricte": 0.8846
+  },
+  "par_colonne": {
+    "ACTIF.amortissements": {
+      "gt_non_nuls": 4,
+      "corrects": 4,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.brut": {
+      "gt_non_nuls": 12,
+      "corrects": 12,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.montant_net_n": {
+      "gt_non_nuls": 12,
+      "corrects": 12,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.montant_net_n1": {
+      "gt_non_nuls": 11,
+      "corrects": 9,
+      "erreurs": 2,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 0.8182
+    },
+    "PASSIF.montant_net_n": {
+      "gt_non_nuls": 14,
+      "corrects": 14,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "PASSIF.montant_net_n1": {
+      "gt_non_nuls": 11,
+      "corrects": 10,
+      "erreurs": 1,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 0.9091
+    }
+  },
+  "par_rubrique": {
+    "ACTIF.A": {
+      "gt_non_nuls": 4,
+      "corrects": 3,
+      "erreurs": 1,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 0.75
+    },
+    "ACTIF.C": {
+      "gt_non_nuls": 4,
+      "corrects": 4,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.D": {
+      "gt_non_nuls": 3,
+      "corrects": 2,
+      "erreurs": 1,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 0.6667
+    },
+    "ACTIF.G": {
+      "gt_non_nuls": 8,
+      "corrects": 8,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.TOTAL_GENERAL": {
+      "gt_non_nuls": 4,
+      "corrects": 4,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.TOTAL_I": {
+      "gt_non_nuls": 4,
+      "corrects": 4,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.TOTAL_II": {
+      "gt_non_nuls": 3,
+      "corrects": 3,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.TOTAL_III": {
+      "gt_non_nuls": 3,
+      "corrects": 3,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.TRESO_ACTIF": {
+      "gt_non_nuls": 6,
+      "corrects": 6,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "PASSIF.A": {
+      "gt_non_nuls": 10,
+      "corrects": 9,
+      "erreurs": 1,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 0.9
+    },
+    "PASSIF.C": {
+      "gt_non_nuls": 2,
+      "corrects": 2,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "PASSIF.F": {
+      "gt_non_nuls": 7,
+      "corrects": 7,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "PASSIF.TOTAL_GENERAL": {
+      "gt_non_nuls": 2,
+      "corrects": 2,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "PASSIF.TOTAL_I": {
+      "gt_non_nuls": 2,
+      "corrects": 2,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "PASSIF.TOTAL_II": {
+      "gt_non_nuls": 2,
+      "corrects": 2,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    }
+  },
+  "erreurs": [
+    {
+      "type": "erreur",
+      "id": "actif.A",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "champ": "montant_net_n1",
+      "gt": 19148.12,
+      "pred": 10748.17,
+      "ecart": -8399.95
+    },
+    {
+      "type": "erreur",
+      "id": "actif.D",
+      "poste": "IMMOBILISATIONS FINANCIERES (D)",
+      "champ": "montant_net_n1",
+      "gt": 6000.0,
+      "pred": 14399.95,
+      "ecart": 8399.95
+    },
+    {
+      "type": "erreur",
+      "id": "passif.A.capital_appele",
+      "poste": "Capital appele",
+      "champ": "montant_net_n1",
+      "gt": 500000.0,
+      "pred": 50000.0,
+      "ecart": -450000.0
+    }
+  ]
+}

@@ -1,0 +1,1235 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5vl:7b",
+  "host": "http://127.0.0.1:11500",
+  "mode": "row_by_row",
+  "elapsed_s": 159.55,
+  "metadata": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "latency_s": 13.38,
+        "prompt_tokens": 1350,
+        "completion_tokens": 80,
+        "content": "{\n  \"raison_sociale\": \"GHALINA RENT CAR\",\n  \"identifiant_fiscal\": \"52042720\",\n  \"exercice_debut\": \"2024-01-01\",\n  \"exercice_fin\": \"2024-12-31\",\n  \"modele\": \"Normal\"\n}",
+        "valid": true
+      },
+      {
+        "attempt": 1,
+        "latency_s": 1.71,
+        "prompt_tokens": 1321,
+        "completion_tokens": 17,
+        "content": "{\"identifiant_fiscal\": \"52522728\"}",
+        "valid": true
+      }
+    ],
+    "latency_s": 1.71,
+    "payload": {
+      "raison_sociale": "GHALINA RENT CAR",
+      "identifiant_fiscal": "52522728",
+      "exercice_debut": "2024-01-01",
+      "exercice_fin": "2024-12-31",
+      "modele": "Normal"
+    },
+    "identifiant_fiscal_source": "crop dedie (8 chiffres)"
+  },
+  "lignes_interrogees": 77,
+  "lignes_fusionnees_ignorees": 16,
+  "lignes_remplies": 15,
+  "latence_moyenne_s": 3.14,
+  "latence_totale_vlm_s": 116.16,
+  "rows": [
+    {
+      "id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "image": "data/rows/actif.A.png",
+      "latency_s": 3.8,
+      "prompt_tokens": 1681,
+      "completion_tokens": 95,
+      "values": {
+        "brut": 43215.0,
+        "amortissements": -1541.59,
+        "montant_net_n": 31673.41,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.8,
+          "prompt_tokens": 1681,
+          "completion_tokens": 95,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"IMMOBILISATIONS EN NON VALEURS (A)\",\n      \"brut\": 43215.00,\n      \"amortissements\": -1541.59,\n      \"montant_net_n\": 31673.41,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.B",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS INCORPORELLES (B)",
+      "image": "data/rows/actif.B.png",
+      "latency_s": 2.74,
+      "prompt_tokens": 1679,
+      "completion_tokens": 51,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.74,
+          "prompt_tokens": 1679,
+          "completion_tokens": 51,
+          "content": "{\"lignes\":[{\"poste\":\"IMMOBILISATIONS INCORPORELLES (B)\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.B.rd",
+      "cote": "ACTIF",
+      "poste": "Immobilisations en recherche et developpement",
+      "image": "data/rows/actif.B.rd.png",
+      "latency_s": 3.12,
+      "prompt_tokens": 1671,
+      "completion_tokens": 67,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.12,
+          "prompt_tokens": 1671,
+          "completion_tokens": 67,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Immobilisations en recherche et developpement\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.B.brevets",
+      "cote": "ACTIF",
+      "poste": "Brevets, marques, droits et valeur similaires",
+      "image": "data/rows/actif.B.brevets.png",
+      "latency_s": 2.73,
+      "prompt_tokens": 1677,
+      "completion_tokens": 50,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.73,
+          "prompt_tokens": 1677,
+          "completion_tokens": 50,
+          "content": "{\"lignes\":[{\"poste\":\"Brevets, marques, droits et valeur similaires\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.B.fonds",
+      "cote": "ACTIF",
+      "poste": "Fonds commercial",
+      "image": "data/rows/actif.B.fonds.png",
+      "latency_s": 2.61,
+      "prompt_tokens": 1659,
+      "completion_tokens": 41,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.61,
+          "prompt_tokens": 1659,
+          "completion_tokens": 41,
+          "content": "{\"lignes\":[{\"poste\":\"Fonds commercial\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.B.autres",
+      "cote": "ACTIF",
+      "poste": "Autres immobilisations incorporelles",
+      "image": "data/rows/actif.B.autres.png",
+      "latency_s": 3.22,
+      "prompt_tokens": 1671,
+      "completion_tokens": 67,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.22,
+          "prompt_tokens": 1671,
+          "completion_tokens": 67,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Autres immobilisations incorporelles\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "image": "data/rows/actif.C.png",
+      "latency_s": 3.97,
+      "prompt_tokens": 1677,
+      "completion_tokens": 99,
+      "values": {
+        "brut": 2875189.17,
+        "amortissements": 715927.61,
+        "montant_net_n": 2159261.56,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.97,
+          "prompt_tokens": 1677,
+          "completion_tokens": 99,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"IMMOBILISATIONS CORPORELLES (C)\",\n      \"brut\": 2875189.17,\n      \"amortissements\": 715927.61,\n      \"montant_net_n\": 2159261.56,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.D",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS FINANCIERES (D)",
+      "image": "data/rows/actif.D.png",
+      "latency_s": 3.48,
+      "prompt_tokens": 1679,
+      "completion_tokens": 78,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 6000.0,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.48,
+          "prompt_tokens": 1679,
+          "completion_tokens": 78,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"IMMOBILISATIONS FINANCIERES (D)\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": 6000.00,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.E",
+      "cote": "ACTIF",
+      "poste": "ECARTS DE CONVERSION (E)",
+      "image": "data/rows/actif.E.png",
+      "latency_s": 3.13,
+      "prompt_tokens": 1669,
+      "completion_tokens": 66,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.13,
+          "prompt_tokens": 1669,
+          "completion_tokens": 66,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"ECARTS DE CONVERSION (E)\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.E.diminution",
+      "cote": "ACTIF",
+      "poste": "Diminution des creances immobilisees",
+      "image": "data/rows/actif.E.diminution.png",
+      "latency_s": 3.16,
+      "prompt_tokens": 1671,
+      "completion_tokens": 67,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.16,
+          "prompt_tokens": 1671,
+          "completion_tokens": 67,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Diminution des creances immobilisees\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.E.augmentation",
+      "cote": "ACTIF",
+      "poste": "Augmentation des dettes de financement",
+      "image": "data/rows/actif.E.augmentation.png",
+      "latency_s": 3.26,
+      "prompt_tokens": 1669,
+      "completion_tokens": 72,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 200000.0,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.26,
+          "prompt_tokens": 1669,
+          "completion_tokens": 72,
+          "content": "{\n    \"lignes\": [\n        {\n            \"poste\": \"Augmentation des dettes de financement\",\n            \"brut\": null,\n            \"amortissements\": null,\n            \"montant_net_n\": 200000,\n            \"montant_net_n1\": null\n        }\n    ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "image": "data/rows/actif.TOTAL_I.png",
+      "latency_s": 3.86,
+      "prompt_tokens": 1672,
+      "completion_tokens": 96,
+      "values": {
+        "brut": 2924404.17,
+        "amortissements": 727469.2,
+        "montant_net_n": 2196934.97,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.86,
+          "prompt_tokens": 1672,
+          "completion_tokens": 96,
+          "content": "{\n    \"lignes\": [\n        {\n            \"poste\": \"TOTAL I (A+B+C+D+E)\",\n            \"brut\": 2924404.17,\n            \"amortissements\": 727469.20,\n            \"montant_net_n\": 2196934.97,\n            \"montant_net_n1\": null\n        }\n    ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.F",
+      "cote": "ACTIF",
+      "poste": "STOCKS (F)",
+      "image": "data/rows/actif.F.png",
+      "latency_s": 3.02,
+      "prompt_tokens": 1663,
+      "completion_tokens": 63,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.02,
+          "prompt_tokens": 1663,
+          "completion_tokens": 63,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"STOCKS (F)\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.F.marchandises",
+      "cote": "ACTIF",
+      "poste": "Marchandises",
+      "image": "data/rows/actif.F.marchandises.png",
+      "latency_s": 2.47,
+      "prompt_tokens": 1659,
+      "completion_tokens": 41,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.47,
+          "prompt_tokens": 1659,
+          "completion_tokens": 41,
+          "content": "{\"lignes\":[{\"poste\":\"Marchandises\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.F.matieres",
+      "cote": "ACTIF",
+      "poste": "Matieres et fournitures consommables",
+      "image": "data/rows/actif.F.matieres.png",
+      "latency_s": 2.62,
+      "prompt_tokens": 1669,
+      "completion_tokens": 46,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.62,
+          "prompt_tokens": 1669,
+          "completion_tokens": 46,
+          "content": "{\"lignes\":[{\"poste\":\"Matieres et fournitures consommables\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.F.produits_en_cours",
+      "cote": "ACTIF",
+      "poste": "Produits en cours",
+      "image": "data/rows/actif.F.produits_en_cours.png",
+      "latency_s": 2.55,
+      "prompt_tokens": 1661,
+      "completion_tokens": 42,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.55,
+          "prompt_tokens": 1661,
+          "completion_tokens": 42,
+          "content": "{\"lignes\":[{\"poste\":\"Produits en cours\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.F.produits_intermediaires",
+      "cote": "ACTIF",
+      "poste": "Produits intermediaires et produits residuels",
+      "image": "data/rows/actif.F.produits_intermediaires.png",
+      "latency_s": 3.26,
+      "prompt_tokens": 1671,
+      "completion_tokens": 67,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.26,
+          "prompt_tokens": 1671,
+          "completion_tokens": 67,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Produits intermediaires et produits residuels\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.F.produits_finis",
+      "cote": "ACTIF",
+      "poste": "Produits finis",
+      "image": "data/rows/actif.F.produits_finis.png",
+      "latency_s": 2.64,
+      "prompt_tokens": 1661,
+      "completion_tokens": 42,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.64,
+          "prompt_tokens": 1661,
+          "completion_tokens": 42,
+          "content": "{\"lignes\":[{\"poste\":\"Produits finis\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G",
+      "cote": "ACTIF",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "image": "data/rows/actif.G.png",
+      "latency_s": 3.71,
+      "prompt_tokens": 1679,
+      "completion_tokens": 89,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 655652.39,
+        "montant_net_n1": 114018.46
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.71,
+          "prompt_tokens": 1679,
+          "completion_tokens": 89,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"CREANCES DE L'ACTIF CIRCULANT (G)\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": 655652.39,\n      \"montant_net_n1\": 114018.46\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.fournisseurs",
+      "cote": "ACTIF",
+      "poste": "Fournisseurs, debiteurs avances et acomptes",
+      "image": "data/rows/actif.G.fournisseurs.png",
+      "latency_s": 2.87,
+      "prompt_tokens": 1683,
+      "completion_tokens": 54,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.87,
+          "prompt_tokens": 1683,
+          "completion_tokens": 54,
+          "content": "{\"lignes\":[{\"poste\":\"Fournisseurs, debiteurs avances et acomptes\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.clients",
+      "cote": "ACTIF",
+      "poste": "Clients et comptes rattaches",
+      "image": "data/rows/actif.G.clients.png",
+      "latency_s": 2.94,
+      "prompt_tokens": 1665,
+      "completion_tokens": 60,
+      "values": {
+        "brut": 304200.0,
+        "amortissements": null,
+        "montant_net_n": 304200.0,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.94,
+          "prompt_tokens": 1665,
+          "completion_tokens": 60,
+          "content": "{\"lignes\":[{\"poste\":\"Clients et comptes rattaches\",\"brut\":304200.00,\"amortissements\":null,\"montant_net_n\":304200.00,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.personnel",
+      "cote": "ACTIF",
+      "poste": "Personnel",
+      "image": "data/rows/actif.G.personnel.png",
+      "latency_s": 2.45,
+      "prompt_tokens": 1657,
+      "completion_tokens": 40,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.45,
+          "prompt_tokens": 1657,
+          "completion_tokens": 40,
+          "content": "{\"lignes\":[{\"poste\":\"Personnel\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "image": "data/rows/actif.G.etat.png",
+      "latency_s": 3.41,
+      "prompt_tokens": 1657,
+      "completion_tokens": 78,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 351452.39,
+        "montant_net_n1": 114018.46
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.41,
+          "prompt_tokens": 1657,
+          "completion_tokens": 78,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Etat\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": 351452.39,\n      \"montant_net_n1\": 114018.46\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.associes",
+      "cote": "ACTIF",
+      "poste": "Comptes d'associes",
+      "image": "data/rows/actif.G.associes.png",
+      "latency_s": 3.16,
+      "prompt_tokens": 1667,
+      "completion_tokens": 65,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.16,
+          "prompt_tokens": 1667,
+          "completion_tokens": 65,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Comptes d'associes\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.autres",
+      "cote": "ACTIF",
+      "poste": "Autres debiteurs",
+      "image": "data/rows/actif.G.autres.png",
+      "latency_s": 2.58,
+      "prompt_tokens": 1663,
+      "completion_tokens": 43,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.58,
+          "prompt_tokens": 1663,
+          "completion_tokens": 43,
+          "content": "{\"lignes\":[{\"poste\":\"Autres debiteurs\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.G.regularisation",
+      "cote": "ACTIF",
+      "poste": "Comptes de regularisation - actif",
+      "image": "data/rows/actif.G.regularisation.png",
+      "latency_s": 3.27,
+      "prompt_tokens": 1671,
+      "completion_tokens": 67,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.27,
+          "prompt_tokens": 1671,
+          "completion_tokens": 67,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Comptes de regularisation - actif\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.H",
+      "cote": "ACTIF",
+      "poste": "TITRES ET VALEURS DE PLACEMENT (H)",
+      "image": "data/rows/actif.H.png",
+      "latency_s": 3.41,
+      "prompt_tokens": 1679,
+      "completion_tokens": 71,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.41,
+          "prompt_tokens": 1679,
+          "completion_tokens": 71,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"TITRES ET VALEURS DE PLACEMENT (H)\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.I",
+      "cote": "ACTIF",
+      "poste": "ECARTS DE CONVERSION - ACTIF (I)",
+      "image": "data/rows/actif.I.png",
+      "latency_s": 5.32,
+      "prompt_tokens": 1675,
+      "completion_tokens": 69,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 5.32,
+          "prompt_tokens": 1675,
+          "completion_tokens": 69,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"ECARTS DE CONVERSION - ACTIF (I)\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": null,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.TOTAL_II",
+      "cote": "ACTIF",
+      "poste": "TOTAL II (F+G+H+I)",
+      "image": "data/rows/actif.TOTAL_II.png",
+      "latency_s": 3.67,
+      "prompt_tokens": 1675,
+      "completion_tokens": 86,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 655652.39,
+        "montant_net_n1": 114018.46
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.67,
+          "prompt_tokens": 1675,
+          "completion_tokens": 86,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"TOTAL II (F+G+H+I)\",\n      \"brut\": null,\n      \"amortissements\": null,\n      \"montant_net_n\": 655652.39,\n      \"montant_net_n1\": 114018.46\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.TRESO",
+      "cote": "ACTIF",
+      "poste": "TRESORERIE - ACTIF",
+      "image": "data/rows/actif.TRESO.png",
+      "latency_s": 3.16,
+      "prompt_tokens": 1601,
+      "completion_tokens": 67,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 0.0,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.16,
+          "prompt_tokens": 1601,
+          "completion_tokens": 67,
+          "content": "{\n    \"lignes\": [\n        {\n            \"poste\": \"TRESORERIE - ACTIF\",\n            \"brut\": null,\n            \"amortissements\": null,\n            \"montant_net_n\": 0,\n            \"montant_net_n1\": null\n        }\n    ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "image": "data/rows/actif.TRESO.cheques.png",
+      "latency_s": 3.64,
+      "prompt_tokens": 1689,
+      "completion_tokens": 83,
+      "values": {
+        "brut": 53863.55,
+        "amortissements": null,
+        "montant_net_n": 101962.6,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.64,
+          "prompt_tokens": 1689,
+          "completion_tokens": 83,
+          "content": "{\n  \"lignes\": [\n    {\n      \"poste\": \"Cheques et valeurs a encaisser\",\n      \"brut\": 53863.55,\n      \"amortissements\": null,\n      \"montant_net_n\": 101962.60,\n      \"montant_net_n1\": null\n    }\n  ]\n}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "actif.TRESO.banque",
+      "cote": "ACTIF",
+      "poste": "Banque, T.G et C.C.P.",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "actif.TRESO.caisses",
+      "cote": "ACTIF",
+      "poste": "Caisses, regies d'avances et accreditifs",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "actif.TOTAL_III",
+      "cote": "ACTIF",
+      "poste": "TOTAL III",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A",
+      "cote": "PASSIF",
+      "poste": "CAPITAUX PROPRES",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.capital",
+      "cote": "PASSIF",
+      "poste": "Capital social ou personnel (1)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.moins_actionnaires",
+      "cote": "PASSIF",
+      "poste": "Moins: actionnaires, capital souscrit non appele",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.capital_appele",
+      "cote": "PASSIF",
+      "poste": "Capital appele",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.dont_verse",
+      "cote": "PASSIF",
+      "poste": "dont verse",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.prime",
+      "cote": "PASSIF",
+      "poste": "Prime d'emission, de fusion, d'apport",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.ecarts",
+      "cote": "PASSIF",
+      "poste": "Ecarts de reevaluation",
+      "image": "data/rows/passif.A.ecarts.png",
+      "latency_s": 2.5,
+      "prompt_tokens": 1659,
+      "completion_tokens": 31,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 0.18,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "content": "",
+          "valid": false,
+          "error": "Aucun objet JSON dans la reponse"
+        },
+        {
+          "attempt": 2,
+          "latency_s": 2.5,
+          "prompt_tokens": 1659,
+          "completion_tokens": 31,
+          "content": "{\"lignes\":[{\"poste\":\"Ecarts de reevaluation\",\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.A.reserve_legale",
+      "cote": "PASSIF",
+      "poste": "Reserves legales",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.autres_reserves",
+      "cote": "PASSIF",
+      "poste": "Autres reserves",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.reports",
+      "cote": "PASSIF",
+      "poste": "Reports a nouveau (2)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.resultats_instance",
+      "cote": "PASSIF",
+      "poste": "Resultats nets en instance d'affectation (2)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.resultat",
+      "cote": "PASSIF",
+      "poste": "Resultat net de l'exercice (2)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.A.total",
+      "cote": "PASSIF",
+      "poste": "TOTAL DES CAPITAUX PROPRES (A)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.B",
+      "cote": "PASSIF",
+      "poste": "CAPITAUX PROPRES ASSIMILES (B)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.B.subventions",
+      "cote": "PASSIF",
+      "poste": "Subventions d'investissement",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.B.provisions",
+      "cote": "PASSIF",
+      "poste": "Provisions reglementees",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.C",
+      "cote": "PASSIF",
+      "poste": "DETTES DE FINANCEMENT (C)",
+      "image": "data/rows/passif.C.png",
+      "latency_s": 3.17,
+      "prompt_tokens": 1667,
+      "completion_tokens": 52,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 1486688.47,
+        "montant_net_n1": 637378.9
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 0.21,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "content": "",
+          "valid": false,
+          "error": "Aucun objet JSON dans la reponse"
+        },
+        {
+          "attempt": 2,
+          "latency_s": 3.17,
+          "prompt_tokens": 1667,
+          "completion_tokens": 52,
+          "content": "{\"lignes\":[{\"poste\":\"DETTES DE FINANCEMENT (C)\",\"montant_net_n\":1486688.47,\"montant_net_n1\":637378.90}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.D",
+      "cote": "PASSIF",
+      "poste": "PROVISIONS DURABLES POUR RISQUES ET CHARGES (D)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.D.risques",
+      "cote": "PASSIF",
+      "poste": "Provisions pour risques",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.D.charges",
+      "cote": "PASSIF",
+      "poste": "Provisions pour charges",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.E",
+      "cote": "PASSIF",
+      "poste": "ECARTS DE CONVERSION - PASSIF (E)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.E.augmentation",
+      "cote": "PASSIF",
+      "poste": "Augmentation des creances immobilisees",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.E.diminution",
+      "cote": "PASSIF",
+      "poste": "Diminution des dettes de financement",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.TOTAL_I",
+      "cote": "PASSIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.F",
+      "cote": "PASSIF",
+      "poste": "DETTES DU PASSIF CIRCULANT (F)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.F.fournisseurs",
+      "cote": "PASSIF",
+      "poste": "Fournisseurs et comptes rattaches",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.F.clients",
+      "cote": "PASSIF",
+      "poste": "Clients crediteurs, avances et acomptes",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.F.personnel",
+      "cote": "PASSIF",
+      "poste": "Personnel",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.F.organismes",
+      "cote": "PASSIF",
+      "poste": "Organismes sociaux",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.F.etat",
+      "cote": "PASSIF",
+      "poste": "Etat",
+      "image": "data/rows/passif.F.etat.png",
+      "latency_s": 3.15,
+      "prompt_tokens": 1614,
+      "completion_tokens": 36,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 160700.0,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.15,
+          "prompt_tokens": 1614,
+          "completion_tokens": 36,
+          "content": "{\"lignes\":[{\"poste\":\"Etat\",\"montant_net_n\":160700.00,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.F.associes",
+      "cote": "PASSIF",
+      "poste": "Comptes d'associes",
+      "image": "data/rows/passif.F.associes.png",
+      "latency_s": 2.71,
+      "prompt_tokens": 1624,
+      "completion_tokens": 49,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 854563.13,
+        "montant_net_n1": 269813.13
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.71,
+          "prompt_tokens": 1624,
+          "completion_tokens": 49,
+          "content": "{\"lignes\":[{\"poste\":\"Comptes d'associes\",\"montant_net_n\":854563.13,\"montant_net_n1\":269813.13}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.F.autres",
+      "cote": "PASSIF",
+      "poste": "Autres creanciers",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.F.regularisation",
+      "cote": "PASSIF",
+      "poste": "Comptes de regularisation - Passif",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.G",
+      "cote": "PASSIF",
+      "poste": "AUTRES PROVISIONS POUR RISQUES ET CHARGES (G)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.H",
+      "cote": "PASSIF",
+      "poste": "ECARTS DE CONVERSION - PASSIF (H)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.TOTAL_II",
+      "cote": "PASSIF",
+      "poste": "TOTAL II (F+G+H)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.TRESO",
+      "cote": "PASSIF",
+      "poste": "TRESORERIE - PASSIF",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.TRESO.escompte",
+      "cote": "PASSIF",
+      "poste": "Credit d'escompte",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.TRESO.tresorerie",
+      "cote": "PASSIF",
+      "poste": "Credit de tresorerie",
+      "image": "data/rows/passif.TRESO.tresorerie.png",
+      "latency_s": 2.71,
+      "prompt_tokens": 1663,
+      "completion_tokens": 31,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": null,
+        "montant_net_n1": null
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 0.13,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "content": "",
+          "valid": false,
+          "error": "Aucun objet JSON dans la reponse"
+        },
+        {
+          "attempt": 2,
+          "latency_s": 2.71,
+          "prompt_tokens": 1663,
+          "completion_tokens": 31,
+          "content": "{\"lignes\":[{\"poste\":\"Credit de tresorerie\",\"montant_net_n\":null,\"montant_net_n1\":null}]}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "passif.TRESO.banques",
+      "cote": "PASSIF",
+      "poste": "Banques (soldes crediteurs)",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.TOTAL_III",
+      "cote": "PASSIF",
+      "poste": "TOTAL III",
+      "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+    },
+    {
+      "id": "passif.TOTAL_GENERAL",
+      "cote": "PASSIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "image": "data/rows/passif.TOTAL_GENERAL.png",
+      "latency_s": 2.69,
+      "prompt_tokens": 1625,
+      "completion_tokens": 51,
+      "values": {
+        "brut": null,
+        "amortissements": null,
+        "montant_net_n": 3494702.04,
+        "montant_net_n1": 1426960.3
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.69,
+          "prompt_tokens": 1625,
+          "completion_tokens": 51,
+          "content": "{\"lignes\":[{\"poste\":\"TOTAL GENERAL I + II + III\",\"montant_net_n\":3494702.04,\"montant_net_n1\":1426960.30}]}",
+          "valid": true
+        }
+      ]
+    }
+  ]
+}

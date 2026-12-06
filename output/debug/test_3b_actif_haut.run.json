@@ -1,0 +1,52 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5vl:3b",
+  "host": "http://127.0.0.1:11500",
+  "pdf": "data/raw/bilan_group_4.pdf",
+  "elapsed_s": 26.13,
+  "metadata": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "latency_s": 9.5,
+        "prompt_tokens": 1318,
+        "completion_tokens": 72,
+        "content": "{\n  \"raison_sociale\": \"GHALINA RENT CAR\",\n  \"identifiant_fiscal\": null,\n  \"exercice_debut\": \"2024-01-01\",\n  \"exercice_fin\": \"2024-12-31\",\n  \"modele\": \"Normal\"\n}",
+        "valid": true
+      }
+    ],
+    "latency_s": 9.5,
+    "payload": {
+      "raison_sociale": "GHALINA RENT CAR",
+      "identifiant_fiscal": null,
+      "exercice_debut": "2024-01-01",
+      "exercice_fin": "2024-12-31",
+      "modele": "Normal"
+    }
+  },
+  "blocks": [
+    {
+      "name": "actif_haut",
+      "cote": "ACTIF",
+      "image": "data/crops/actif_haut.png",
+      "nb_lignes_attendues": 26,
+      "nb_lignes_recues": 26,
+      "latency_s": 15.91,
+      "prompt_tokens": 3503,
+      "completion_tokens": 1156,
+      "warnings": [],
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 15.91,
+          "prompt_tokens": 3503,
+          "completion_tokens": 1156,
+          "content": "{\"lignes\":[\n  {\"poste\":\"IMMOBILISATIONS EN NON VALEURS (A)\",\"brut\":43215.00,\"amortissements\":11541.59,\"montant_net_n\":31673.41,\"montant_net_n1\":19148.12},\n  {\"poste\":\"Frais preliminaires\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Charges a repartir sur plusieurs exercices\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Primes de remboursement des obligations\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"IMMOBILISATIONS INCORPORELLES (B)\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Immobilisations en recherche et developpement\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Brevets, marques, droits et valeur similaires\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Fonds commercial\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Autres immobilisations incorporelles\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"IMMOBILISATIONS CORPORELLES (C)\",\"brut\":2875189.17,\"amortissements\":715927.61,\"montant_net_n\":2159261.56,\"montant_net_n1\":1221273.34},\n  {\"poste\":\"Terrains\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Constructions\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Installations techniques, materiel et outillage\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Materiel de transport\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Mobilier materiel de bureau et amenagement divers\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Autres immobilisations corporelles\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Immobilisations corporelles en cours\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"IMMOBILISATIONS FINANCIERES (D)\",\"brut\":6000.00,\"amortissements\":null,\"montant_net_n\":6000.00,\"montant_net_n1\":6000.00},\n  {\"poste\":\"Prets immobilises\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Autres creances financieres\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Titres de participation\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Autres titres immobilises\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"ECARTS DE CONVERSION (E)\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Diminution des creances immobilisees\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"Augmentation des dettes de financement\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null},\n  {\"poste\":\"TOTAL I (A+B+C+D+E)\",\"brut\":null,\"amortissements\":null,\"montant_net_n\":null,\"montant_net_n1\":null}\n]}",
+          "valid": true
+        }
+      ]
+    }
+  ],
+  "lignes_remplies": 3,
+  "lignes_total": 93
+}

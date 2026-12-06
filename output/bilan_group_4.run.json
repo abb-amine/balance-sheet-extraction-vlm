@@ -1,0 +1,4752 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5vl:7b",
+  "host": "http://127.0.0.1:11500",
+  "mode": "cell_by_cell+multi_variantes",
+  "variantes": [
+    "gray",
+    "otsu",
+    "adaptive"
+  ],
+  "elapsed_s": 3.11,
+  "metadata": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "latency_s": 2.4,
+        "prompt_tokens": 1350,
+        "completion_tokens": 80,
+        "content": "{\n  \"raison_sociale\": \"GHALINA RENT CAR\",\n  \"identifiant_fiscal\": \"52042720\",\n  \"exercice_debut\": \"2024-01-01\",\n  \"exercice_fin\": \"2024-12-31\",\n  \"modele\": \"Normal\"\n}",
+        "valid": true
+      },
+      {
+        "attempt": 1,
+        "latency_s": 0.52,
+        "prompt_tokens": 1321,
+        "completion_tokens": 17,
+        "content": "{\"identifiant_fiscal\": \"52522728\"}",
+        "valid": true
+      }
+    ],
+    "latency_s": 0.52,
+    "payload": {
+      "raison_sociale": "GHALINA RENT CAR",
+      "identifiant_fiscal": "52522728",
+      "exercice_debut": "2024-01-01",
+      "exercice_fin": "2024-12-31",
+      "modele": "Normal"
+    },
+    "identifiant_fiscal_source": "crop dedie (8 chiffres)"
+  },
+  "cellules_non_vides": 64,
+  "cellules_lues": 64,
+  "cellules_attendues": 64,
+  "cellules_valeur_non_nulle": 64,
+  "cellules_manquantes": [],
+  "completude": 1.0,
+  "cellules_null_ou_erreur": 0,
+  "cellules_unanimes": 51,
+  "cellules_instables": 13,
+  "cellules_glyphes_incoherents": 5,
+  "latence_moyenne_s": 4.1,
+  "latence_totale_vlm_s": 262.27,
+  "appels_vlm": 192,
+  "cells": [
+    {
+      "row_id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.A__brut.png",
+      "box": [
+        1223,
+        284,
+        1363,
+        311
+      ],
+      "glyphes": 7,
+      "texte": "43 215.00",
+      "valeur": 43215.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 3.77,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "43 215.00",
+          "valeur": 43215.0,
+          "latency_s": 1.68,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.68,
+              "prompt_tokens": 1457,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"43 215.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "43215.00",
+          "valeur": 43215.0,
+          "latency_s": 1.65,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.65,
+              "prompt_tokens": 1457,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"43215.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "43215.00",
+          "valeur": 43215.0,
+          "latency_s": 0.44,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.44,
+              "prompt_tokens": 1457,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"43215.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "field": "amortissements",
+      "page": 1,
+      "image": "data/cells/actif.A__amortissements.png",
+      "box": [
+        1515,
+        282,
+        1650,
+        311
+      ],
+      "glyphes": 7,
+      "texte": "11 541.59",
+      "valeur": 11541.59,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 4.01,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "11 541.59",
+          "valeur": 11541.59,
+          "latency_s": 1.72,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.72,
+              "prompt_tokens": 1477,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"11 541.59\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "11 541.59",
+          "valeur": 11541.59,
+          "latency_s": 1.8,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.8,
+              "prompt_tokens": 1477,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"11 541.59\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "11 541.59",
+          "valeur": 11541.59,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1477,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"11 541.59\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.A__montant_net_n.png",
+      "box": [
+        1797,
+        284,
+        1933,
+        311
+      ],
+      "glyphes": 8,
+      "texte": "31 673.41",
+      "valeur": 31673.41,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 3.8,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "31 673.41",
+          "valeur": 31673.41,
+          "latency_s": 1.68,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.68,
+              "prompt_tokens": 1440,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"31 673.41\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "31 673.41",
+          "valeur": 31673.41,
+          "latency_s": 1.67,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.67,
+              "prompt_tokens": 1440,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"31 673.41\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "31 673.41",
+          "valeur": 31673.41,
+          "latency_s": 0.45,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.45,
+              "prompt_tokens": 1440,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"31 673.41\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.A__montant_net_n1.png",
+      "box": [
+        2143,
+        284,
+        2277,
+        311
+      ],
+      "glyphes": 7,
+      "texte": "10 748.17",
+      "valeur": 10748.17,
+      "selection": "consensus",
+      "accord": 1,
+      "n_variantes": 3,
+      "n_variantes_lues": 1,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 3.9,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "10 748.17",
+          "valeur": 10748.17,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1498,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"10 748.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "10]48.12",
+          "valeur": null,
+          "latency_s": 1.72,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.72,
+              "prompt_tokens": 1498,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"10]48.12\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "10]48.12",
+          "valeur": null,
+          "latency_s": 0.43,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.43,
+              "prompt_tokens": 1498,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"10]48.12\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.C__brut.png",
+      "box": [
+        1179,
+        831,
+        1361,
+        864
+      ],
+      "glyphes": 9,
+      "texte": "2875189.17",
+      "valeur": 2875189.17,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 3.96,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "2875189.17",
+          "valeur": 2875189.17,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1454,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"2875189.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "2875189.17",
+          "valeur": 2875189.17,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1454,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"2875189.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "2875189.17",
+          "valeur": 2875189.17,
+          "latency_s": 0.47,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.47,
+              "prompt_tokens": 1454,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"2875189.17\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "field": "amortissements",
+      "page": 1,
+      "image": "data/cells/actif.C__amortissements.png",
+      "box": [
+        1495,
+        831,
+        1648,
+        864
+      ],
+      "glyphes": 8,
+      "texte": "715 927.61",
+      "valeur": 715927.61,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.95,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "715 927.61",
+          "valeur": 715927.61,
+          "latency_s": 1.71,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.71,
+              "prompt_tokens": 1441,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"715 927.61\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "715 927.61",
+          "valeur": 715927.61,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1441,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"715 927.61\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "715 927.61",
+          "valeur": 715927.61,
+          "latency_s": 0.48,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.48,
+              "prompt_tokens": 1441,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"715 927.61\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.C__montant_net_n.png",
+      "box": [
+        1753,
+        831,
+        1935,
+        865
+      ],
+      "glyphes": 9,
+      "texte": "2 159 261.56",
+      "valeur": 2159261.56,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 4.11,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "2 159 261.56",
+          "valeur": 2159261.56,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1456,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 159 261.56\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "2 159 261.56",
+          "valeur": 2159261.56,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1456,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 159 261.56\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "2 159 261.56",
+          "valeur": 2159261.56,
+          "latency_s": 0.53,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.53,
+              "prompt_tokens": 1456,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 159 261.56\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.C__montant_net_n1.png",
+      "box": [
+        2097,
+        832,
+        2277,
+        865
+      ],
+      "glyphes": 9,
+      "texte": "1221273.34",
+      "valeur": 1221273.34,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 3.97,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "1221273.34",
+          "valeur": 1221273.34,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1460,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1221273.34\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "1221273.34",
+          "valeur": 1221273.34,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1460,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1221273.34\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "1221273.34",
+          "valeur": 1221273.34,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1460,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1221273.34\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.D",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS FINANCIERES (D)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.D__brut.png",
+      "box": [
+        1237,
+        1297,
+        1360,
+        1330
+      ],
+      "glyphes": 6,
+      "texte": "6 000.00",
+      "valeur": 6000.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 6,
+      "coherent_glyphes": true,
+      "latency_s": 3.86,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "6 000.00",
+          "valeur": 6000.0,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1461,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"6 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "6 000.00",
+          "valeur": 6000.0,
+          "latency_s": 1.69,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.69,
+              "prompt_tokens": 1461,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"6 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "6 000.00",
+          "valeur": 6000.0,
+          "latency_s": 0.44,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.44,
+              "prompt_tokens": 1461,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"6 000.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.D",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS FINANCIERES (D)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.D__montant_net_n.png",
+      "box": [
+        1809,
+        1297,
+        1933,
+        1330
+      ],
+      "glyphes": 6,
+      "texte": "6000.00",
+      "valeur": 6000.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 6,
+      "coherent_glyphes": true,
+      "latency_s": 3.86,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "6000.00",
+          "valeur": 6000.0,
+          "latency_s": 1.68,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.68,
+              "prompt_tokens": 1463,
+              "completion_tokens": 14,
+              "content": "{\"texte\": \"6000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "6 000.00",
+          "valeur": 6000.0,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1463,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"6 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "6 000.00",
+          "valeur": 6000.0,
+          "latency_s": 0.44,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.44,
+              "prompt_tokens": 1463,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"6 000.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.D",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS FINANCIERES (D)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.D__montant_net_n1.png",
+      "box": [
+        2151,
+        1297,
+        2275,
+        1330
+      ],
+      "glyphes": 9,
+      "texte": "600000000",
+      "valeur": 600000000.0,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 3.88,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "60000.00",
+          "valeur": 60000.0,
+          "latency_s": 1.69,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.69,
+              "prompt_tokens": 1467,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"60000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "600000000",
+          "valeur": 600000000.0,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1467,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"600000000\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "600000000",
+          "valeur": 600000000.0,
+          "latency_s": 0.46,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.46,
+              "prompt_tokens": 1467,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"600000000\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_I__brut.png",
+      "box": [
+        1177,
+        1784,
+        1359,
+        1817
+      ],
+      "glyphes": 9,
+      "texte": "2924 404.17",
+      "valeur": 2924404.17,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 4.01,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "2924 404.17",
+          "valeur": 2924404.17,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1452,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"2924 404.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "2924404.17",
+          "valeur": 2924404.17,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1452,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"2924404.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "2924404.17",
+          "valeur": 2924404.17,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1452,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"2924404.17\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "amortissements",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_I__amortissements.png",
+      "box": [
+        1491,
+        1784,
+        1645,
+        1817
+      ],
+      "glyphes": 9,
+      "texte": "727 469.20",
+      "valeur": 727469.2,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.0,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "727 469.20",
+          "valeur": 727469.2,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1458,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"727 469.20\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "727 469.20",
+          "valeur": 727469.2,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1458,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"727 469.20\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "727 469.20",
+          "valeur": 727469.2,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1458,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"727 469.20\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_I__montant_net_n.png",
+      "box": [
+        1751,
+        1786,
+        1931,
+        1818
+      ],
+      "glyphes": 9,
+      "texte": "2 196 934.97",
+      "valeur": 2196934.97,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 4.17,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "2 196 934.97",
+          "valeur": 2196934.97,
+          "latency_s": 1.81,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.81,
+              "prompt_tokens": 1472,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 196 934.97\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "2 196 934.97",
+          "valeur": 2196934.97,
+          "latency_s": 1.82,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.82,
+              "prompt_tokens": 1472,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 196 934.97\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "2 196 934.97",
+          "valeur": 2196934.97,
+          "latency_s": 0.54,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.54,
+              "prompt_tokens": 1472,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 196 934.97\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_I__montant_net_n1.png",
+      "box": [
+        2093,
+        1786,
+        2275,
+        1818
+      ],
+      "glyphes": 9,
+      "texte": "1246 421.46",
+      "valeur": 1246421.46,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 4.14,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "1246 421.46",
+          "valeur": 1246421.46,
+          "latency_s": 1.81,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.81,
+              "prompt_tokens": 1476,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"1246 421.46\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "1246 421.46",
+          "valeur": 1246421.46,
+          "latency_s": 1.82,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.82,
+              "prompt_tokens": 1476,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"1246 421.46\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "1246 421.46",
+          "valeur": 1246421.46,
+          "latency_s": 0.51,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.51,
+              "prompt_tokens": 1476,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"1246 421.46\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G",
+      "cote": "ACTIF",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.G__brut.png",
+      "box": [
+        1203,
+        2200,
+        1358,
+        2230
+      ],
+      "glyphes": 8,
+      "texte": "655 652.39",
+      "valeur": 655652.39,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.12,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1475,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 1.8,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.8,
+              "prompt_tokens": 1475,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 0.53,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.53,
+              "prompt_tokens": 1475,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G",
+      "cote": "ACTIF",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.G__montant_net_n.png",
+      "box": [
+        1773,
+        2200,
+        1930,
+        2230
+      ],
+      "glyphes": 8,
+      "texte": "655 652,39",
+      "valeur": 655652.39,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.09,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "655 652,39",
+          "valeur": 655652.39,
+          "latency_s": 1.78,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.78,
+              "prompt_tokens": 1477,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652,39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1477,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 0.52,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.52,
+              "prompt_tokens": 1477,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G",
+      "cote": "ACTIF",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.G__montant_net_n1.png",
+      "box": [
+        2119,
+        2200,
+        2273,
+        2230
+      ],
+      "glyphes": 8,
+      "texte": "114018.46",
+      "valeur": 114018.46,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.99,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "114018.46",
+          "valeur": 114018.46,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1481,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.46\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "114018.46",
+          "valeur": 114018.46,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1481,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.46\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "114018.46",
+          "valeur": 114018.46,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1481,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.46\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.clients",
+      "cote": "ACTIF",
+      "poste": "Clients et comptes rattaches",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.G.clients__brut.png",
+      "box": [
+        1203,
+        2324,
+        1358,
+        2352
+      ],
+      "glyphes": 8,
+      "texte": "304 200.00",
+      "valeur": 304200.0,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 4.11,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "30+200.00",
+          "valeur": 30200.0,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1487,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"30+200.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "304 200.00",
+          "valeur": 304200.0,
+          "latency_s": 1.84,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.84,
+              "prompt_tokens": 1487,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"304 200.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "304 200.00",
+          "valeur": 304200.0,
+          "latency_s": 0.51,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.51,
+              "prompt_tokens": 1487,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"304 200.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.clients",
+      "cote": "ACTIF",
+      "poste": "Clients et comptes rattaches",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.G.clients__montant_net_n.png",
+      "box": [
+        1775,
+        2324,
+        1930,
+        2352
+      ],
+      "glyphes": 8,
+      "texte": "304 200.00",
+      "valeur": 304200.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.04,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "304 200.00",
+          "valeur": 304200.0,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1489,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"304 200.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "304 200.00",
+          "valeur": 304200.0,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1489,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"304 200.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "304 200.00",
+          "valeur": 304200.0,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1489,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"304 200.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__brut.png",
+      "box": [
+        1203,
+        2440,
+        1358,
+        2463
+      ],
+      "glyphes": 9,
+      "texte": "351 452.59",
+      "valeur": 351452.59,
+      "selection": "consensus",
+      "accord": 1,
+      "n_variantes": 3,
+      "n_variantes_lues": 1,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 1.95,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "351 452.59",
+          "valeur": 351452.59,
+          "latency_s": 1.95,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.95,
+              "prompt_tokens": 1462,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"351 452.59\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": null,
+          "valeur": null,
+          "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+        },
+        {
+          "variante": "adaptive",
+          "texte": null,
+          "valeur": null,
+          "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__montant_net_n.png",
+      "box": [
+        1773,
+        2440,
+        1929,
+        2465
+      ],
+      "glyphes": 8,
+      "texte": "551 452.39",
+      "valeur": 551452.39,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.0,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "551 452.34",
+          "valeur": 551452.34,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1464,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"551 452.34\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "551 452.39",
+          "valeur": 551452.39,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1464,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"551 452.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "551 452.39",
+          "valeur": 551452.39,
+          "latency_s": 0.48,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.48,
+              "prompt_tokens": 1464,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"551 452.39\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__montant_net_n1.png",
+      "box": [
+        2119,
+        2440,
+        2273,
+        2465
+      ],
+      "glyphes": 8,
+      "texte": "114018.40",
+      "valeur": 114018.4,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.87,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "114018.40",
+          "valeur": 114018.4,
+          "latency_s": 1.68,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.68,
+              "prompt_tokens": 1450,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.40\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "114018.40",
+          "valeur": 114018.4,
+          "latency_s": 1.72,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.72,
+              "prompt_tokens": 1450,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.40\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "114018.40",
+          "valeur": 114018.4,
+          "latency_s": 0.47,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.47,
+              "prompt_tokens": 1450,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018.40\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_II",
+      "cote": "ACTIF",
+      "poste": "TOTAL II (F+G+H+I)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_II__brut.png",
+      "box": [
+        1203,
+        2812,
+        1357,
+        2840
+      ],
+      "glyphes": 8,
+      "texte": "655 652.39",
+      "valeur": 655652.39,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.08,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 1.8,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.8,
+              "prompt_tokens": 1493,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 1.81,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.81,
+              "prompt_tokens": 1493,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 0.47,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.47,
+              "prompt_tokens": 1493,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_II",
+      "cote": "ACTIF",
+      "poste": "TOTAL II (F+G+H+I)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_II__montant_net_n.png",
+      "box": [
+        1773,
+        2812,
+        1929,
+        2840
+      ],
+      "glyphes": 8,
+      "texte": "655 652.39",
+      "valeur": 655652.39,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.05,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 1.78,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.78,
+              "prompt_tokens": 1495,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1495,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "655 652.39",
+          "valeur": 655652.39,
+          "latency_s": 0.48,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.48,
+              "prompt_tokens": 1495,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"655 652.39\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_II",
+      "cote": "ACTIF",
+      "poste": "TOTAL II (F+G+H+I)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_II__montant_net_n1.png",
+      "box": [
+        2117,
+        2812,
+        2273,
+        2842
+      ],
+      "glyphes": 9,
+      "texte": "114018,46",
+      "valeur": 114018.46,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.0,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "114018,46",
+          "valeur": 114018.46,
+          "latency_s": 1.77,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.77,
+              "prompt_tokens": 1480,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018,46\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "114018,46",
+          "valeur": 114018.46,
+          "latency_s": 1.77,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.77,
+              "prompt_tokens": 1480,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018,46\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "114018,46",
+          "valeur": 114018.46,
+          "latency_s": 0.46,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.46,
+              "prompt_tokens": 1480,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"114018,46\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__brut.png",
+      "box": [
+        1219,
+        2966,
+        1357,
+        2996
+      ],
+      "glyphes": 7,
+      "texte": "53 863.55",
+      "valeur": 53863.55,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 3.95,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1470,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1470,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 0.46,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.46,
+              "prompt_tokens": 1470,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__montant_net_n.png",
+      "box": [
+        1789,
+        2966,
+        1927,
+        2996
+      ],
+      "glyphes": 7,
+      "texte": "53 863.55",
+      "valeur": 53863.55,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 4.01,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 1.77,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.77,
+              "prompt_tokens": 1472,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1472,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "53 863.55",
+          "valeur": 53863.55,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1472,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"53 863.55\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__montant_net_n1.png",
+      "box": [
+        2117,
+        2968,
+        2273,
+        2996
+      ],
+      "glyphes": 10,
+      "texte": "10 962.60",
+      "valeur": 10962.6,
+      "selection": "consensus",
+      "accord": 1,
+      "n_variantes": 3,
+      "n_variantes_lues": 1,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": false,
+      "latency_s": 4.04,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "10 962.60",
+          "valeur": 10962.6,
+          "latency_s": 1.77,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.77,
+              "prompt_tokens": 1499,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"10 962.60\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "10] 962.60",
+          "valeur": null,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1499,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"10] 962.60\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "10] 962.60",
+          "valeur": null,
+          "latency_s": 0.48,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.48,
+              "prompt_tokens": 1499,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"10] 962.60\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.banque",
+      "cote": "ACTIF",
+      "poste": "Banque, T.G et C.C.P.",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.banque__brut.png",
+      "box": [
+        1203,
+        3026,
+        1357,
+        3060
+      ],
+      "glyphes": 7,
+      "texte": "588 251.13",
+      "valeur": 588251.13,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.1,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "588 751.13",
+          "valeur": 588751.13,
+          "latency_s": 1.81,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.81,
+              "prompt_tokens": 1491,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"588 751.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "588 251.13",
+          "valeur": 588251.13,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1491,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"588 251.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "588 251.13",
+          "valeur": 588251.13,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1491,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"588 251.13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.banque",
+      "cote": "ACTIF",
+      "poste": "Banque, T.G et C.C.P.",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.banque__montant_net_n.png",
+      "box": [
+        1771,
+        3026,
+        1927,
+        3060
+      ],
+      "glyphes": 8,
+      "texte": "588 251.13",
+      "valeur": 588251.13,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.0,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "588 251.13",
+          "valeur": 588251.13,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1439,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"588 251.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "588 251.13",
+          "valeur": 588251.13,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1439,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"588 251.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "588 251.13",
+          "valeur": 588251.13,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1439,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"588 251.13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.banque",
+      "cote": "ACTIF",
+      "poste": "Banque, T.G et C.C.P.",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.banque__montant_net_n1.png",
+      "box": [
+        2149,
+        3026,
+        2271,
+        3060
+      ],
+      "glyphes": 6,
+      "texte": "5 406.18",
+      "valeur": 5406.18,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 6,
+      "coherent_glyphes": true,
+      "latency_s": 3.8,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "-5 406.15",
+          "valeur": -5406.15,
+          "latency_s": 1.69,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.69,
+              "prompt_tokens": 1446,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"-5 406.15\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "5 406.18",
+          "valeur": 5406.18,
+          "latency_s": 1.68,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.68,
+              "prompt_tokens": 1446,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"5 406.18\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "5 406.18",
+          "valeur": 5406.18,
+          "latency_s": 0.43,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.43,
+              "prompt_tokens": 1446,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"5 406.18\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_III",
+      "cote": "ACTIF",
+      "poste": "TOTAL III",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_III__brut.png",
+      "box": [
+        1203,
+        3098,
+        1357,
+        3131
+      ],
+      "glyphes": 8,
+      "texte": "642 114,68",
+      "valeur": 642114.68,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.99,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "642 114,68",
+          "valeur": 642114.68,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"642 114,68\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "642 114,68",
+          "valeur": 642114.68,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"642 114,68\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "642 114,68",
+          "valeur": 642114.68,
+          "latency_s": 0.52,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.52,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"642 114,68\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_III",
+      "cote": "ACTIF",
+      "poste": "TOTAL III",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_III__montant_net_n.png",
+      "box": [
+        1771,
+        3098,
+        1928,
+        3131
+      ],
+      "glyphes": 8,
+      "texte": "642 114.68",
+      "valeur": 642114.68,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.93,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "642 114.68",
+          "valeur": 642114.68,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1449,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"642 114.68\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "642 114.68",
+          "valeur": 642114.68,
+          "latency_s": 1.7,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.7,
+              "prompt_tokens": 1449,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"642 114.68\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "642 114.68",
+          "valeur": 642114.68,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1449,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"642 114.68\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_III",
+      "cote": "ACTIF",
+      "poste": "TOTAL III",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_III__montant_net_n1.png",
+      "box": [
+        2115,
+        3098,
+        2273,
+        3133
+      ],
+      "glyphes": 8,
+      "texte": "107 368.74",
+      "valeur": 107368.74,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.9,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "107 368.74",
+          "valeur": 107368.74,
+          "latency_s": 1.7,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.7,
+              "prompt_tokens": 1434,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"107 368.74\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "107 368.74",
+          "valeur": 107368.74,
+          "latency_s": 1.69,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.69,
+              "prompt_tokens": 1434,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"107 368.74\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "107 368.74",
+          "valeur": 107368.74,
+          "latency_s": 0.51,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.51,
+              "prompt_tokens": 1434,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"107 368.74\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_GENERAL__brut.png",
+      "box": [
+        1177,
+        3172,
+        1357,
+        3203
+      ],
+      "glyphes": 9,
+      "texte": "4222171.24",
+      "valeur": 4222171.24,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 3.95,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "4222171.24",
+          "valeur": 4222171.24,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1468,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"4222171.24\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "4222171.24",
+          "valeur": 4222171.24,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1468,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"4222171.24\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "4222171.24",
+          "valeur": 4222171.24,
+          "latency_s": 0.48,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.48,
+              "prompt_tokens": 1468,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"4222171.24\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "amortissements",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_GENERAL__amortissements.png",
+      "box": [
+        1489,
+        3172,
+        1642,
+        3203
+      ],
+      "glyphes": 9,
+      "texte": "727 469.20",
+      "valeur": 727469.2,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.0,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "727 469.20",
+          "valeur": 727469.2,
+          "latency_s": 1.77,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.77,
+              "prompt_tokens": 1456,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"727 469.20\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "727 469.20",
+          "valeur": 727469.2,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1456,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"727 469.20\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "727 469.20",
+          "valeur": 727469.2,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1456,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"727 469.20\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_GENERAL__montant_net_n.png",
+      "box": [
+        1747,
+        3172,
+        1928,
+        3203
+      ],
+      "glyphes": 9,
+      "texte": "3 494 702.04",
+      "valeur": 3494702.04,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 4.11,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "3 494 702.04",
+          "valeur": 3494702.04,
+          "latency_s": 1.78,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.78,
+              "prompt_tokens": 1470,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"3 494 702.04\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "3 494 702.04",
+          "valeur": 3494702.04,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1470,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"3 494 702.04\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "3 494 702.04",
+          "valeur": 3494702.04,
+          "latency_s": 0.54,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.54,
+              "prompt_tokens": 1470,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"3 494 702.04\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_GENERAL__montant_net_n1.png",
+      "box": [
+        2091,
+        3172,
+        2271,
+        3205
+      ],
+      "glyphes": 11,
+      "texte": "1 467 808,70",
+      "valeur": 1467808.7,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": false,
+      "latency_s": 4.11,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "1 467 860,70",
+          "valeur": 1467860.7,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1456,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"1 467 860,70\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "1 467 808,70",
+          "valeur": 1467808.7,
+          "latency_s": 1.79,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.79,
+              "prompt_tokens": 1456,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"1 467 808,70\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "1 467 808,70",
+          "valeur": 1467808.7,
+          "latency_s": 0.53,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.53,
+              "prompt_tokens": 1456,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"1 467 808,70\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.capital",
+      "cote": "PASSIF",
+      "poste": "Capital social ou personnel (1)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.capital__montant_net_n.png",
+      "box": [
+        1693,
+        244,
+        1851,
+        272
+      ],
+      "glyphes": 8,
+      "texte": "500 000,00",
+      "valeur": 500000.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.91,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "500 000,00",
+          "valeur": 500000.0,
+          "latency_s": 1.7,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.7,
+              "prompt_tokens": 1450,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000,00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "500 000,00",
+          "valeur": 500000.0,
+          "latency_s": 1.71,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.71,
+              "prompt_tokens": 1450,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000,00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "500 000,00",
+          "valeur": 500000.0,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1450,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000,00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.capital",
+      "cote": "PASSIF",
+      "poste": "Capital social ou personnel (1)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.A.capital__montant_net_n1.png",
+      "box": [
+        2097,
+        244,
+        2257,
+        272
+      ],
+      "glyphes": 8,
+      "texte": "500 000.00",
+      "valeur": 500000.0,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.98,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "-500 000.00",
+          "valeur": -500000.0,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1454,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"-500 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "500 000.00",
+          "valeur": 500000.0,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1454,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "500 000.00",
+          "valeur": 500000.0,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1454,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.capital_appele",
+      "cote": "PASSIF",
+      "poste": "Capital appele",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.capital_appele__montant_net_n.png",
+      "box": [
+        1693,
+        356,
+        1851,
+        390
+      ],
+      "glyphes": 8,
+      "texte": "500 000.00",
+      "valeur": 500000.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.98,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "500 000.00",
+          "valeur": 500000.0,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1448,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "500 000.00",
+          "valeur": 500000.0,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1448,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "500 000.00",
+          "valeur": 500000.0,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1448,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.capital_appele",
+      "cote": "PASSIF",
+      "poste": "Capital appele",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.A.capital_appele__montant_net_n1.png",
+      "box": [
+        2097,
+        356,
+        2257,
+        390
+      ],
+      "glyphes": 10,
+      "texte": "500 (00).00",
+      "valeur": 50000.0,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": false,
+      "latency_s": 3.92,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "500 (000.00)",
+          "valeur": 500000.0,
+          "latency_s": 1.77,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.77,
+              "prompt_tokens": 1452,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"500 (000.00)\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "500 (00).00",
+          "valeur": 50000.0,
+          "latency_s": 1.7,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.7,
+              "prompt_tokens": 1452,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"500 (00).00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "500 (00).00",
+          "valeur": 50000.0,
+          "latency_s": 0.45,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.45,
+              "prompt_tokens": 1452,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"500 (00).00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.dont_verse",
+      "cote": "PASSIF",
+      "poste": "dont verse",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.dont_verse__montant_net_n.png",
+      "box": [
+        1103,
+        399,
+        1263,
+        433
+      ],
+      "glyphes": 8,
+      "texte": "500 000.00",
+      "valeur": 500000.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.95,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "500 000.00",
+          "valeur": 500000.0,
+          "latency_s": 1.72,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.72,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "500 000.00",
+          "valeur": 500000.0,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "500 000.00",
+          "valeur": 500000.0,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"500 000.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.reports",
+      "cote": "PASSIF",
+      "poste": "Reports a nouveau (2)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.reports__montant_net_n.png",
+      "box": [
+        1699,
+        672,
+        1849,
+        703
+      ],
+      "glyphes": 7,
+      "texte": "-14 383,33",
+      "valeur": -14383.33,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 3.88,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "-14 383,33",
+          "valeur": -14383.33,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1450,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"-14 383,33\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "-14383,33",
+          "valeur": -14383.33,
+          "latency_s": 1.68,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.68,
+              "prompt_tokens": 1450,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"-14383,33\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "-14383,33",
+          "valeur": -14383.33,
+          "latency_s": 0.45,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.45,
+              "prompt_tokens": 1450,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"-14383,33\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.reports",
+      "cote": "PASSIF",
+      "poste": "Reports a nouveau (2)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.A.reports__montant_net_n1.png",
+      "box": [
+        2103,
+        672,
+        2255,
+        703
+      ],
+      "glyphes": 7,
+      "texte": "-55 231.73",
+      "valeur": -55231.73,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 3.88,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "-55 231.73",
+          "valeur": -55231.73,
+          "latency_s": 1.7,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.7,
+              "prompt_tokens": 1454,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"-55 231.73\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "-55 231.73",
+          "valeur": -55231.73,
+          "latency_s": 1.71,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.71,
+              "prompt_tokens": 1454,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"-55 231.73\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "-55 231.73",
+          "valeur": -55231.73,
+          "latency_s": 0.47,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.47,
+              "prompt_tokens": 1454,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"-55 231.73\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.resultat",
+      "cote": "PASSIF",
+      "poste": "Resultat net de l'exercice (2)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.resultat__montant_net_n.png",
+      "box": [
+        1691,
+        785,
+        1849,
+        816
+      ],
+      "glyphes": 8,
+      "texte": "504 133.77",
+      "valeur": 504133.77,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.07,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "504 133.77",
+          "valeur": 504133.77,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1474,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"504 133.77\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "504 133.77",
+          "valeur": 504133.77,
+          "latency_s": 1.81,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.81,
+              "prompt_tokens": 1474,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"504 133.77\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "504 133.77",
+          "valeur": 504133.77,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1474,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"504 133.77\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.total",
+      "cote": "PASSIF",
+      "poste": "TOTAL DES CAPITAUX PROPRES (A)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.total__montant_net_n.png",
+      "box": [
+        1691,
+        848,
+        1851,
+        878
+      ],
+      "glyphes": 8,
+      "texte": "989 750,44",
+      "valeur": 989750.44,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.06,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "989 750,44",
+          "valeur": 989750.44,
+          "latency_s": 1.78,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.78,
+              "prompt_tokens": 1492,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"989 750,44\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "989750,44",
+          "valeur": 989750.44,
+          "latency_s": 1.78,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.78,
+              "prompt_tokens": 1492,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"989750,44\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "989750,44",
+          "valeur": 989750.44,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1492,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"989750,44\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.total",
+      "cote": "PASSIF",
+      "poste": "TOTAL DES CAPITAUX PROPRES (A)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.A.total__montant_net_n1.png",
+      "box": [
+        2095,
+        846,
+        2255,
+        878
+      ],
+      "glyphes": 8,
+      "texte": "444 768.27",
+      "valeur": 444768.27,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.27,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "444 768.27",
+          "valeur": 444768.27,
+          "latency_s": 1.84,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.84,
+              "prompt_tokens": 1477,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"444 768.27\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "444 768.27",
+          "valeur": 444768.27,
+          "latency_s": 1.94,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.94,
+              "prompt_tokens": 1477,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"444 768.27\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "444 768.27",
+          "valeur": 444768.27,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1477,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"444 768.27\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.C",
+      "cote": "PASSIF",
+      "poste": "DETTES DE FINANCEMENT (C)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.C__montant_net_n.png",
+      "box": [
+        1669,
+        1098,
+        1849,
+        1126
+      ],
+      "glyphes": 9,
+      "texte": "1 486 688.47",
+      "valeur": 1486688.47,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 7.18,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "1 486 688.47",
+          "valeur": 1486688.47,
+          "latency_s": 4.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 4.75,
+              "prompt_tokens": 1507,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"1 486 688.47\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "1 486 688.47",
+          "valeur": 1486688.47,
+          "latency_s": 1.84,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.84,
+              "prompt_tokens": 1507,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"1 486 688.47\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "1 486 688.47",
+          "valeur": 1486688.47,
+          "latency_s": 0.59,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.59,
+              "prompt_tokens": 1507,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"1 486 688.47\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.C",
+      "cote": "PASSIF",
+      "poste": "DETTES DE FINANCEMENT (C)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.C__montant_net_n1.png",
+      "box": [
+        2095,
+        1098,
+        2257,
+        1126
+      ],
+      "glyphes": 8,
+      "texte": "637 378.90",
+      "valeur": 637378.9,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.92,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "637 378.90",
+          "valeur": 637378.9,
+          "latency_s": 2.59,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 2.59,
+              "prompt_tokens": 1457,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"637 378.90\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "637 378.90",
+          "valeur": 637378.9,
+          "latency_s": 1.84,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.84,
+              "prompt_tokens": 1457,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"637 378.90\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "637 378.90",
+          "valeur": 637378.9,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1457,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"637 378.90\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_I",
+      "cote": "PASSIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_I__montant_net_n.png",
+      "box": [
+        1665,
+        1666,
+        1849,
+        1692
+      ],
+      "glyphes": 9,
+      "texte": "2 476 438.91",
+      "valeur": 2476438.91,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 7.09,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "2 476 453.91",
+          "valeur": 2476453.91,
+          "latency_s": 3.42,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 3.42,
+              "prompt_tokens": 1464,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 476 453.91\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "2 476 438.91",
+          "valeur": 2476438.91,
+          "latency_s": 2.19,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 2.19,
+              "prompt_tokens": 1464,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 476 438.91\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "2 476 438.91",
+          "valeur": 2476438.91,
+          "latency_s": 1.48,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.48,
+              "prompt_tokens": 1464,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"2 476 438.91\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_I",
+      "cote": "PASSIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_I__montant_net_n1.png",
+      "box": [
+        2071,
+        1666,
+        2255,
+        1690
+      ],
+      "glyphes": 10,
+      "texte": "1182 147.17",
+      "valeur": 1182147.17,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 5.36,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "11 521.17",
+          "valeur": 11521.17,
+          "latency_s": 2.22,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 2.22,
+              "prompt_tokens": 1485,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"11 521.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "1182 147.17",
+          "valeur": 1182147.17,
+          "latency_s": 2.03,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 2.03,
+              "prompt_tokens": 1485,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"1182 147.17\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "1182 147.17",
+          "valeur": 1182147.17,
+          "latency_s": 1.11,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.11,
+              "prompt_tokens": 1485,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"1182 147.17\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F",
+      "cote": "PASSIF",
+      "poste": "DETTES DU PASSIF CIRCULANT (F)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F__montant_net_n.png",
+      "box": [
+        1667,
+        1720,
+        1847,
+        1753
+      ],
+      "glyphes": 9,
+      "texte": "1018263.13",
+      "valeur": 1018263.13,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 5.62,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "1018263.13",
+          "valeur": 1018263.13,
+          "latency_s": 2.85,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 2.85,
+              "prompt_tokens": 1456,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1018263.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "1018263.13",
+          "valeur": 1018263.13,
+          "latency_s": 2.27,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 2.27,
+              "prompt_tokens": 1456,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1018263.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "1018263.13",
+          "valeur": 1018263.13,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1456,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1018263.13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F",
+      "cote": "PASSIF",
+      "poste": "DETTES DU PASSIF CIRCULANT (F)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.F__montant_net_n1.png",
+      "box": [
+        2095,
+        1719,
+        2255,
+        1753
+      ],
+      "glyphes": 8,
+      "texte": "344 813.13",
+      "valeur": 344813.13,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.04,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "344 813.13",
+          "valeur": 344813.13,
+          "latency_s": 1.84,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.84,
+              "prompt_tokens": 1461,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"344 813.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "344813.13",
+          "valeur": 344813.13,
+          "latency_s": 1.73,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.73,
+              "prompt_tokens": 1461,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"344813.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "344813.13",
+          "valeur": 344813.13,
+          "latency_s": 0.47,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.47,
+              "prompt_tokens": 1461,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"344813.13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.fournisseurs",
+      "cote": "PASSIF",
+      "poste": "Fournisseurs et comptes rattaches",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F.fournisseurs__montant_net_n.png",
+      "box": [
+        1725,
+        1790,
+        1849,
+        1815
+      ],
+      "glyphes": 6,
+      "texte": "3 000.00",
+      "valeur": 3000.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 6,
+      "coherent_glyphes": true,
+      "latency_s": 3.91,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "3 000.00",
+          "valeur": 3000.0,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1469,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"3 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "3 000.00",
+          "valeur": 3000.0,
+          "latency_s": 1.7,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.7,
+              "prompt_tokens": 1469,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"3 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "3 000.00",
+          "valeur": 3000.0,
+          "latency_s": 0.46,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.46,
+              "prompt_tokens": 1469,
+              "completion_tokens": 15,
+              "content": "{\"texte\": \"3 000.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.fournisseurs",
+      "cote": "PASSIF",
+      "poste": "Fournisseurs et comptes rattaches",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.F.fournisseurs__montant_net_n1.png",
+      "box": [
+        2111,
+        1790,
+        2255,
+        1815
+      ],
+      "glyphes": 7,
+      "texte": "75 000.00",
+      "valeur": 75000.0,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 7,
+      "coherent_glyphes": true,
+      "latency_s": 4.37,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "75 000.00",
+          "valeur": 75000.0,
+          "latency_s": 1.76,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.76,
+              "prompt_tokens": 1496,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"75 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "75 000.00",
+          "valeur": 75000.0,
+          "latency_s": 1.78,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.78,
+              "prompt_tokens": 1496,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"75 000.00\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "75 000.00",
+          "valeur": 75000.0,
+          "latency_s": 0.83,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.83,
+              "prompt_tokens": 1496,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"75 000.00\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.etat",
+      "cote": "PASSIF",
+      "poste": "Etat",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F.etat__montant_net_n.png",
+      "box": [
+        1693,
+        2017,
+        1849,
+        2043
+      ],
+      "glyphes": 12,
+      "texte": "160.782.331",
+      "valeur": 160782331.0,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": false,
+      "latency_s": 4.09,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "160.700.000",
+          "valeur": 160700000.0,
+          "latency_s": 1.8,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.8,
+              "prompt_tokens": 1446,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"160.700.000\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "160.782.331",
+          "valeur": 160782331.0,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1446,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"160.782.331\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "160.782.331",
+          "valeur": 160782331.0,
+          "latency_s": 0.54,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.54,
+              "prompt_tokens": 1446,
+              "completion_tokens": 18,
+              "content": "{\"texte\": \"160.782.331\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.associes",
+      "cote": "PASSIF",
+      "poste": "Comptes d'associes",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F.associes__montant_net_n.png",
+      "box": [
+        1689,
+        2071,
+        1847,
+        2099
+      ],
+      "glyphes": 8,
+      "texte": "854 563.13",
+      "valeur": 854563.13,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 3.97,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "854 563.13",
+          "valeur": 854563.13,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1451,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"854 563.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "854 563,13",
+          "valeur": 854563.13,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1451,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"854 563,13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "854 563,13",
+          "valeur": 854563.13,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1451,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"854 563,13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.associes",
+      "cote": "PASSIF",
+      "poste": "Comptes d'associes",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.F.associes__montant_net_n1.png",
+      "box": [
+        2095,
+        2071,
+        2255,
+        2099
+      ],
+      "glyphes": 8,
+      "texte": "269813.33",
+      "valeur": 269813.33,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.05,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "269 813.73",
+          "valeur": 269813.73,
+          "latency_s": 1.81,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.81,
+              "prompt_tokens": 1455,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"269 813.73\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "269813.33",
+          "valeur": 269813.33,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1455,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"269813.33\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "269813.33",
+          "valeur": 269813.33,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1455,
+              "completion_tokens": 16,
+              "content": "{\"texte\": \"269813.33\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_II",
+      "cote": "PASSIF",
+      "poste": "TOTAL II (F+G+H)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_II__montant_net_n.png",
+      "box": [
+        1665,
+        2400,
+        1849,
+        2428
+      ],
+      "glyphes": 9,
+      "texte": "1018263,13",
+      "valeur": 1018263.13,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 3.98,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "1018263,13",
+          "valeur": 1018263.13,
+          "latency_s": 1.74,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.74,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1018263,13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "1018263,13",
+          "valeur": 1018263.13,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1018263,13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "1018263,13",
+          "valeur": 1018263.13,
+          "latency_s": 0.49,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.49,
+              "prompt_tokens": 1447,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"1018263,13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_II",
+      "cote": "PASSIF",
+      "poste": "TOTAL II (F+G+H)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_II__montant_net_n1.png",
+      "box": [
+        2093,
+        2400,
+        2255,
+        2428
+      ],
+      "glyphes": 8,
+      "texte": "344 813.13",
+      "valeur": 344813.13,
+      "selection": "consensus",
+      "accord": 2,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 8,
+      "coherent_glyphes": true,
+      "latency_s": 4.03,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "344 613.13",
+          "valeur": 344613.13,
+          "latency_s": 1.75,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.75,
+              "prompt_tokens": 1458,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"344 613.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "344 813.13",
+          "valeur": 344813.13,
+          "latency_s": 1.78,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.78,
+              "prompt_tokens": 1458,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"344 813.13\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "344 813.13",
+          "valeur": 344813.13,
+          "latency_s": 0.5,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.5,
+              "prompt_tokens": 1458,
+              "completion_tokens": 17,
+              "content": "{\"texte\": \"344 813.13\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_GENERAL",
+      "cote": "PASSIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_GENERAL__montant_net_n.png",
+      "box": [
+        1663,
+        2753,
+        1849,
+        2785
+      ],
+      "glyphes": 11,
+      "texte": "3 494 702.04",
+      "valeur": 3494702.04,
+      "selection": "consensus",
+      "accord": 3,
+      "n_variantes": 3,
+      "n_variantes_lues": 3,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": false,
+      "latency_s": 4.24,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "3 494 702.04",
+          "valeur": 3494702.04,
+          "latency_s": 1.81,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.81,
+              "prompt_tokens": 1470,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"3 494 702.04\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": "3 494 702.04",
+          "valeur": 3494702.04,
+          "latency_s": 1.85,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.85,
+              "prompt_tokens": 1470,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"3 494 702.04\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "adaptive",
+          "texte": "3 494 702.04",
+          "valeur": 3494702.04,
+          "latency_s": 0.58,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 0.58,
+              "prompt_tokens": 1470,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"3 494 702.04\"}",
+              "valid": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_GENERAL",
+      "cote": "PASSIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_GENERAL__montant_net_n1.png",
+      "box": [
+        2069,
+        2753,
+        2255,
+        2785
+      ],
+      "glyphes": 10,
+      "texte": "1 426 960,30",
+      "valeur": 1426960.3,
+      "selection": "consensus",
+      "accord": 1,
+      "n_variantes": 3,
+      "n_variantes_lues": 1,
+      "chiffres_transcrits": 9,
+      "coherent_glyphes": true,
+      "latency_s": 1.94,
+      "variantes": [
+        {
+          "variante": "gray",
+          "texte": "1 426 960,30",
+          "valeur": 1426960.3,
+          "latency_s": 1.94,
+          "attempts": [
+            {
+              "attempt": 1,
+              "latency_s": 1.94,
+              "prompt_tokens": 1474,
+              "completion_tokens": 19,
+              "content": "{\"texte\": \"1 426 960,30\"}",
+              "valid": true
+            }
+          ]
+        },
+        {
+          "variante": "otsu",
+          "texte": null,
+          "valeur": null,
+          "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+        },
+        {
+          "variante": "adaptive",
+          "texte": null,
+          "valeur": null,
+          "error": "Sortie VLM invalide apres 2 essais : Aucun objet JSON dans la reponse"
+        }
+      ]
+    }
+  ]
+}

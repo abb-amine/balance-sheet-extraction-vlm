@@ -1,0 +1,597 @@
+{
+  "fichiers": {
+    "gt": "bilan_group_4.pdf",
+    "prediction": "bilan_group_4.pdf"
+  },
+  "cellules": {
+    "champs_gt_non_nuls": 67,
+    "corrects": 34,
+    "erreurs": 10,
+    "manquants": 23,
+    "inventes": 15,
+    "nulls_corrects": 202,
+    "toutes_cellules": 284,
+    "exactitude_champs": 0.5075,
+    "precision": 0.5763,
+    "rappel": 0.5075,
+    "f1": 0.5862,
+    "exactitude_toutes_cellules": 0.831,
+    "mae_mad": 537977.53
+  },
+  "lignes": {
+    "lignes_gt_non_vides": 27,
+    "lignes_strictement_exactes": 10,
+    "lignes_avec_erreur": 24,
+    "lignes_vides_correctes": 59,
+    "lignes_couvertes": 12,
+    "exactitude_lignes_stricte": 0.2941
+  },
+  "par_colonne": {
+    "ACTIF.amortissements": {
+      "gt_non_nuls": 4,
+      "corrects": 1,
+      "erreurs": 0,
+      "manquants": 3,
+      "inventes": 1,
+      "exactitude": 0.25
+    },
+    "ACTIF.brut": {
+      "gt_non_nuls": 13,
+      "corrects": 8,
+      "erreurs": 3,
+      "manquants": 2,
+      "inventes": 3,
+      "exactitude": 0.6154
+    },
+    "ACTIF.montant_net_n": {
+      "gt_non_nuls": 13,
+      "corrects": 4,
+      "erreurs": 6,
+      "manquants": 3,
+      "inventes": 3,
+      "exactitude": 0.3077
+    },
+    "ACTIF.montant_net_n1": {
+      "gt_non_nuls": 12,
+      "corrects": 4,
+      "erreurs": 0,
+      "manquants": 8,
+      "inventes": 4,
+      "exactitude": 0.3333
+    },
+    "PASSIF.montant_net_n": {
+      "gt_non_nuls": 14,
+      "corrects": 12,
+      "erreurs": 1,
+      "manquants": 1,
+      "inventes": 4,
+      "exactitude": 0.8571
+    },
+    "PASSIF.montant_net_n1": {
+      "gt_non_nuls": 11,
+      "corrects": 5,
+      "erreurs": 0,
+      "manquants": 6,
+      "inventes": 0,
+      "exactitude": 0.4545
+    }
+  },
+  "par_rubrique": {
+    "ACTIF.A": {
+      "gt_non_nuls": 4,
+      "corrects": 1,
+      "erreurs": 1,
+      "manquants": 2,
+      "inventes": 0,
+      "exactitude": 0.25
+    },
+    "ACTIF.C": {
+      "gt_non_nuls": 4,
+      "corrects": 4,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.D": {
+      "gt_non_nuls": 3,
+      "corrects": 3,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "ACTIF.G": {
+      "gt_non_nuls": 8,
+      "corrects": 3,
+      "erreurs": 2,
+      "manquants": 3,
+      "inventes": 7,
+      "exactitude": 0.375
+    },
+    "ACTIF.TOTAL_GENERAL": {
+      "gt_non_nuls": 4,
+      "corrects": 1,
+      "erreurs": 1,
+      "manquants": 2,
+      "inventes": 0,
+      "exactitude": 0.25
+    },
+    "ACTIF.TOTAL_I": {
+      "gt_non_nuls": 4,
+      "corrects": 1,
+      "erreurs": 1,
+      "manquants": 2,
+      "inventes": 0,
+      "exactitude": 0.25
+    },
+    "ACTIF.TOTAL_II": {
+      "gt_non_nuls": 3,
+      "corrects": 2,
+      "erreurs": 0,
+      "manquants": 1,
+      "inventes": 0,
+      "exactitude": 0.6667
+    },
+    "ACTIF.TOTAL_III": {
+      "gt_non_nuls": 3,
+      "corrects": 2,
+      "erreurs": 0,
+      "manquants": 1,
+      "inventes": 1,
+      "exactitude": 0.6667
+    },
+    "ACTIF.TRESO_ACTIF": {
+      "gt_non_nuls": 9,
+      "corrects": 0,
+      "erreurs": 4,
+      "manquants": 5,
+      "inventes": 3,
+      "exactitude": 0.0
+    },
+    "PASSIF.A": {
+      "gt_non_nuls": 10,
+      "corrects": 8,
+      "erreurs": 0,
+      "manquants": 2,
+      "inventes": 2,
+      "exactitude": 0.8
+    },
+    "PASSIF.C": {
+      "gt_non_nuls": 2,
+      "corrects": 2,
+      "erreurs": 0,
+      "manquants": 0,
+      "inventes": 0,
+      "exactitude": 1.0
+    },
+    "PASSIF.F": {
+      "gt_non_nuls": 7,
+      "corrects": 4,
+      "erreurs": 1,
+      "manquants": 2,
+      "inventes": 2,
+      "exactitude": 0.5714
+    },
+    "PASSIF.TOTAL_GENERAL": {
+      "gt_non_nuls": 2,
+      "corrects": 1,
+      "erreurs": 0,
+      "manquants": 1,
+      "inventes": 0,
+      "exactitude": 0.5
+    },
+    "PASSIF.TOTAL_I": {
+      "gt_non_nuls": 2,
+      "corrects": 1,
+      "erreurs": 0,
+      "manquants": 1,
+      "inventes": 0,
+      "exactitude": 0.5
+    },
+    "PASSIF.TOTAL_II": {
+      "gt_non_nuls": 2,
+      "corrects": 1,
+      "erreurs": 0,
+      "manquants": 1,
+      "inventes": 0,
+      "exactitude": 0.5
+    }
+  },
+  "erreurs": [
+    {
+      "type": "manquant",
+      "id": "actif.A",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "champ": "amortissements",
+      "gt": 11541.59,
+      "pred": null
+    },
+    {
+      "type": "erreur",
+      "id": "actif.A",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "champ": "montant_net_n",
+      "gt": 31673.41,
+      "pred": 43215.0,
+      "ecart": 11541.59
+    },
+    {
+      "type": "manquant",
+      "id": "actif.A",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "champ": "montant_net_n1",
+      "gt": 19148.12,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TOTAL_I",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "champ": "amortissements",
+      "gt": 727469.2,
+      "pred": null
+    },
+    {
+      "type": "erreur",
+      "id": "actif.TOTAL_I",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "champ": "montant_net_n",
+      "gt": 2196934.97,
+      "pred": 2924404.17,
+      "ecart": 727469.2
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TOTAL_I",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "champ": "montant_net_n1",
+      "gt": 1246421.46,
+      "pred": null
+    },
+    {
+      "type": "erreur",
+      "id": "actif.G",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "champ": "brut",
+      "gt": 655652.39,
+      "pred": 114018.46,
+      "ecart": -541633.93
+    },
+    {
+      "type": "erreur",
+      "id": "actif.G",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "champ": "montant_net_n",
+      "gt": 655652.39,
+      "pred": 114018.46,
+      "ecart": -541633.93
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.G.fournisseurs",
+      "poste": "Fournisseurs, debiteurs avances et acomptes",
+      "champ": "brut",
+      "gt": null,
+      "pred": 655652.39
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.G.fournisseurs",
+      "poste": "Fournisseurs, debiteurs avances et acomptes",
+      "champ": "montant_net_n",
+      "gt": null,
+      "pred": 655652.39
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.G.fournisseurs",
+      "poste": "Fournisseurs, debiteurs avances et acomptes",
+      "champ": "montant_net_n1",
+      "gt": null,
+      "pred": 655652.39
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.G.clients",
+      "poste": "Clients et comptes rattaches",
+      "champ": "montant_net_n1",
+      "gt": null,
+      "pred": 304200.0
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.G.personnel",
+      "poste": "Personnel",
+      "champ": "brut",
+      "gt": null,
+      "pred": 351452.39
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.G.personnel",
+      "poste": "Personnel",
+      "champ": "montant_net_n",
+      "gt": null,
+      "pred": 351452.39
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.G.personnel",
+      "poste": "Personnel",
+      "champ": "montant_net_n1",
+      "gt": null,
+      "pred": 351452.39
+    },
+    {
+      "type": "manquant",
+      "id": "actif.G.etat",
+      "poste": "Etat",
+      "champ": "brut",
+      "gt": 351452.39,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "actif.G.etat",
+      "poste": "Etat",
+      "champ": "montant_net_n",
+      "gt": 351452.39,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "actif.G.etat",
+      "poste": "Etat",
+      "champ": "montant_net_n1",
+      "gt": 114018.46,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TOTAL_II",
+      "poste": "TOTAL II (F+G+H+I)",
+      "champ": "montant_net_n1",
+      "gt": 114018.46,
+      "pred": null
+    },
+    {
+      "type": "erreur",
+      "id": "actif.TRESO",
+      "poste": "TRESORERIE - ACTIF",
+      "champ": "brut",
+      "gt": 642114.68,
+      "pred": 53863.55,
+      "ecart": -588251.13
+    },
+    {
+      "type": "erreur",
+      "id": "actif.TRESO",
+      "poste": "TRESORERIE - ACTIF",
+      "champ": "montant_net_n",
+      "gt": 642114.68,
+      "pred": 53863.55,
+      "ecart": -588251.13
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TRESO",
+      "poste": "TRESORERIE - ACTIF",
+      "champ": "montant_net_n1",
+      "gt": 107368.78,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TRESO.cheques",
+      "poste": "Cheques et valeurs a encaisser",
+      "champ": "brut",
+      "gt": 53863.55,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TRESO.cheques",
+      "poste": "Cheques et valeurs a encaisser",
+      "champ": "montant_net_n",
+      "gt": 53863.55,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TRESO.cheques",
+      "poste": "Cheques et valeurs a encaisser",
+      "champ": "montant_net_n1",
+      "gt": 101962.6,
+      "pred": null
+    },
+    {
+      "type": "erreur",
+      "id": "actif.TRESO.banque",
+      "poste": "Banque, T.G et C.C.P.",
+      "champ": "brut",
+      "gt": 588251.13,
+      "pred": 53863.55,
+      "ecart": -534387.58
+    },
+    {
+      "type": "erreur",
+      "id": "actif.TRESO.banque",
+      "poste": "Banque, T.G et C.C.P.",
+      "champ": "montant_net_n",
+      "gt": 588251.13,
+      "pred": 53863.55,
+      "ecart": -534387.58
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TRESO.banque",
+      "poste": "Banque, T.G et C.C.P.",
+      "champ": "montant_net_n1",
+      "gt": 5406.18,
+      "pred": null
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.TRESO.caisses",
+      "poste": "Caisses, regies d'avances et accreditifs",
+      "champ": "brut",
+      "gt": null,
+      "pred": 588251.13
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.TRESO.caisses",
+      "poste": "Caisses, regies d'avances et accreditifs",
+      "champ": "montant_net_n",
+      "gt": null,
+      "pred": 588251.13
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.TRESO.caisses",
+      "poste": "Caisses, regies d'avances et accreditifs",
+      "champ": "montant_net_n1",
+      "gt": null,
+      "pred": 5406.18
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "actif.TOTAL_III",
+      "poste": "TOTAL III",
+      "champ": "amortissements",
+      "gt": null,
+      "pred": 642114.68
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TOTAL_III",
+      "poste": "TOTAL III",
+      "champ": "montant_net_n",
+      "gt": 642114.68,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TOTAL_GENERAL",
+      "poste": "TOTAL GENERAL I + II + III",
+      "champ": "amortissements",
+      "gt": 727469.2,
+      "pred": null
+    },
+    {
+      "type": "erreur",
+      "id": "actif.TOTAL_GENERAL",
+      "poste": "TOTAL GENERAL I + II + III",
+      "champ": "montant_net_n",
+      "gt": 3494702.04,
+      "pred": 4222171.24,
+      "ecart": 727469.2
+    },
+    {
+      "type": "manquant",
+      "id": "actif.TOTAL_GENERAL",
+      "poste": "TOTAL GENERAL I + II + III",
+      "champ": "montant_net_n1",
+      "gt": 1467808.7,
+      "pred": null
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "passif.A.autres_reserves",
+      "poste": "Autres reserves",
+      "champ": "montant_net_n",
+      "gt": null,
+      "pred": -14383.33
+    },
+    {
+      "type": "manquant",
+      "id": "passif.A.reports",
+      "poste": "Reports a nouveau (2)",
+      "champ": "montant_net_n",
+      "gt": -14383.33,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "passif.A.reports",
+      "poste": "Reports a nouveau (2)",
+      "champ": "montant_net_n1",
+      "gt": -55231.73,
+      "pred": null
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "passif.A.resultats_instance",
+      "poste": "Resultats nets en instance d'affectation (2)",
+      "champ": "montant_net_n",
+      "gt": null,
+      "pred": -55231.73
+    },
+    {
+      "type": "manquant",
+      "id": "passif.TOTAL_I",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "champ": "montant_net_n1",
+      "gt": 1082147.17,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "passif.F.fournisseurs",
+      "poste": "Fournisseurs et comptes rattaches",
+      "champ": "montant_net_n1",
+      "gt": 75000.0,
+      "pred": null
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "passif.F.clients",
+      "poste": "Clients crediteurs, avances et acomptes",
+      "champ": "montant_net_n",
+      "gt": null,
+      "pred": 75000.0
+    },
+    {
+      "type": "valeur_inventee",
+      "id": "passif.F.associes",
+      "poste": "Comptes d'associes",
+      "champ": "montant_net_n",
+      "gt": null,
+      "pred": 854563.13
+    },
+    {
+      "type": "erreur",
+      "id": "passif.F.autres",
+      "poste": "Autres creanciers",
+      "champ": "montant_net_n",
+      "gt": 854563.13,
+      "pred": 269813.13,
+      "ecart": -584750.0
+    },
+    {
+      "type": "manquant",
+      "id": "passif.F.autres",
+      "poste": "Autres creanciers",
+      "champ": "montant_net_n1",
+      "gt": 269813.13,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "passif.TOTAL_II",
+      "poste": "TOTAL II (F+G+H)",
+      "champ": "montant_net_n1",
+      "gt": 344813.13,
+      "pred": null
+    },
+    {
+      "type": "manquant",
+      "id": "passif.TOTAL_GENERAL",
+      "poste": "TOTAL GENERAL I + II + III",
+      "champ": "montant_net_n1",
+      "gt": 1426960.3,
+      "pred": null
+    }
+  ]
+}

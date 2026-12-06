@@ -1,0 +1,117 @@
+{
+  "tol": 0.011,
+  "passes": 2,
+  "corrections": 9,
+  "abstentions": 0,
+  "journal": [
+    {
+      "passe": 1,
+      "contrainte": "rubrique.ACTIF.G.brut",
+      "libelle": "rubrique G - brut : en-tete = somme des lignes",
+      "cellule": "actif.G.etat.brut",
+      "ancien": 351452.59,
+      "nouveau": 351452.39,
+      "residu_avant": -0.2,
+      "distance_edition": 1,
+      "fiabilite": 0.333,
+      "violations": 2
+    },
+    {
+      "passe": 1,
+      "contrainte": "rubrique.ACTIF.G.montant_net_n",
+      "libelle": "rubrique G - montant_net_n : en-tete = somme des lignes",
+      "cellule": "actif.G.etat.montant_net_n",
+      "ancien": 551452.39,
+      "nouveau": 351452.39,
+      "residu_avant": -200000.0,
+      "distance_edition": 1,
+      "fiabilite": 0.667,
+      "violations": 2
+    },
+    {
+      "passe": 1,
+      "contrainte": "rubrique.ACTIF.G.montant_net_n1",
+      "libelle": "rubrique G - montant_net_n1 : en-tete = somme des lignes",
+      "cellule": "actif.G.etat.montant_net_n1",
+      "ancien": 114018.4,
+      "nouveau": 114018.46,
+      "residu_avant": 0.06,
+      "distance_edition": 1,
+      "fiabilite": 1.0,
+      "violations": 1
+    },
+    {
+      "passe": 1,
+      "contrainte": "rubrique.PASSIF.F.montant_net_n",
+      "libelle": "rubrique F - montant_net_n : en-tete = somme des lignes",
+      "cellule": "passif.F.etat.montant_net_n",
+      "ancien": 160782331.0,
+      "nouveau": 160700.0,
+      "residu_avant": -160621631.0,
+      "distance_edition": 5,
+      "fiabilite": 0.0,
+      "violations": 1
+    },
+    {
+      "passe": 1,
+      "contrainte": "rubrique.PASSIF.F.montant_net_n1",
+      "libelle": "rubrique F - montant_net_n1 : en-tete = somme des lignes",
+      "cellule": "passif.F.associes.montant_net_n1",
+      "ancien": 269813.33,
+      "nouveau": 269813.13,
+      "residu_avant": -0.2,
+      "distance_edition": 1,
+      "fiabilite": 0.667,
+      "violations": 1
+    },
+    {
+      "passe": 1,
+      "contrainte": "total.actif.TOTAL_GENERAL.montant_net_n1",
+      "libelle": "actif.TOTAL_GENERAL - montant_net_n1 : total = somme des composantes",
+      "cellule": "actif.TOTAL_III.montant_net_n1",
+      "ancien": 107368.74,
+      "nouveau": 107368.78,
+      "residu_avant": 0.04,
+      "distance_edition": 1,
+      "fiabilite": 1.0,
+      "violations": 2
+    },
+    {
+      "passe": 1,
+      "contrainte": "total.actif.TOTAL_I.montant_net_n1",
+      "libelle": "actif.TOTAL_I - montant_net_n1 : total = somme des composantes",
+      "cellule": "actif.D.montant_net_n1",
+      "ancien": 600000000.0,
+      "nouveau": 14399.95,
+      "residu_avant": -599985600.05,
+      "distance_edition": 9,
+      "fiabilite": 0.0,
+      "violations": 1
+    },
+    {
+      "passe": 1,
+      "contrainte": "total.actif.TOTAL_III.montant_net_n1",
+      "libelle": "actif.TOTAL_III - montant_net_n1 : total = somme des composantes",
+      "cellule": "actif.TRESO.cheques.montant_net_n1",
+      "ancien": 10962.6,
+      "nouveau": 101962.6,
+      "residu_avant": 91000.0,
+      "distance_edition": 1,
+      "fiabilite": 0.183,
+      "violations": 1
+    },
+    {
+      "passe": 1,
+      "contrainte": "total.passif.TOTAL_GENERAL.montant_net_n1",
+      "libelle": "passif.TOTAL_GENERAL - montant_net_n1 : total = somme des composantes",
+      "cellule": "passif.TOTAL_I.montant_net_n1",
+      "ancien": 1182147.17,
+      "nouveau": 1082147.17,
+      "residu_avant": -100000.0,
+      "distance_edition": 1,
+      "fiabilite": 0.667,
+      "violations": 2
+    }
+  ],
+  "sans_correction": []
+}

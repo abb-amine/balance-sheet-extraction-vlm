@@ -1,0 +1,1891 @@
+{
+  "backend": "ollama",
+  "model": "qwen2.5vl:7b",
+  "host": "http://127.0.0.1:11500",
+  "mode": "cell_by_cell",
+  "elapsed_s": 136.87,
+  "metadata": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "latency_s": 13.83,
+        "prompt_tokens": 1350,
+        "completion_tokens": 80,
+        "content": "{\n  \"raison_sociale\": \"GHALINA RENT CAR\",\n  \"identifiant_fiscal\": \"52042720\",\n  \"exercice_debut\": \"2024-01-01\",\n  \"exercice_fin\": \"2024-12-31\",\n  \"modele\": \"Normal\"\n}",
+        "valid": true
+      }
+    ],
+    "latency_s": 13.83,
+    "payload": {
+      "raison_sociale": "GHALINA RENT CAR",
+      "identifiant_fiscal": "52042720",
+      "exercice_debut": "2024-01-01",
+      "exercice_fin": "2024-12-31",
+      "modele": "Normal"
+    }
+  },
+  "cellules_non_vides": 64,
+  "cellules_lues": 64,
+  "cellules_valeur_non_nulle": 63,
+  "cellules_null_ou_erreur": 1,
+  "latence_moyenne_s": 1.87,
+  "latence_totale_vlm_s": 119.77,
+  "cells": [
+    {
+      "row_id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.A__brut.png",
+      "box": [
+        1223,
+        284,
+        1363,
+        311
+      ],
+      "texte": "43 215.00",
+      "valeur": 43215.0,
+      "latency_s": 1.72,
+      "prompt_tokens": 1457,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.72,
+          "prompt_tokens": 1457,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"43 215.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "field": "amortissements",
+      "page": 1,
+      "image": "data/cells/actif.A__amortissements.png",
+      "box": [
+        1515,
+        282,
+        1650,
+        311
+      ],
+      "texte": "11 541.59",
+      "valeur": 11541.59,
+      "latency_s": 1.74,
+      "prompt_tokens": 1477,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.74,
+          "prompt_tokens": 1477,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"11 541.59\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.A__montant_net_n.png",
+      "box": [
+        1797,
+        284,
+        1933,
+        311
+      ],
+      "texte": "31 673.41",
+      "valeur": 31673.41,
+      "latency_s": 1.69,
+      "prompt_tokens": 1440,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.69,
+          "prompt_tokens": 1440,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"31 673.41\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.A",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS EN NON VALEURS (A)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.A__montant_net_n1.png",
+      "box": [
+        2143,
+        284,
+        2277,
+        311
+      ],
+      "texte": "10 748.17",
+      "valeur": 10748.17,
+      "latency_s": 1.76,
+      "prompt_tokens": 1498,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.76,
+          "prompt_tokens": 1498,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"10 748.17\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.C__brut.png",
+      "box": [
+        1179,
+        831,
+        1361,
+        864
+      ],
+      "texte": "2875189.17",
+      "valeur": 2875189.17,
+      "latency_s": 1.74,
+      "prompt_tokens": 1454,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.74,
+          "prompt_tokens": 1454,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"2875189.17\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "field": "amortissements",
+      "page": 1,
+      "image": "data/cells/actif.C__amortissements.png",
+      "box": [
+        1495,
+        831,
+        1648,
+        864
+      ],
+      "texte": "715 927.61",
+      "valeur": 715927.61,
+      "latency_s": 1.72,
+      "prompt_tokens": 1441,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.72,
+          "prompt_tokens": 1441,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"715 927.61\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.C__montant_net_n.png",
+      "box": [
+        1753,
+        831,
+        1935,
+        865
+      ],
+      "texte": "2 159 261.56",
+      "valeur": 2159261.56,
+      "latency_s": 1.79,
+      "prompt_tokens": 1456,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.79,
+          "prompt_tokens": 1456,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"2 159 261.56\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.C",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS CORPORELLES (C)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.C__montant_net_n1.png",
+      "box": [
+        2097,
+        832,
+        2277,
+        865
+      ],
+      "texte": "1221273.34",
+      "valeur": 1221273.34,
+      "latency_s": 1.77,
+      "prompt_tokens": 1460,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.77,
+          "prompt_tokens": 1460,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"1221273.34\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.D",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS FINANCIERES (D)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.D__brut.png",
+      "box": [
+        1237,
+        1297,
+        1360,
+        1330
+      ],
+      "texte": "6 000.00",
+      "valeur": 6000.0,
+      "latency_s": 1.72,
+      "prompt_tokens": 1461,
+      "completion_tokens": 15,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.72,
+          "prompt_tokens": 1461,
+          "completion_tokens": 15,
+          "content": "{\"texte\": \"6 000.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.D",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS FINANCIERES (D)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.D__montant_net_n.png",
+      "box": [
+        1809,
+        1297,
+        1933,
+        1330
+      ],
+      "texte": "6000.00",
+      "valeur": 6000.0,
+      "latency_s": 1.7,
+      "prompt_tokens": 1463,
+      "completion_tokens": 14,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.7,
+          "prompt_tokens": 1463,
+          "completion_tokens": 14,
+          "content": "{\"texte\": \"6000.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.D",
+      "cote": "ACTIF",
+      "poste": "IMMOBILISATIONS FINANCIERES (D)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.D__montant_net_n1.png",
+      "box": [
+        2151,
+        1297,
+        2275,
+        1330
+      ],
+      "texte": "60000.00",
+      "valeur": 60000.0,
+      "latency_s": 1.72,
+      "prompt_tokens": 1467,
+      "completion_tokens": 15,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.72,
+          "prompt_tokens": 1467,
+          "completion_tokens": 15,
+          "content": "{\"texte\": \"60000.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_I__brut.png",
+      "box": [
+        1177,
+        1784,
+        1359,
+        1817
+      ],
+      "texte": "2924 404.17",
+      "valeur": 2924404.17,
+      "latency_s": 1.78,
+      "prompt_tokens": 1452,
+      "completion_tokens": 18,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.78,
+          "prompt_tokens": 1452,
+          "completion_tokens": 18,
+          "content": "{\"texte\": \"2924 404.17\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "amortissements",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_I__amortissements.png",
+      "box": [
+        1491,
+        1784,
+        1645,
+        1817
+      ],
+      "texte": "727 469.20",
+      "valeur": 727469.2,
+      "latency_s": 1.76,
+      "prompt_tokens": 1458,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.76,
+          "prompt_tokens": 1458,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"727 469.20\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_I__montant_net_n.png",
+      "box": [
+        1751,
+        1786,
+        1931,
+        1818
+      ],
+      "texte": "2 196 934.97",
+      "valeur": 2196934.97,
+      "latency_s": 1.84,
+      "prompt_tokens": 1472,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.84,
+          "prompt_tokens": 1472,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"2 196 934.97\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_I",
+      "cote": "ACTIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_I__montant_net_n1.png",
+      "box": [
+        2093,
+        1786,
+        2275,
+        1818
+      ],
+      "texte": "1246 421.46",
+      "valeur": 1246421.46,
+      "latency_s": 1.83,
+      "prompt_tokens": 1476,
+      "completion_tokens": 18,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.83,
+          "prompt_tokens": 1476,
+          "completion_tokens": 18,
+          "content": "{\"texte\": \"1246 421.46\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G",
+      "cote": "ACTIF",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.G__brut.png",
+      "box": [
+        1203,
+        2200,
+        1358,
+        2230
+      ],
+      "texte": "655 652.39",
+      "valeur": 655652.39,
+      "latency_s": 1.8,
+      "prompt_tokens": 1475,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.8,
+          "prompt_tokens": 1475,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"655 652.39\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G",
+      "cote": "ACTIF",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.G__montant_net_n.png",
+      "box": [
+        1773,
+        2200,
+        1930,
+        2230
+      ],
+      "texte": "655 652.39",
+      "valeur": 655652.39,
+      "latency_s": 1.81,
+      "prompt_tokens": 1477,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.81,
+          "prompt_tokens": 1477,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"655 652.39\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G",
+      "cote": "ACTIF",
+      "poste": "CREANCES DE L'ACTIF CIRCULANT (G)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.G__montant_net_n1.png",
+      "box": [
+        2119,
+        2200,
+        2273,
+        2230
+      ],
+      "texte": "114018.46",
+      "valeur": 114018.46,
+      "latency_s": 1.76,
+      "prompt_tokens": 1481,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.76,
+          "prompt_tokens": 1481,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"114018.46\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.clients",
+      "cote": "ACTIF",
+      "poste": "Clients et comptes rattaches",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.G.clients__brut.png",
+      "box": [
+        1203,
+        2324,
+        1358,
+        2352
+      ],
+      "texte": "304 200.00",
+      "valeur": 304200.0,
+      "latency_s": 1.81,
+      "prompt_tokens": 1487,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.81,
+          "prompt_tokens": 1487,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"304 200.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.clients",
+      "cote": "ACTIF",
+      "poste": "Clients et comptes rattaches",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.G.clients__montant_net_n.png",
+      "box": [
+        1775,
+        2324,
+        1930,
+        2352
+      ],
+      "texte": "304 200.00",
+      "valeur": 304200.0,
+      "latency_s": 1.81,
+      "prompt_tokens": 1489,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.81,
+          "prompt_tokens": 1489,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"304 200.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__brut.png",
+      "box": [
+        1203,
+        2440,
+        1358,
+        2463
+      ],
+      "texte": "351 432.59",
+      "valeur": 351432.59,
+      "latency_s": 1.79,
+      "prompt_tokens": 1462,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.79,
+          "prompt_tokens": 1462,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"351 432.59\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__montant_net_n.png",
+      "box": [
+        1773,
+        2440,
+        1929,
+        2465
+      ],
+      "texte": "551 452.39",
+      "valeur": 551452.39,
+      "latency_s": 1.78,
+      "prompt_tokens": 1464,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.78,
+          "prompt_tokens": 1464,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"551 452.39\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.G.etat",
+      "cote": "ACTIF",
+      "poste": "Etat",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.G.etat__montant_net_n1.png",
+      "box": [
+        2119,
+        2440,
+        2273,
+        2465
+      ],
+      "texte": "114018.40",
+      "valeur": 114018.4,
+      "latency_s": 1.74,
+      "prompt_tokens": 1450,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.74,
+          "prompt_tokens": 1450,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"114018.40\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_II",
+      "cote": "ACTIF",
+      "poste": "TOTAL II (F+G+H+I)",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_II__brut.png",
+      "box": [
+        1203,
+        2812,
+        1357,
+        2840
+      ],
+      "texte": "655 652.39",
+      "valeur": 655652.39,
+      "latency_s": 1.79,
+      "prompt_tokens": 1493,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.79,
+          "prompt_tokens": 1493,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"655 652.39\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_II",
+      "cote": "ACTIF",
+      "poste": "TOTAL II (F+G+H+I)",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_II__montant_net_n.png",
+      "box": [
+        1773,
+        2812,
+        1929,
+        2840
+      ],
+      "texte": "655 652.39",
+      "valeur": 655652.39,
+      "latency_s": 1.82,
+      "prompt_tokens": 1495,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.82,
+          "prompt_tokens": 1495,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"655 652.39\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_II",
+      "cote": "ACTIF",
+      "poste": "TOTAL II (F+G+H+I)",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_II__montant_net_n1.png",
+      "box": [
+        2117,
+        2812,
+        2273,
+        2842
+      ],
+      "texte": "114018,46",
+      "valeur": 114018.46,
+      "latency_s": 1.78,
+      "prompt_tokens": 1480,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.78,
+          "prompt_tokens": 1480,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"114018,46\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__brut.png",
+      "box": [
+        1219,
+        2966,
+        1357,
+        2996
+      ],
+      "texte": "53 863.55",
+      "valeur": 53863.55,
+      "latency_s": 1.79,
+      "prompt_tokens": 1470,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.79,
+          "prompt_tokens": 1470,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"53 863.55\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__montant_net_n.png",
+      "box": [
+        1789,
+        2966,
+        1927,
+        2996
+      ],
+      "texte": "53 863.55",
+      "valeur": 53863.55,
+      "latency_s": 1.78,
+      "prompt_tokens": 1472,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.78,
+          "prompt_tokens": 1472,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"53 863.55\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.cheques",
+      "cote": "ACTIF",
+      "poste": "Cheques et valeurs a encaisser",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.cheques__montant_net_n1.png",
+      "box": [
+        2117,
+        2968,
+        2273,
+        2996
+      ],
+      "texte": "10 962.60",
+      "valeur": 10962.6,
+      "latency_s": 1.8,
+      "prompt_tokens": 1499,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.8,
+          "prompt_tokens": 1499,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"10 962.60\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.banque",
+      "cote": "ACTIF",
+      "poste": "Banque, T.G et C.C.P.",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.banque__brut.png",
+      "box": [
+        1203,
+        3026,
+        1357,
+        3060
+      ],
+      "texte": "588 251.13",
+      "valeur": 588251.13,
+      "latency_s": 1.81,
+      "prompt_tokens": 1491,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.81,
+          "prompt_tokens": 1491,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"588 251.13\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.banque",
+      "cote": "ACTIF",
+      "poste": "Banque, T.G et C.C.P.",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.banque__montant_net_n.png",
+      "box": [
+        1771,
+        3026,
+        1927,
+        3060
+      ],
+      "texte": "588 251.13",
+      "valeur": 588251.13,
+      "latency_s": 1.73,
+      "prompt_tokens": 1439,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.73,
+          "prompt_tokens": 1439,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"588 251.13\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TRESO.banque",
+      "cote": "ACTIF",
+      "poste": "Banque, T.G et C.C.P.",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TRESO.banque__montant_net_n1.png",
+      "box": [
+        2149,
+        3026,
+        2271,
+        3060
+      ],
+      "texte": "5 406.15",
+      "valeur": 5406.15,
+      "latency_s": 1.7,
+      "prompt_tokens": 1446,
+      "completion_tokens": 15,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.7,
+          "prompt_tokens": 1446,
+          "completion_tokens": 15,
+          "content": "{\"texte\": \"5 406.15\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_III",
+      "cote": "ACTIF",
+      "poste": "TOTAL III",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_III__brut.png",
+      "box": [
+        1203,
+        3098,
+        1357,
+        3131
+      ],
+      "texte": "642 114,68",
+      "valeur": 642114.68,
+      "latency_s": 1.75,
+      "prompt_tokens": 1447,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.75,
+          "prompt_tokens": 1447,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"642 114,68\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_III",
+      "cote": "ACTIF",
+      "poste": "TOTAL III",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_III__montant_net_n.png",
+      "box": [
+        1771,
+        3098,
+        1928,
+        3131
+      ],
+      "texte": "642 114.68",
+      "valeur": 642114.68,
+      "latency_s": 1.76,
+      "prompt_tokens": 1449,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.76,
+          "prompt_tokens": 1449,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"642 114.68\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_III",
+      "cote": "ACTIF",
+      "poste": "TOTAL III",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_III__montant_net_n1.png",
+      "box": [
+        2115,
+        3098,
+        2273,
+        3133
+      ],
+      "texte": "107 368.74",
+      "valeur": 107368.74,
+      "latency_s": 1.73,
+      "prompt_tokens": 1434,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.73,
+          "prompt_tokens": 1434,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"107 368.74\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "brut",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_GENERAL__brut.png",
+      "box": [
+        1177,
+        3172,
+        1357,
+        3203
+      ],
+      "texte": "4222171.24",
+      "valeur": 4222171.24,
+      "latency_s": 1.78,
+      "prompt_tokens": 1468,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.78,
+          "prompt_tokens": 1468,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"4222171.24\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "amortissements",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_GENERAL__amortissements.png",
+      "box": [
+        1489,
+        3172,
+        1642,
+        3203
+      ],
+      "texte": "727 469.20",
+      "valeur": 727469.2,
+      "latency_s": 1.77,
+      "prompt_tokens": 1456,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.77,
+          "prompt_tokens": 1456,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"727 469.20\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "montant_net_n",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_GENERAL__montant_net_n.png",
+      "box": [
+        1747,
+        3172,
+        1928,
+        3203
+      ],
+      "texte": "3 494 702.04",
+      "valeur": 3494702.04,
+      "latency_s": 1.82,
+      "prompt_tokens": 1470,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.82,
+          "prompt_tokens": 1470,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"3 494 702.04\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "actif.TOTAL_GENERAL",
+      "cote": "ACTIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "montant_net_n1",
+      "page": 1,
+      "image": "data/cells/actif.TOTAL_GENERAL__montant_net_n1.png",
+      "box": [
+        2091,
+        3172,
+        2271,
+        3205
+      ],
+      "texte": "1 467 860,70",
+      "valeur": 1467860.7,
+      "latency_s": 1.83,
+      "prompt_tokens": 1456,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.83,
+          "prompt_tokens": 1456,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"1 467 860,70\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.capital",
+      "cote": "PASSIF",
+      "poste": "Capital social ou personnel (1)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.capital__montant_net_n.png",
+      "box": [
+        1693,
+        244,
+        1851,
+        272
+      ],
+      "texte": "500 000,00",
+      "valeur": 500000.0,
+      "latency_s": 1.78,
+      "prompt_tokens": 1450,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.78,
+          "prompt_tokens": 1450,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"500 000,00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.capital",
+      "cote": "PASSIF",
+      "poste": "Capital social ou personnel (1)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.A.capital__montant_net_n1.png",
+      "box": [
+        2097,
+        244,
+        2257,
+        272
+      ],
+      "texte": "-500 000.00",
+      "valeur": -500000.0,
+      "latency_s": 1.81,
+      "prompt_tokens": 1454,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.81,
+          "prompt_tokens": 1454,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"-500 000.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.capital_appele",
+      "cote": "PASSIF",
+      "poste": "Capital appele",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.capital_appele__montant_net_n.png",
+      "box": [
+        1693,
+        356,
+        1851,
+        390
+      ],
+      "texte": "500 000.00",
+      "valeur": 500000.0,
+      "latency_s": 1.79,
+      "prompt_tokens": 1448,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.79,
+          "prompt_tokens": 1448,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"500 000.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.capital_appele",
+      "cote": "PASSIF",
+      "poste": "Capital appele",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.A.capital_appele__montant_net_n1.png",
+      "box": [
+        2097,
+        356,
+        2257,
+        390
+      ],
+      "texte": "500 (000.00)",
+      "valeur": null,
+      "latency_s": 1.75,
+      "prompt_tokens": 1452,
+      "completion_tokens": 18,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.75,
+          "prompt_tokens": 1452,
+          "completion_tokens": 18,
+          "content": "{\"texte\": \"500 (000.00)\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.dont_verse",
+      "cote": "PASSIF",
+      "poste": "dont verse",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.dont_verse__montant_net_n.png",
+      "box": [
+        1103,
+        399,
+        1263,
+        433
+      ],
+      "texte": "500 000.00",
+      "valeur": 500000.0,
+      "latency_s": 1.69,
+      "prompt_tokens": 1447,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.69,
+          "prompt_tokens": 1447,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"500 000.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.reports",
+      "cote": "PASSIF",
+      "poste": "Reports a nouveau (2)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.reports__montant_net_n.png",
+      "box": [
+        1699,
+        672,
+        1849,
+        703
+      ],
+      "texte": "-14 383,33",
+      "valeur": -14383.33,
+      "latency_s": 1.72,
+      "prompt_tokens": 1450,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.72,
+          "prompt_tokens": 1450,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"-14 383,33\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.reports",
+      "cote": "PASSIF",
+      "poste": "Reports a nouveau (2)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.A.reports__montant_net_n1.png",
+      "box": [
+        2103,
+        672,
+        2255,
+        703
+      ],
+      "texte": "-55 231.73",
+      "valeur": -55231.73,
+      "latency_s": 1.69,
+      "prompt_tokens": 1454,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.69,
+          "prompt_tokens": 1454,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"-55 231.73\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.resultat",
+      "cote": "PASSIF",
+      "poste": "Resultat net de l'exercice (2)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.resultat__montant_net_n.png",
+      "box": [
+        1691,
+        785,
+        1849,
+        816
+      ],
+      "texte": "504 133.77",
+      "valeur": 504133.77,
+      "latency_s": 1.74,
+      "prompt_tokens": 1474,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.74,
+          "prompt_tokens": 1474,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"504 133.77\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.total",
+      "cote": "PASSIF",
+      "poste": "TOTAL DES CAPITAUX PROPRES (A)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.A.total__montant_net_n.png",
+      "box": [
+        1691,
+        848,
+        1851,
+        878
+      ],
+      "texte": "989750,44",
+      "valeur": 989750.44,
+      "latency_s": 1.93,
+      "prompt_tokens": 1492,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.93,
+          "prompt_tokens": 1492,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"989750,44\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.A.total",
+      "cote": "PASSIF",
+      "poste": "TOTAL DES CAPITAUX PROPRES (A)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.A.total__montant_net_n1.png",
+      "box": [
+        2095,
+        846,
+        2255,
+        878
+      ],
+      "texte": "444 768.27",
+      "valeur": 444768.27,
+      "latency_s": 1.79,
+      "prompt_tokens": 1477,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.79,
+          "prompt_tokens": 1477,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"444 768.27\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.C",
+      "cote": "PASSIF",
+      "poste": "DETTES DE FINANCEMENT (C)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.C__montant_net_n.png",
+      "box": [
+        1669,
+        1098,
+        1849,
+        1126
+      ],
+      "texte": "1 486 688.47",
+      "valeur": 1486688.47,
+      "latency_s": 1.89,
+      "prompt_tokens": 1507,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.89,
+          "prompt_tokens": 1507,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"1 486 688.47\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.C",
+      "cote": "PASSIF",
+      "poste": "DETTES DE FINANCEMENT (C)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.C__montant_net_n1.png",
+      "box": [
+        2095,
+        1098,
+        2257,
+        1126
+      ],
+      "texte": "637 378.90",
+      "valeur": 637378.9,
+      "latency_s": 1.79,
+      "prompt_tokens": 1457,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.79,
+          "prompt_tokens": 1457,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"637 378.90\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_I",
+      "cote": "PASSIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_I__montant_net_n.png",
+      "box": [
+        1665,
+        1666,
+        1849,
+        1692
+      ],
+      "texte": "2 476 438.91",
+      "valeur": 2476438.91,
+      "latency_s": 1.86,
+      "prompt_tokens": 1464,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.86,
+          "prompt_tokens": 1464,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"2 476 438.91\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_I",
+      "cote": "PASSIF",
+      "poste": "TOTAL I (A+B+C+D+E)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_I__montant_net_n1.png",
+      "box": [
+        2071,
+        1666,
+        2255,
+        1690
+      ],
+      "texte": "1 052 147.17",
+      "valeur": 1052147.17,
+      "latency_s": 1.88,
+      "prompt_tokens": 1485,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.88,
+          "prompt_tokens": 1485,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"1 052 147.17\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F",
+      "cote": "PASSIF",
+      "poste": "DETTES DU PASSIF CIRCULANT (F)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F__montant_net_n.png",
+      "box": [
+        1667,
+        1720,
+        1847,
+        1753
+      ],
+      "texte": "1018263.13",
+      "valeur": 1018263.13,
+      "latency_s": 1.8,
+      "prompt_tokens": 1456,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.8,
+          "prompt_tokens": 1456,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"1018263.13\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F",
+      "cote": "PASSIF",
+      "poste": "DETTES DU PASSIF CIRCULANT (F)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.F__montant_net_n1.png",
+      "box": [
+        2095,
+        1719,
+        2255,
+        1753
+      ],
+      "texte": "344813.13",
+      "valeur": 344813.13,
+      "latency_s": 2.13,
+      "prompt_tokens": 1461,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.13,
+          "prompt_tokens": 1461,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"344813.13\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.fournisseurs",
+      "cote": "PASSIF",
+      "poste": "Fournisseurs et comptes rattaches",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F.fournisseurs__montant_net_n.png",
+      "box": [
+        1725,
+        1790,
+        1849,
+        1815
+      ],
+      "texte": "3 000.00",
+      "valeur": 3000.0,
+      "latency_s": 3.31,
+      "prompt_tokens": 1469,
+      "completion_tokens": 15,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 3.31,
+          "prompt_tokens": 1469,
+          "completion_tokens": 15,
+          "content": "{\"texte\": \"3 000.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.fournisseurs",
+      "cote": "PASSIF",
+      "poste": "Fournisseurs et comptes rattaches",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.F.fournisseurs__montant_net_n1.png",
+      "box": [
+        2111,
+        1790,
+        2255,
+        1815
+      ],
+      "texte": "75 000.00",
+      "valeur": 75000.0,
+      "latency_s": 1.77,
+      "prompt_tokens": 1496,
+      "completion_tokens": 16,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.77,
+          "prompt_tokens": 1496,
+          "completion_tokens": 16,
+          "content": "{\"texte\": \"75 000.00\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.etat",
+      "cote": "PASSIF",
+      "poste": "Etat",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F.etat__montant_net_n.png",
+      "box": [
+        1693,
+        2017,
+        1849,
+        2043
+      ],
+      "texte": "160.700.300",
+      "valeur": 160700300.0,
+      "latency_s": 1.96,
+      "prompt_tokens": 1446,
+      "completion_tokens": 18,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.96,
+          "prompt_tokens": 1446,
+          "completion_tokens": 18,
+          "content": "{\"texte\": \"160.700.300\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.associes",
+      "cote": "PASSIF",
+      "poste": "Comptes d'associes",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.F.associes__montant_net_n.png",
+      "box": [
+        1689,
+        2071,
+        1847,
+        2099
+      ],
+      "texte": "854 563.13",
+      "valeur": 854563.13,
+      "latency_s": 2.66,
+      "prompt_tokens": 1451,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 2.66,
+          "prompt_tokens": 1451,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"854 563.13\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.F.associes",
+      "cote": "PASSIF",
+      "poste": "Comptes d'associes",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.F.associes__montant_net_n1.png",
+      "box": [
+        2095,
+        2071,
+        2255,
+        2099
+      ],
+      "texte": "369 813.73",
+      "valeur": 369813.73,
+      "latency_s": 1.76,
+      "prompt_tokens": 1455,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.76,
+          "prompt_tokens": 1455,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"369 813.73\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_II",
+      "cote": "PASSIF",
+      "poste": "TOTAL II (F+G+H)",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_II__montant_net_n.png",
+      "box": [
+        1665,
+        2400,
+        1849,
+        2428
+      ],
+      "texte": "1018263,13",
+      "valeur": 1018263.13,
+      "latency_s": 4.71,
+      "prompt_tokens": 1447,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 4.71,
+          "prompt_tokens": 1447,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"1018263,13\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_II",
+      "cote": "PASSIF",
+      "poste": "TOTAL II (F+G+H)",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_II__montant_net_n1.png",
+      "box": [
+        2093,
+        2400,
+        2255,
+        2428
+      ],
+      "texte": "344 813.13",
+      "valeur": 344813.13,
+      "latency_s": 1.91,
+      "prompt_tokens": 1458,
+      "completion_tokens": 17,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.91,
+          "prompt_tokens": 1458,
+          "completion_tokens": 17,
+          "content": "{\"texte\": \"344 813.13\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_GENERAL",
+      "cote": "PASSIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "montant_net_n",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_GENERAL__montant_net_n.png",
+      "box": [
+        1663,
+        2753,
+        1849,
+        2785
+      ],
+      "texte": "3 494 702.04",
+      "valeur": 3494702.04,
+      "latency_s": 1.73,
+      "prompt_tokens": 1470,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.73,
+          "prompt_tokens": 1470,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"3 494 702.04\"}",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "row_id": "passif.TOTAL_GENERAL",
+      "cote": "PASSIF",
+      "poste": "TOTAL GENERAL I + II + III",
+      "field": "montant_net_n1",
+      "page": 2,
+      "image": "data/cells/passif.TOTAL_GENERAL__montant_net_n1.png",
+      "box": [
+        2069,
+        2753,
+        2255,
+        2785
+      ],
+      "texte": "1 426 960,30",
+      "valeur": 1426960.3,
+      "latency_s": 1.9,
+      "prompt_tokens": 1474,
+      "completion_tokens": 19,
+      "attempts": [
+        {
+          "attempt": 1,
+          "latency_s": 1.9,
+          "prompt_tokens": 1474,
+          "completion_tokens": 19,
+          "content": "{\"texte\": \"1 426 960,30\"}",
+          "valid": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "pdf": "data\\raw\\bilan_group_4.pdf",
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "path": "data/pages/bilan_group_4_p1.png",
+      "size_px": [
+        2480,
+        3509
+      ],
+      "skew_deg": 0.0
+    },
+    {
+      "page": 2,
+      "path": "data/pages/bilan_group_4_p2.png",
+      "size_px": [
+        2480,
+        3509
+      ],
+      "skew_deg": 0.0
+    }
+  ],
+  "crops": [
+    {
+      "path": "data/crops/actif_A.png",
+      "box_px": [
+        74,
+        238,
+        2442,
+        357
+      ],
+      "size_px": [
+        2400,
+        151
+      ],
+      "name": "actif_A",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.068,
+        0.985,
+        0.102
+      ]
+    },
+    {
+      "path": "data/crops/actif_B.png",
+      "box_px": [
+        74,
+        554,
+        2442,
+        842
+      ],
+      "size_px": [
+        2400,
+        320
+      ],
+      "name": "actif_B",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.158,
+        0.985,
+        0.24
+      ]
+    },
+    {
+      "path": "data/crops/actif_C.png",
+      "box_px": [
+        74,
+        800,
+        2442,
+        905
+      ],
+      "size_px": [
+        2400,
+        137
+      ],
+      "name": "actif_C",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.228,
+        0.985,
+        0.258
+      ]
+    },
+    {
+      "path": "data/crops/actif_D.png",
+      "box_px": [
+        74,
+        1256,
+        2442,
+        1368
+      ],
+      "size_px": [
+        2400,
+        144
+      ],
+      "name": "actif_D",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.358,
+        0.985,
+        0.39
+      ]
+    },
+    {
+      "path": "data/crops/actif_E.png",
+      "box_px": [
+        74,
+        1586,
+        2442,
+        1789
+      ],
+      "size_px": [
+        2400,
+        235
+      ],
+      "name": "actif_E",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.452,
+        0.985,
+        0.51
+      ]
+    },
+    {
+      "path": "data/crops/actif_TI.png",
+      "box_px": [
+        74,
+        1747,
+        2442,
+        1852
+      ],
+      "size_px": [
+        2400,
+        137
+      ],
+      "name": "actif_TI",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.498,
+        0.985,
+        0.528
+      ]
+    },
+    {
+      "path": "data/crops/actif_F.png",
+      "box_px": [
+        74,
+        1866,
+        2442,
+        2203
+      ],
+      "size_px": [
+        2400,
+        369
+      ],
+      "name": "actif_F",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.532,
+        0.985,
+        0.628
+      ]
+    },
+    {
+      "path": "data/crops/actif_G.png",
+      "box_px": [
+        74,
+        2158,
+        2442,
+        2673
+      ],
+      "size_px": [
+        2400,
+        547
+      ],
+      "name": "actif_G",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.615,
+        0.985,
+        0.762
+      ]
+    },
+    {
+      "path": "data/crops/actif_HI.png",
+      "box_px": [
+        74,
+        2631,
+        2442,
+        2807
+      ],
+      "size_px": [
+        2400,
+        208
+      ],
+      "name": "actif_HI",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.75,
+        0.985,
+        0.8
+      ]
+    },
+    {
+      "path": "data/crops/actif_TII.png",
+      "box_px": [
+        74,
+        2772,
+        2442,
+        2870
+      ],
+      "size_px": [
+        2400,
+        130
+      ],
+      "name": "actif_TII",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.79,
+        0.985,
+        0.818
+      ]
+    },
+    {
+      "path": "data/crops/actif_TRESO.png",
+      "box_px": [
+        74,
+        2835,
+        2442,
+        3087
+      ],
+      "size_px": [
+        2400,
+        284
+      ],
+      "name": "actif_TRESO",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.808,
+        0.985,
+        0.88
+      ]
+    },
+    {
+      "path": "data/crops/actif_TIII.png",
+      "box_px": [
+        74,
+        3059,
+        2442,
+        3158
+      ],
+      "size_px": [
+        2400,
+        131
+      ],
+      "name": "actif_TIII",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.872,
+        0.985,
+        0.9
+      ]
+    },
+    {
+      "path": "data/crops/actif_TG.png",
+      "box_px": [
+        74,
+        3133,
+        2442,
+        3235
+      ],
+      "size_px": [
+        2400,
+        134
+      ],
+      "name": "actif_TG",
+      "page": 1,
+      "box_frac": [
+        0.03,
+        0.893,
+        0.985,
+        0.922
+      ]
+    },
+    {
+      "path": "data/crops/passif_A1.png",
+      "box_px": [
+        74,
+        140,
+        2442,
+        543
+      ],
+      "size_px": [
+        2400,
+        435
+      ],
+      "name": "passif_A1",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.04,
+        0.985,
+        0.155
+      ]
+    },
+    {
+      "path": "data/crops/passif_A2.png",
+      "box_px": [
+        74,
+        543,
+        2442,
+        912
+      ],
+      "size_px": [
+        2400,
+        401
+      ],
+      "name": "passif_A2",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.155,
+        0.985,
+        0.26
+      ]
+    },
+    {
+      "path": "data/crops/passif_B.png",
+      "box_px": [
+        74,
+        884,
+        2442,
+        989
+      ],
+      "size_px": [
+        2400,
+        137
+      ],
+      "name": "passif_B",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.252,
+        0.985,
+        0.282
+      ]
+    },
+    {
+      "path": "data/crops/passif_C.png",
+      "box_px": [
+        74,
+        1066,
+        2442,
+        1168
+      ],
+      "size_px": [
+        2400,
+        134
+      ],
+      "name": "passif_C",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.304,
+        0.985,
+        0.333
+      ]
+    },
+    {
+      "path": "data/crops/passif_D.png",
+      "box_px": [
+        74,
+        1245,
+        2442,
+        1340
+      ],
+      "size_px": [
+        2400,
+        127
+      ],
+      "name": "passif_D",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.355,
+        0.985,
+        0.382
+      ]
+    },
+    {
+      "path": "data/crops/passif_E.png",
+      "box_px": [
+        74,
+        1431,
+        2442,
+        1536
+      ],
+      "size_px": [
+        2400,
+        137
+      ],
+      "name": "passif_E",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.408,
+        0.985,
+        0.438
+      ]
+    },
+    {
+      "path": "data/crops/passif_TI.png",
+      "box_px": [
+        74,
+        1624,
+        2442,
+        1726
+      ],
+      "size_px": [
+        2400,
+        134
+      ],
+      "name": "passif_TI",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.463,
+        0.985,
+        0.492
+      ]
+    },
+    {
+      "path": "data/crops/passif_F1.png",
+      "box_px": [
+        74,
+        1684,
+        2442,
+        2028
+      ],
+      "size_px": [
+        2400,
+        376
+      ],
+      "name": "passif_F1",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.48,
+        0.985,
+        0.578
+      ]
+    },
+    {
+      "path": "data/crops/passif_F2.png",
+      "box_px": [
+        74,
+        1965,
+        2442,
+        2266
+      ],
+      "size_px": [
+        2400,
+        333
+      ],
+      "name": "passif_F2",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.56,
+        0.985,
+        0.646
+      ]
+    },
+    {
+      "path": "data/crops/passif_GH.png",
+      "box_px": [
+        74,
+        2210,
+        2442,
+        2386
+      ],
+      "size_px": [
+        2400,
+        208
+      ],
+      "name": "passif_GH",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.63,
+        0.985,
+        0.68
+      ]
+    },
+    {
+      "path": "data/crops/passif_TII.png",
+      "box_px": [
+        74,
+        2358,
+        2442,
+        2456
+      ],
+      "size_px": [
+        2400,
+        130
+      ],
+      "name": "passif_TII",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.672,
+        0.985,
+        0.7
+      ]
+    },
+    {
+      "path": "data/crops/passif_TRESO.png",
+      "box_px": [
+        74,
+        2421,
+        2442,
+        2684
+      ],
+      "size_px": [
+        2400,
+        295
+      ],
+      "name": "passif_TRESO",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.69,
+        0.985,
+        0.765
+      ]
+    },
+    {
+      "path": "data/crops/passif_TIII.png",
+      "box_px": [
+        74,
+        2652,
+        2442,
+        2754
+      ],
+      "size_px": [
+        2400,
+        134
+      ],
+      "name": "passif_TIII",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.756,
+        0.985,
+        0.785
+      ]
+    },
+    {
+      "path": "data/crops/passif_TG.png",
+      "box_px": [
+        74,
+        2722,
+        2442,
+        2824
+      ],
+      "size_px": [
+        2400,
+        134
+      ],
+      "name": "passif_TG",
+      "page": 2,
+      "box_frac": [
+        0.03,
+        0.776,
+        0.985,
+        0.805
+      ]
+    },
+    {
+      "path": "data/crops/entete_p1.png",
+      "box_px": [
+        49,
+        70,
+        2442,
+        473
+      ],
+      "size_px": [
+        2425,
+        435
+      ],
+      "name": "entete_p1",
+      "page": 1
+    },
+    {
+      "path": "data/crops/entete_idf.png",
+      "box_px": [
+        1364,
+        0,
+        2455,
+        157
+      ],
+      "size_px": [
+        1123,
+        189
+      ],
+      "name": "entete_idf",
+      "page": 1
+    }
+  ],
+  "traitements": [
+    "rendu PyMuPDF en niveaux de gris",
+    "estimation d'inclinaison par variance du profil de projection",
+    "redressement bilineaire",
+    "fastNlMeansDenoising",
+    "CLAHE (clipLimit=2.0)",
+    "unsharp mask",
+    "crops par bloc avec marge blanche 16 px"
+  ]
+}

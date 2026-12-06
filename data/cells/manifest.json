@@ -1,0 +1,3586 @@
+[
+  {
+    "row_id": "actif.A",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1223,
+      284,
+      1363,
+      311
+    ],
+    "empty": false,
+    "ink_pixels": 788,
+    "glyphes": 7,
+    "image": "actif.A__brut.png"
+  },
+  {
+    "row_id": "actif.A",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1515,
+      282,
+      1650,
+      311
+    ],
+    "empty": false,
+    "ink_pixels": 768,
+    "glyphes": 7,
+    "image": "actif.A__amortissements.png"
+  },
+  {
+    "row_id": "actif.A",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1797,
+      284,
+      1933,
+      311
+    ],
+    "empty": false,
+    "ink_pixels": 752,
+    "glyphes": 8,
+    "image": "actif.A__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.A",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2143,
+      284,
+      2277,
+      311
+    ],
+    "empty": false,
+    "ink_pixels": 756,
+    "glyphes": 7,
+    "image": "actif.A__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.B",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1076,
+      531,
+      1362,
+      565
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1366,
+      531,
+      1649,
+      565
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1653,
+      531,
+      1936,
+      565
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1941,
+      531,
+      1955,
+      565
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.rd",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1075,
+      602,
+      1362,
+      636
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.rd",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1366,
+      602,
+      1648,
+      636
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.rd",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1652,
+      602,
+      1935,
+      636
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.rd",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1941,
+      602,
+      1955,
+      636
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.brevets",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1075,
+      658,
+      1361,
+      692
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.brevets",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1365,
+      658,
+      1648,
+      692
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.brevets",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1652,
+      658,
+      1935,
+      692
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.brevets",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1941,
+      658,
+      1955,
+      692
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.fonds",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1075,
+      709,
+      1361,
+      743
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.fonds",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1365,
+      709,
+      1648,
+      743
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.fonds",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1652,
+      709,
+      1935,
+      743
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.fonds",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1941,
+      709,
+      1955,
+      743
+    ],
+    "empty": true,
+    "ink_pixels": 100,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.autres",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1075,
+      772,
+      1361,
+      806
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.autres",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1365,
+      772,
+      1648,
+      806
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.autres",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1652,
+      772,
+      1935,
+      806
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.B.autres",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1941,
+      772,
+      1953,
+      806
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.C",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1179,
+      831,
+      1361,
+      864
+    ],
+    "empty": false,
+    "ink_pixels": 1056,
+    "glyphes": 9,
+    "image": "actif.C__brut.png"
+  },
+  {
+    "row_id": "actif.C",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1495,
+      831,
+      1648,
+      864
+    ],
+    "empty": false,
+    "ink_pixels": 984,
+    "glyphes": 8,
+    "image": "actif.C__amortissements.png"
+  },
+  {
+    "row_id": "actif.C",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1753,
+      831,
+      1935,
+      865
+    ],
+    "empty": false,
+    "ink_pixels": 1084,
+    "glyphes": 9,
+    "image": "actif.C__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.C",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2097,
+      832,
+      2277,
+      865
+    ],
+    "empty": false,
+    "ink_pixels": 1056,
+    "glyphes": 9,
+    "image": "actif.C__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.D",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1237,
+      1297,
+      1360,
+      1330
+    ],
+    "empty": false,
+    "ink_pixels": 920,
+    "glyphes": 6,
+    "image": "actif.D__brut.png"
+  },
+  {
+    "row_id": "actif.D",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1364,
+      1296,
+      1646,
+      1330
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.D",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1809,
+      1297,
+      1933,
+      1330
+    ],
+    "empty": false,
+    "ink_pixels": 904,
+    "glyphes": 6,
+    "image": "actif.D__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.D",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2151,
+      1297,
+      2275,
+      1330
+    ],
+    "empty": false,
+    "ink_pixels": 928,
+    "glyphes": 9,
+    "image": "actif.D__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.E",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      1590,
+      1359,
+      1624
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1363,
+      1590,
+      1645,
+      1624
+    ],
+    "empty": true,
+    "ink_pixels": 2290,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1649,
+      1590,
+      1932,
+      1624
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      1590,
+      1951,
+      1624
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E.diminution",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      1660,
+      1358,
+      1694
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E.diminution",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      1660,
+      1645,
+      1694
+    ],
+    "empty": true,
+    "ink_pixels": 2322,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E.diminution",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1649,
+      1660,
+      1932,
+      1694
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E.diminution",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      1660,
+      1951,
+      1694
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E.augmentation",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      1719,
+      1358,
+      1753
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E.augmentation",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      1719,
+      1645,
+      1753
+    ],
+    "empty": true,
+    "ink_pixels": 2108,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E.augmentation",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1649,
+      1719,
+      1932,
+      1753
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.E.augmentation",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      1719,
+      1951,
+      1753
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TOTAL_I",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1177,
+      1784,
+      1359,
+      1817
+    ],
+    "empty": false,
+    "ink_pixels": 1438,
+    "glyphes": 9,
+    "image": "actif.TOTAL_I__brut.png"
+  },
+  {
+    "row_id": "actif.TOTAL_I",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1491,
+      1784,
+      1645,
+      1817
+    ],
+    "empty": false,
+    "ink_pixels": 1263,
+    "glyphes": 9,
+    "image": "actif.TOTAL_I__amortissements.png"
+  },
+  {
+    "row_id": "actif.TOTAL_I",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1751,
+      1786,
+      1931,
+      1818
+    ],
+    "empty": false,
+    "ink_pixels": 1452,
+    "glyphes": 9,
+    "image": "actif.TOTAL_I__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.TOTAL_I",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2093,
+      1786,
+      2275,
+      1818
+    ],
+    "empty": false,
+    "ink_pixels": 1538,
+    "glyphes": 9,
+    "image": "actif.TOTAL_I__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.F",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      1843,
+      1359,
+      1877
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1363,
+      1843,
+      1644,
+      1877
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1648,
+      1843,
+      1931,
+      1877
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      1843,
+      1951,
+      1877
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.marchandises",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      1915,
+      1359,
+      1949
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.marchandises",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1363,
+      1915,
+      1644,
+      1949
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.marchandises",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1648,
+      1915,
+      1931,
+      1949
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.marchandises",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      1915,
+      1951,
+      1949
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.matieres",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      1969,
+      1359,
+      2003
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.matieres",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1363,
+      1969,
+      1644,
+      2003
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.matieres",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1648,
+      1969,
+      1931,
+      2003
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.matieres",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      1969,
+      1951,
+      2003
+    ],
+    "empty": true,
+    "ink_pixels": 78,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_en_cours",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      2027,
+      1359,
+      2061
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_en_cours",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1363,
+      2027,
+      1644,
+      2061
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_en_cours",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1648,
+      2027,
+      1931,
+      2061
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_en_cours",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      2027,
+      1949,
+      2061
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_intermediaires",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      2081,
+      1358,
+      2115
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_intermediaires",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2081,
+      1644,
+      2115
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_intermediaires",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1648,
+      2081,
+      1931,
+      2115
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_intermediaires",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      2081,
+      1949,
+      2115
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_finis",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      2140,
+      1358,
+      2174
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_finis",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2140,
+      1644,
+      2174
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_finis",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1648,
+      2140,
+      1931,
+      2174
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.F.produits_finis",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1937,
+      2140,
+      1949,
+      2174
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1203,
+      2200,
+      1358,
+      2230
+    ],
+    "empty": false,
+    "ink_pixels": 980,
+    "glyphes": 8,
+    "image": "actif.G__brut.png"
+  },
+  {
+    "row_id": "actif.G",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2196,
+      1643,
+      2230
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1773,
+      2200,
+      1930,
+      2230
+    ],
+    "empty": false,
+    "ink_pixels": 1136,
+    "glyphes": 8,
+    "image": "actif.G__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.G",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2119,
+      2200,
+      2273,
+      2230
+    ],
+    "empty": false,
+    "ink_pixels": 990,
+    "glyphes": 8,
+    "image": "actif.G__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.G.fournisseurs",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1073,
+      2269,
+      1358,
+      2303
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.fournisseurs",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2269,
+      1643,
+      2303
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.fournisseurs",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1647,
+      2269,
+      1930,
+      2303
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.fournisseurs",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      2269,
+      1949,
+      2303
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.clients",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1203,
+      2324,
+      1358,
+      2352
+    ],
+    "empty": false,
+    "ink_pixels": 1100,
+    "glyphes": 8,
+    "image": "actif.G.clients__brut.png"
+  },
+  {
+    "row_id": "actif.G.clients",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2324,
+      1643,
+      2358
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.clients",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1775,
+      2324,
+      1930,
+      2352
+    ],
+    "empty": false,
+    "ink_pixels": 1068,
+    "glyphes": 8,
+    "image": "actif.G.clients__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.G.clients",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      2324,
+      1949,
+      2358
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.personnel",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1073,
+      2382,
+      1358,
+      2416
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.personnel",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2382,
+      1643,
+      2416
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.personnel",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1647,
+      2382,
+      1930,
+      2416
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.personnel",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      2382,
+      1949,
+      2416
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.etat",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1203,
+      2440,
+      1358,
+      2463
+    ],
+    "empty": false,
+    "ink_pixels": 644,
+    "glyphes": 9,
+    "image": "actif.G.etat__brut.png"
+  },
+  {
+    "row_id": "actif.G.etat",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2440,
+      1643,
+      2474
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.etat",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1773,
+      2440,
+      1929,
+      2465
+    ],
+    "empty": false,
+    "ink_pixels": 716,
+    "glyphes": 8,
+    "image": "actif.G.etat__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.G.etat",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2119,
+      2440,
+      2273,
+      2465
+    ],
+    "empty": false,
+    "ink_pixels": 902,
+    "glyphes": 8,
+    "image": "actif.G.etat__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.G.associes",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1073,
+      2493,
+      1358,
+      2527
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.associes",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2493,
+      1643,
+      2527
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.associes",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1647,
+      2493,
+      1930,
+      2527
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.associes",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      2493,
+      1949,
+      2527
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.autres",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1073,
+      2549,
+      1358,
+      2583
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.autres",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1362,
+      2549,
+      1643,
+      2583
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.autres",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1647,
+      2549,
+      1930,
+      2583
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.autres",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      2549,
+      1949,
+      2583
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.regularisation",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1073,
+      2606,
+      1357,
+      2640
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.regularisation",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1361,
+      2606,
+      1642,
+      2640
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.regularisation",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1646,
+      2606,
+      1929,
+      2640
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.G.regularisation",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      2606,
+      1949,
+      2640
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.H",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1073,
+      2666,
+      1357,
+      2700
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.H",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1361,
+      2666,
+      1642,
+      2700
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.H",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1646,
+      2666,
+      1929,
+      2700
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.H",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      2666,
+      1949,
+      2700
+    ],
+    "empty": true,
+    "ink_pixels": 136,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.I",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1073,
+      2726,
+      1356,
+      2760
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.I",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1360,
+      2726,
+      1645,
+      2760
+    ],
+    "empty": true,
+    "ink_pixels": 1986,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.I",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1649,
+      2726,
+      1929,
+      2760
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.I",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2037,
+      2726,
+      2119,
+      2735
+    ],
+    "empty": true,
+    "ink_pixels": 288,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TOTAL_II",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1203,
+      2812,
+      1357,
+      2840
+    ],
+    "empty": false,
+    "ink_pixels": 1273,
+    "glyphes": 8,
+    "image": "actif.TOTAL_II__brut.png"
+  },
+  {
+    "row_id": "actif.TOTAL_II",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1361,
+      2812,
+      1642,
+      2846
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TOTAL_II",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1773,
+      2812,
+      1929,
+      2840
+    ],
+    "empty": false,
+    "ink_pixels": 1456,
+    "glyphes": 8,
+    "image": "actif.TOTAL_II__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.TOTAL_II",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2117,
+      2812,
+      2273,
+      2842
+    ],
+    "empty": false,
+    "ink_pixels": 1348,
+    "glyphes": 9,
+    "image": "actif.TOTAL_II__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.TRESO",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1074,
+      2842,
+      1357,
+      2898
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1605,
+      2846,
+      1619,
+      2858
+    ],
+    "empty": true,
+    "ink_pixels": 14,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1793,
+      2850,
+      1822,
+      2862
+    ],
+    "empty": true,
+    "ink_pixels": 40,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      2842,
+      1947,
+      2898
+    ],
+    "empty": true,
+    "ink_pixels": 178,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO.cheques",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1219,
+      2966,
+      1357,
+      2996
+    ],
+    "empty": false,
+    "ink_pixels": 1028,
+    "glyphes": 7,
+    "image": "actif.TRESO.cheques__brut.png"
+  },
+  {
+    "row_id": "actif.TRESO.cheques",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1361,
+      2954,
+      1642,
+      2996
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO.cheques",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1789,
+      2966,
+      1927,
+      2996
+    ],
+    "empty": false,
+    "ink_pixels": 950,
+    "glyphes": 7,
+    "image": "actif.TRESO.cheques__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.TRESO.cheques",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2117,
+      2968,
+      2273,
+      2996
+    ],
+    "empty": false,
+    "ink_pixels": 1104,
+    "glyphes": 10,
+    "image": "actif.TRESO.cheques__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.TRESO.banque",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1203,
+      3026,
+      1357,
+      3060
+    ],
+    "empty": false,
+    "ink_pixels": 902,
+    "glyphes": 7,
+    "image": "actif.TRESO.banque__brut.png"
+  },
+  {
+    "row_id": "actif.TRESO.banque",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1361,
+      3017,
+      1642,
+      3066
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO.banque",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1771,
+      3026,
+      1927,
+      3060
+    ],
+    "empty": false,
+    "ink_pixels": 968,
+    "glyphes": 8,
+    "image": "actif.TRESO.banque__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.TRESO.banque",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2149,
+      3026,
+      2271,
+      3060
+    ],
+    "empty": false,
+    "ink_pixels": 758,
+    "glyphes": 6,
+    "image": "actif.TRESO.banque__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.TRESO.caisses",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1087,
+      3072,
+      1303,
+      3078
+    ],
+    "empty": true,
+    "ink_pixels": 155,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO.caisses",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1525,
+      3072,
+      1592,
+      3078
+    ],
+    "empty": true,
+    "ink_pixels": 86,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO.caisses",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1871,
+      3072,
+      1929,
+      3080
+    ],
+    "empty": true,
+    "ink_pixels": 96,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TRESO.caisses",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      1935,
+      3072,
+      1947,
+      3080
+    ],
+    "empty": true,
+    "ink_pixels": 23,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TOTAL_III",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1203,
+      3098,
+      1357,
+      3131
+    ],
+    "empty": false,
+    "ink_pixels": 1209,
+    "glyphes": 8,
+    "image": "actif.TOTAL_III__brut.png"
+  },
+  {
+    "row_id": "actif.TOTAL_III",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1361,
+      3094,
+      1642,
+      3140
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "actif.TOTAL_III",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1771,
+      3098,
+      1928,
+      3131
+    ],
+    "empty": false,
+    "ink_pixels": 1324,
+    "glyphes": 8,
+    "image": "actif.TOTAL_III__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.TOTAL_III",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2115,
+      3098,
+      2273,
+      3133
+    ],
+    "empty": false,
+    "ink_pixels": 1330,
+    "glyphes": 8,
+    "image": "actif.TOTAL_III__montant_net_n1.png"
+  },
+  {
+    "row_id": "actif.TOTAL_GENERAL",
+    "cote": "ACTIF",
+    "field": "brut",
+    "page": 1,
+    "box": [
+      1177,
+      3172,
+      1357,
+      3203
+    ],
+    "empty": false,
+    "ink_pixels": 1460,
+    "glyphes": 9,
+    "image": "actif.TOTAL_GENERAL__brut.png"
+  },
+  {
+    "row_id": "actif.TOTAL_GENERAL",
+    "cote": "ACTIF",
+    "field": "amortissements",
+    "page": 1,
+    "box": [
+      1489,
+      3172,
+      1642,
+      3203
+    ],
+    "empty": false,
+    "ink_pixels": 1380,
+    "glyphes": 9,
+    "image": "actif.TOTAL_GENERAL__amortissements.png"
+  },
+  {
+    "row_id": "actif.TOTAL_GENERAL",
+    "cote": "ACTIF",
+    "field": "montant_net_n",
+    "page": 1,
+    "box": [
+      1747,
+      3172,
+      1928,
+      3203
+    ],
+    "empty": false,
+    "ink_pixels": 1528,
+    "glyphes": 9,
+    "image": "actif.TOTAL_GENERAL__montant_net_n.png"
+  },
+  {
+    "row_id": "actif.TOTAL_GENERAL",
+    "cote": "ACTIF",
+    "field": "montant_net_n1",
+    "page": 1,
+    "box": [
+      2091,
+      3172,
+      2271,
+      3205
+    ],
+    "empty": false,
+    "ink_pixels": 1572,
+    "glyphes": 11,
+    "image": "actif.TOTAL_GENERAL__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.A",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1500,
+      182,
+      1878,
+      216
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1886,
+      182,
+      1897,
+      216
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.capital",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1693,
+      244,
+      1851,
+      272
+    ],
+    "empty": false,
+    "ink_pixels": 1178,
+    "glyphes": 8,
+    "image": "passif.A.capital__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.A.capital",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2097,
+      244,
+      2257,
+      272
+    ],
+    "empty": false,
+    "ink_pixels": 1160,
+    "glyphes": 8,
+    "image": "passif.A.capital__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.A.moins_actionnaires",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1499,
+      294,
+      1878,
+      328
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.moins_actionnaires",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1886,
+      294,
+      1897,
+      328
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.capital_appele",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1693,
+      356,
+      1851,
+      390
+    ],
+    "empty": false,
+    "ink_pixels": 1164,
+    "glyphes": 8,
+    "image": "passif.A.capital_appele__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.A.capital_appele",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2097,
+      356,
+      2257,
+      390
+    ],
+    "empty": false,
+    "ink_pixels": 1184,
+    "glyphes": 10,
+    "image": "passif.A.capital_appele__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.A.dont_verse",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1103,
+      399,
+      1263,
+      433
+    ],
+    "empty": false,
+    "ink_pixels": 1374,
+    "glyphes": 8,
+    "image": "passif.A.dont_verse__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.A.dont_verse",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1885,
+      399,
+      1897,
+      433
+    ],
+    "empty": true,
+    "ink_pixels": 102,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.prime",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1499,
+      447,
+      1877,
+      481
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.prime",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1885,
+      447,
+      1897,
+      481
+    ],
+    "empty": true,
+    "ink_pixels": 102,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.ecarts",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1499,
+      505,
+      1877,
+      539
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.ecarts",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1885,
+      505,
+      1897,
+      539
+    ],
+    "empty": true,
+    "ink_pixels": 102,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.reserve_legale",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1499,
+      563,
+      1877,
+      597
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.reserve_legale",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1885,
+      563,
+      1897,
+      597
+    ],
+    "empty": true,
+    "ink_pixels": 102,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.autres_reserves",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1499,
+      615,
+      1877,
+      649
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.autres_reserves",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1885,
+      615,
+      1897,
+      649
+    ],
+    "empty": true,
+    "ink_pixels": 102,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.reports",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1699,
+      672,
+      1849,
+      703
+    ],
+    "empty": false,
+    "ink_pixels": 924,
+    "glyphes": 7,
+    "image": "passif.A.reports__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.A.reports",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2103,
+      672,
+      2255,
+      703
+    ],
+    "empty": false,
+    "ink_pixels": 850,
+    "glyphes": 7,
+    "image": "passif.A.reports__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.A.resultats_instance",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1498,
+      731,
+      1877,
+      765
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.resultats_instance",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1885,
+      731,
+      1897,
+      765
+    ],
+    "empty": true,
+    "ink_pixels": 38,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.resultat",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1691,
+      785,
+      1849,
+      816
+    ],
+    "empty": false,
+    "ink_pixels": 1040,
+    "glyphes": 8,
+    "image": "passif.A.resultat__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.A.resultat",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1885,
+      782,
+      1895,
+      816
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.A.total",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1691,
+      848,
+      1851,
+      878
+    ],
+    "empty": false,
+    "ink_pixels": 1212,
+    "glyphes": 8,
+    "image": "passif.A.total__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.A.total",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2095,
+      846,
+      2255,
+      878
+    ],
+    "empty": false,
+    "ink_pixels": 1004,
+    "glyphes": 8,
+    "image": "passif.A.total__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.B",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1498,
+      907,
+      1877,
+      941
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.B",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1885,
+      907,
+      1895,
+      941
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.B.subventions",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1498,
+      982,
+      1876,
+      1016
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.B.subventions",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1884,
+      982,
+      1895,
+      1016
+    ],
+    "empty": true,
+    "ink_pixels": 74,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.B.provisions",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1498,
+      1038,
+      1876,
+      1072
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.B.provisions",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1884,
+      1038,
+      1895,
+      1072
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.C",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1669,
+      1098,
+      1849,
+      1126
+    ],
+    "empty": false,
+    "ink_pixels": 1178,
+    "glyphes": 9,
+    "image": "passif.C__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.C",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2095,
+      1098,
+      2257,
+      1126
+    ],
+    "empty": false,
+    "ink_pixels": 1152,
+    "glyphes": 8,
+    "image": "passif.C__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.D",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1497,
+      1276,
+      1876,
+      1310
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.D",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1884,
+      1276,
+      1895,
+      1310
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.D.risques",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1497,
+      1349,
+      1876,
+      1383
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.D.risques",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1884,
+      1349,
+      1895,
+      1383
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.D.charges",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1497,
+      1403,
+      1876,
+      1437
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.D.charges",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1884,
+      1403,
+      1895,
+      1437
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.E",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1497,
+      1464,
+      1876,
+      1498
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.E",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1884,
+      1464,
+      1895,
+      1498
+    ],
+    "empty": true,
+    "ink_pixels": 68,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.E.augmentation",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1497,
+      1539,
+      1875,
+      1573
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.E.augmentation",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      1539,
+      1895,
+      1573
+    ],
+    "empty": true,
+    "ink_pixels": 102,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.E.diminution",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1497,
+      1599,
+      1875,
+      1633
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.E.diminution",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      1599,
+      1895,
+      1633
+    ],
+    "empty": true,
+    "ink_pixels": 102,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TOTAL_I",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1665,
+      1666,
+      1849,
+      1692
+    ],
+    "empty": false,
+    "ink_pixels": 1350,
+    "glyphes": 9,
+    "image": "passif.TOTAL_I__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.TOTAL_I",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2071,
+      1666,
+      2255,
+      1690
+    ],
+    "empty": false,
+    "ink_pixels": 1224,
+    "glyphes": 10,
+    "image": "passif.TOTAL_I__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.F",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1667,
+      1720,
+      1847,
+      1753
+    ],
+    "empty": false,
+    "ink_pixels": 1172,
+    "glyphes": 9,
+    "image": "passif.F__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.F",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2095,
+      1719,
+      2255,
+      1753
+    ],
+    "empty": false,
+    "ink_pixels": 1046,
+    "glyphes": 8,
+    "image": "passif.F__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.F.fournisseurs",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1725,
+      1790,
+      1849,
+      1815
+    ],
+    "empty": false,
+    "ink_pixels": 840,
+    "glyphes": 6,
+    "image": "passif.F.fournisseurs__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.F.fournisseurs",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2111,
+      1790,
+      2255,
+      1815
+    ],
+    "empty": false,
+    "ink_pixels": 976,
+    "glyphes": 7,
+    "image": "passif.F.fournisseurs__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.F.clients",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1496,
+      1842,
+      1875,
+      1876
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.clients",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      1842,
+      1895,
+      1876
+    ],
+    "empty": true,
+    "ink_pixels": 102,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.personnel",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1496,
+      1902,
+      1875,
+      1936
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.personnel",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      1902,
+      1895,
+      1936
+    ],
+    "empty": true,
+    "ink_pixels": 46,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.organismes",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1496,
+      1958,
+      1875,
+      1992
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.organismes",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      1958,
+      1895,
+      1992
+    ],
+    "empty": true,
+    "ink_pixels": 38,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.etat",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1693,
+      2017,
+      1849,
+      2043
+    ],
+    "empty": false,
+    "ink_pixels": 940,
+    "glyphes": 12,
+    "image": "passif.F.etat__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.F.etat",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2017,
+      1893,
+      2051
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.associes",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1689,
+      2071,
+      1847,
+      2099
+    ],
+    "empty": false,
+    "ink_pixels": 1056,
+    "glyphes": 8,
+    "image": "passif.F.associes__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.F.associes",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2095,
+      2071,
+      2255,
+      2099
+    ],
+    "empty": false,
+    "ink_pixels": 874,
+    "glyphes": 8,
+    "image": "passif.F.associes__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.F.autres",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1496,
+      2128,
+      1875,
+      2162
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.autres",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2128,
+      1893,
+      2162
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.regularisation",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1495,
+      2177,
+      1875,
+      2211
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.F.regularisation",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2177,
+      1893,
+      2211
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.G",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1495,
+      2253,
+      1875,
+      2287
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.G",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2253,
+      1893,
+      2287
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.H",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1495,
+      2315,
+      1875,
+      2349
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.H",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2315,
+      1893,
+      2349
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TOTAL_II",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1665,
+      2400,
+      1849,
+      2428
+    ],
+    "empty": false,
+    "ink_pixels": 1568,
+    "glyphes": 9,
+    "image": "passif.TOTAL_II__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.TOTAL_II",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2093,
+      2400,
+      2255,
+      2428
+    ],
+    "empty": false,
+    "ink_pixels": 1286,
+    "glyphes": 8,
+    "image": "passif.TOTAL_II__montant_net_n1.png"
+  },
+  {
+    "row_id": "passif.TRESO",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1495,
+      2454,
+      1875,
+      2488
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TRESO",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2454,
+      1893,
+      2488
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TRESO.escompte",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1495,
+      2507,
+      1875,
+      2541
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TRESO.escompte",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2507,
+      1893,
+      2541
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TRESO.tresorerie",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1495,
+      2564,
+      1875,
+      2598
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TRESO.tresorerie",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2564,
+      1893,
+      2598
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TRESO.banques",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1495,
+      2618,
+      1875,
+      2652
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TRESO.banques",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2618,
+      1893,
+      2652
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TOTAL_III",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1495,
+      2682,
+      1875,
+      2716
+    ],
+    "empty": true,
+    "ink_pixels": 0,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TOTAL_III",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      1883,
+      2682,
+      1893,
+      2716
+    ],
+    "empty": true,
+    "ink_pixels": 34,
+    "glyphes": 0,
+    "image": null
+  },
+  {
+    "row_id": "passif.TOTAL_GENERAL",
+    "cote": "PASSIF",
+    "field": "montant_net_n",
+    "page": 2,
+    "box": [
+      1663,
+      2753,
+      1849,
+      2785
+    ],
+    "empty": false,
+    "ink_pixels": 1602,
+    "glyphes": 11,
+    "image": "passif.TOTAL_GENERAL__montant_net_n.png"
+  },
+  {
+    "row_id": "passif.TOTAL_GENERAL",
+    "cote": "PASSIF",
+    "field": "montant_net_n1",
+    "page": 2,
+    "box": [
+      2069,
+      2753,
+      2255,
+      2785
+    ],
+    "empty": false,
+    "ink_pixels": 1722,
+    "glyphes": 10,
+    "image": "passif.TOTAL_GENERAL__montant_net_n1.png"
+  }
+]

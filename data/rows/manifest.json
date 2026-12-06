@@ -1,0 +1,1304 @@
+[
+  {
+    "id": "actif.A",
+    "page": 1,
+    "label_y": 294,
+    "band": [
+      268,
+      320
+    ],
+    "image": "actif.A.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.A.frais",
+    "page": 1,
+    "label_y": 359,
+    "band": [
+      333,
+      385
+    ],
+    "image": "actif.A.frais.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.A.charges",
+    "page": 1,
+    "label_y": 418,
+    "band": [
+      392,
+      444
+    ],
+    "image": "actif.A.charges.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.A.primes",
+    "page": 1,
+    "label_y": 488,
+    "band": [
+      462,
+      514
+    ],
+    "image": "actif.A.primes.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.B",
+    "page": 1,
+    "label_y": 548,
+    "band": [
+      522,
+      574
+    ],
+    "image": "actif.B.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.B.rd",
+    "page": 1,
+    "label_y": 619,
+    "band": [
+      593,
+      645
+    ],
+    "image": "actif.B.rd.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.B.brevets",
+    "page": 1,
+    "label_y": 675,
+    "band": [
+      649,
+      701
+    ],
+    "image": "actif.B.brevets.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.B.fonds",
+    "page": 1,
+    "label_y": 726,
+    "band": [
+      700,
+      752
+    ],
+    "image": "actif.B.fonds.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.B.autres",
+    "page": 1,
+    "label_y": 789,
+    "band": [
+      763,
+      815
+    ],
+    "image": "actif.B.autres.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.C",
+    "page": 1,
+    "label_y": 848,
+    "band": [
+      822,
+      874
+    ],
+    "image": "actif.C.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.C.terrains",
+    "page": 1,
+    "label_y": 913,
+    "band": [
+      887,
+      939
+    ],
+    "image": "actif.C.terrains.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.C.constructions",
+    "page": 1,
+    "label_y": 969,
+    "band": [
+      943,
+      995
+    ],
+    "image": "actif.C.constructions.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.C.installations",
+    "page": 1,
+    "label_y": 1027,
+    "band": [
+      1001,
+      1053
+    ],
+    "image": "actif.C.installations.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.C.transport",
+    "page": 1,
+    "label_y": 1079,
+    "band": [
+      1053,
+      1105
+    ],
+    "image": "actif.C.transport.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.C.mobilier",
+    "page": 1,
+    "label_y": 1134,
+    "band": [
+      1108,
+      1160
+    ],
+    "image": "actif.C.mobilier.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.C.autres",
+    "page": 1,
+    "label_y": 1198,
+    "band": [
+      1172,
+      1224
+    ],
+    "image": "actif.C.autres.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.C.en_cours",
+    "page": 1,
+    "label_y": 1254,
+    "band": [
+      1228,
+      1280
+    ],
+    "image": "actif.C.en_cours.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.D",
+    "page": 1,
+    "label_y": 1313,
+    "band": [
+      1287,
+      1339
+    ],
+    "image": "actif.D.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.D.prets",
+    "page": 1,
+    "label_y": 1366,
+    "band": [
+      1340,
+      1392
+    ],
+    "image": "actif.D.prets.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.D.creances",
+    "page": 1,
+    "label_y": 1436,
+    "band": [
+      1410,
+      1462
+    ],
+    "image": "actif.D.creances.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.D.titres",
+    "page": 1,
+    "label_y": 1491,
+    "band": [
+      1465,
+      1517
+    ],
+    "image": "actif.D.titres.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.D.autres",
+    "page": 1,
+    "label_y": 1545,
+    "band": [
+      1519,
+      1571
+    ],
+    "image": "actif.D.autres.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.E",
+    "page": 1,
+    "label_y": 1607,
+    "band": [
+      1581,
+      1633
+    ],
+    "image": "actif.E.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.E.diminution",
+    "page": 1,
+    "label_y": 1677,
+    "band": [
+      1651,
+      1703
+    ],
+    "image": "actif.E.diminution.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.E.augmentation",
+    "page": 1,
+    "label_y": 1736,
+    "band": [
+      1710,
+      1762
+    ],
+    "image": "actif.E.augmentation.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.TOTAL_I",
+    "page": 1,
+    "label_y": 1801,
+    "band": [
+      1775,
+      1827
+    ],
+    "image": "actif.TOTAL_I.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.F",
+    "page": 1,
+    "label_y": 1860,
+    "band": [
+      1834,
+      1886
+    ],
+    "image": "actif.F.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.F.marchandises",
+    "page": 1,
+    "label_y": 1932,
+    "band": [
+      1906,
+      1958
+    ],
+    "image": "actif.F.marchandises.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.F.matieres",
+    "page": 1,
+    "label_y": 1986,
+    "band": [
+      1960,
+      2012
+    ],
+    "image": "actif.F.matieres.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.F.produits_en_cours",
+    "page": 1,
+    "label_y": 2044,
+    "band": [
+      2018,
+      2070
+    ],
+    "image": "actif.F.produits_en_cours.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.F.produits_intermediaires",
+    "page": 1,
+    "label_y": 2098,
+    "band": [
+      2072,
+      2124
+    ],
+    "image": "actif.F.produits_intermediaires.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.F.produits_finis",
+    "page": 1,
+    "label_y": 2157,
+    "band": [
+      2131,
+      2183
+    ],
+    "image": "actif.F.produits_finis.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.G",
+    "page": 1,
+    "label_y": 2213,
+    "band": [
+      2187,
+      2239
+    ],
+    "image": "actif.G.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.G.fournisseurs",
+    "page": 1,
+    "label_y": 2286,
+    "band": [
+      2260,
+      2312
+    ],
+    "image": "actif.G.fournisseurs.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.G.clients",
+    "page": 1,
+    "label_y": 2341,
+    "band": [
+      2315,
+      2367
+    ],
+    "image": "actif.G.clients.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.G.personnel",
+    "page": 1,
+    "label_y": 2399,
+    "band": [
+      2373,
+      2425
+    ],
+    "image": "actif.G.personnel.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.G.etat",
+    "page": 1,
+    "label_y": 2457,
+    "band": [
+      2431,
+      2483
+    ],
+    "image": "actif.G.etat.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.G.associes",
+    "page": 1,
+    "label_y": 2510,
+    "band": [
+      2484,
+      2536
+    ],
+    "image": "actif.G.associes.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.G.autres",
+    "page": 1,
+    "label_y": 2566,
+    "band": [
+      2540,
+      2592
+    ],
+    "image": "actif.G.autres.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.G.regularisation",
+    "page": 1,
+    "label_y": 2623,
+    "band": [
+      2597,
+      2649
+    ],
+    "image": "actif.G.regularisation.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.H",
+    "page": 1,
+    "label_y": 2683,
+    "band": [
+      2657,
+      2709
+    ],
+    "image": "actif.H.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.I",
+    "page": 1,
+    "label_y": 2743,
+    "band": [
+      2717,
+      2769
+    ],
+    "image": "actif.I.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.TOTAL_II",
+    "page": 1,
+    "label_y": 2829,
+    "band": [
+      2803,
+      2855
+    ],
+    "image": "actif.TOTAL_II.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "actif.TRESO",
+    "page": 1,
+    "label_y": 2873,
+    "band": [
+      2835,
+      2905
+    ],
+    "image": "actif.TRESO.png",
+    "size": [
+      1525,
+      94
+    ]
+  },
+  {
+    "id": "actif.TRESO.cheques",
+    "page": 1,
+    "label_y": 2927,
+    "band": [
+      2947,
+      3003
+    ],
+    "image": "actif.TRESO.cheques.png",
+    "size": [
+      1525,
+      80
+    ]
+  },
+  {
+    "id": "actif.TRESO.banque",
+    "page": 1,
+    "label_y": 2986,
+    "band": [
+      3010,
+      3073
+    ],
+    "image": "actif.TRESO.banque.png",
+    "size": [
+      1525,
+      87
+    ]
+  },
+  {
+    "id": "actif.TRESO.caisses",
+    "page": 1,
+    "label_y": 3052,
+    "band": [
+      3045,
+      3087
+    ],
+    "image": "actif.TRESO.caisses.png",
+    "size": [
+      1525,
+      66
+    ]
+  },
+  {
+    "id": "actif.TOTAL_III",
+    "page": 1,
+    "label_y": 3117,
+    "band": [
+      3087,
+      3147
+    ],
+    "image": "actif.TOTAL_III.png",
+    "size": [
+      1525,
+      84
+    ]
+  },
+  {
+    "id": "actif.TOTAL_GENERAL",
+    "page": 1,
+    "label_y": 3189,
+    "band": [
+      3163,
+      3215
+    ],
+    "image": "actif.TOTAL_GENERAL.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A",
+    "page": 2,
+    "label_y": 199,
+    "band": [
+      173,
+      225
+    ],
+    "image": "passif.A.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.capital",
+    "page": 2,
+    "label_y": 261,
+    "band": [
+      235,
+      287
+    ],
+    "image": "passif.A.capital.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.moins_actionnaires",
+    "page": 2,
+    "label_y": 311,
+    "band": [
+      285,
+      337
+    ],
+    "image": "passif.A.moins_actionnaires.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.capital_appele",
+    "page": 2,
+    "label_y": 373,
+    "band": [
+      347,
+      399
+    ],
+    "image": "passif.A.capital_appele.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.dont_verse",
+    "page": 2,
+    "label_y": 416,
+    "band": [
+      390,
+      442
+    ],
+    "image": "passif.A.dont_verse.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.prime",
+    "page": 2,
+    "label_y": 464,
+    "band": [
+      438,
+      490
+    ],
+    "image": "passif.A.prime.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.ecarts",
+    "page": 2,
+    "label_y": 522,
+    "band": [
+      496,
+      548
+    ],
+    "image": "passif.A.ecarts.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.reserve_legale",
+    "page": 2,
+    "label_y": 580,
+    "band": [
+      554,
+      606
+    ],
+    "image": "passif.A.reserve_legale.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.autres_reserves",
+    "page": 2,
+    "label_y": 632,
+    "band": [
+      606,
+      658
+    ],
+    "image": "passif.A.autres_reserves.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.reports",
+    "page": 2,
+    "label_y": 689,
+    "band": [
+      663,
+      715
+    ],
+    "image": "passif.A.reports.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.resultats_instance",
+    "page": 2,
+    "label_y": 748,
+    "band": [
+      722,
+      774
+    ],
+    "image": "passif.A.resultats_instance.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.resultat",
+    "page": 2,
+    "label_y": 799,
+    "band": [
+      773,
+      825
+    ],
+    "image": "passif.A.resultat.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.A.total",
+    "page": 2,
+    "label_y": 861,
+    "band": [
+      835,
+      887
+    ],
+    "image": "passif.A.total.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.B",
+    "page": 2,
+    "label_y": 924,
+    "band": [
+      898,
+      950
+    ],
+    "image": "passif.B.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.B.subventions",
+    "page": 2,
+    "label_y": 999,
+    "band": [
+      973,
+      1025
+    ],
+    "image": "passif.B.subventions.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.B.provisions",
+    "page": 2,
+    "label_y": 1055,
+    "band": [
+      1029,
+      1081
+    ],
+    "image": "passif.B.provisions.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.C",
+    "page": 2,
+    "label_y": 1109,
+    "band": [
+      1083,
+      1135
+    ],
+    "image": "passif.C.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.C.obligataires",
+    "page": 2,
+    "label_y": 1184,
+    "band": [
+      1158,
+      1210
+    ],
+    "image": "passif.C.obligataires.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.C.autres",
+    "page": 2,
+    "label_y": 1240,
+    "band": [
+      1214,
+      1266
+    ],
+    "image": "passif.C.autres.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.D",
+    "page": 2,
+    "label_y": 1293,
+    "band": [
+      1267,
+      1319
+    ],
+    "image": "passif.D.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.D.risques",
+    "page": 2,
+    "label_y": 1366,
+    "band": [
+      1340,
+      1392
+    ],
+    "image": "passif.D.risques.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.D.charges",
+    "page": 2,
+    "label_y": 1420,
+    "band": [
+      1394,
+      1446
+    ],
+    "image": "passif.D.charges.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.E",
+    "page": 2,
+    "label_y": 1481,
+    "band": [
+      1455,
+      1507
+    ],
+    "image": "passif.E.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.E.augmentation",
+    "page": 2,
+    "label_y": 1556,
+    "band": [
+      1530,
+      1582
+    ],
+    "image": "passif.E.augmentation.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.E.diminution",
+    "page": 2,
+    "label_y": 1616,
+    "band": [
+      1590,
+      1642
+    ],
+    "image": "passif.E.diminution.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.TOTAL_I",
+    "page": 2,
+    "label_y": 1683,
+    "band": [
+      1657,
+      1709
+    ],
+    "image": "passif.TOTAL_I.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F",
+    "page": 2,
+    "label_y": 1736,
+    "band": [
+      1710,
+      1762
+    ],
+    "image": "passif.F.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F.fournisseurs",
+    "page": 2,
+    "label_y": 1807,
+    "band": [
+      1781,
+      1833
+    ],
+    "image": "passif.F.fournisseurs.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F.clients",
+    "page": 2,
+    "label_y": 1859,
+    "band": [
+      1833,
+      1885
+    ],
+    "image": "passif.F.clients.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F.personnel",
+    "page": 2,
+    "label_y": 1919,
+    "band": [
+      1893,
+      1945
+    ],
+    "image": "passif.F.personnel.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F.organismes",
+    "page": 2,
+    "label_y": 1975,
+    "band": [
+      1949,
+      2001
+    ],
+    "image": "passif.F.organismes.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F.etat",
+    "page": 2,
+    "label_y": 2034,
+    "band": [
+      2008,
+      2060
+    ],
+    "image": "passif.F.etat.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F.associes",
+    "page": 2,
+    "label_y": 2088,
+    "band": [
+      2062,
+      2114
+    ],
+    "image": "passif.F.associes.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F.autres",
+    "page": 2,
+    "label_y": 2145,
+    "band": [
+      2119,
+      2171
+    ],
+    "image": "passif.F.autres.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.F.regularisation",
+    "page": 2,
+    "label_y": 2194,
+    "band": [
+      2168,
+      2220
+    ],
+    "image": "passif.F.regularisation.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.G",
+    "page": 2,
+    "label_y": 2270,
+    "band": [
+      2244,
+      2296
+    ],
+    "image": "passif.G.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.H",
+    "page": 2,
+    "label_y": 2332,
+    "band": [
+      2306,
+      2358
+    ],
+    "image": "passif.H.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.TOTAL_II",
+    "page": 2,
+    "label_y": 2417,
+    "band": [
+      2391,
+      2443
+    ],
+    "image": "passif.TOTAL_II.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.TRESO",
+    "page": 2,
+    "label_y": 2471,
+    "band": [
+      2445,
+      2497
+    ],
+    "image": "passif.TRESO.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.TRESO.escompte",
+    "page": 2,
+    "label_y": 2524,
+    "band": [
+      2498,
+      2550
+    ],
+    "image": "passif.TRESO.escompte.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.TRESO.tresorerie",
+    "page": 2,
+    "label_y": 2581,
+    "band": [
+      2555,
+      2607
+    ],
+    "image": "passif.TRESO.tresorerie.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.TRESO.banques",
+    "page": 2,
+    "label_y": 2635,
+    "band": [
+      2609,
+      2661
+    ],
+    "image": "passif.TRESO.banques.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.TOTAL_III",
+    "page": 2,
+    "label_y": 2699,
+    "band": [
+      2673,
+      2725
+    ],
+    "image": "passif.TOTAL_III.png",
+    "size": [
+      2504,
+      76
+    ]
+  },
+  {
+    "id": "passif.TOTAL_GENERAL",
+    "page": 2,
+    "label_y": 2768,
+    "band": [
+      2742,
+      2794
+    ],
+    "image": "passif.TOTAL_GENERAL.png",
+    "size": [
+      2504,
+      76
+    ]
+  }
+]

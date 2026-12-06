@@ -1,0 +1,14 @@
+# Dependances - pipeline d'extraction de bilans avec un VLM local
+# (pipeline 100 % local : Ollama + qwen2.5vl:7b)
+
+pymupdf==2.1             # rendu PDF -> PNG (300 DPI)
+opencv-python==5.0.0.93  # detection des cellules, nettoyage des crops
+pillow==10.4.0           # manipulation d'images
+numpy==2.2.6             # tableaux numeriques
+requests==2.32.3         # client HTTP de l'API Ollama (ou OpenAI-compatible)
+pydantic==2.10.4         # modele de donnees (JSON strongly typed)
+jsonschema==4.25.1       # validation du schema JSON impose au VLM
+
+# Moteur d'inference (a installer separement, hors pip) :
+#   Ollama  : https://ollama.com/download
+#   puis    : ollama pull qwen2.5vl:7b
